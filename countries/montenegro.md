@@ -2,26 +2,26 @@
 
 Страница направления: https://moresim.online/destinations/montenegro
 
-Цена «от»: 174,44 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 158,43 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Черногория: 500 МБ в день на 1 день](https://moresim.online/destinations/montenegro#plan-25725) | 502 МБ | 1 | суточный | 92,04 ₽ | нет | m:tel CG, T-Mobile |
-| [Черногория: 1 ГБ в день на 1 день](https://moresim.online/destinations/montenegro#plan-25726) | 1 ГБ | 1 | суточный | 177,06 ₽ | нет | m:tel CG, T-Mobile |
-| [Черногория: 1 ГБ на 7 дней](https://moresim.online/destinations/montenegro#plan-24724) | 1 ГБ | 7 | пакет | 174,44 ₽ | да | m:tel CG, T-Mobile |
-| [Черногория: 2 ГБ в день на 1 день](https://moresim.online/destinations/montenegro#plan-25727) | 2 ГБ | 1 | суточный | 276,12 ₽ | нет | m:tel CG, T-Mobile |
-| [Черногория: 2 ГБ на 15 дней](https://moresim.online/destinations/montenegro#plan-27359) | 2 ГБ | 15 | пакет | 299,78 ₽ | да | m:tel CG, T-Mobile |
-| [Черногория: 3 ГБ в день на 1 день](https://moresim.online/destinations/montenegro#plan-26660) | 3 ГБ | 1 | суточный | 316,44 ₽ | нет | m:tel CG, T-Mobile |
-| [Черногория: 3 ГБ на 15 дней](https://moresim.online/destinations/montenegro#plan-24725) | 3 ГБ | 15 | пакет | 423,38 ₽ | да | m:tel CG, T-Mobile |
-| [Черногория: 3 ГБ на 30 дней](https://moresim.online/destinations/montenegro#plan-25724) | 3 ГБ | 30 | пакет | 441,79 ₽ | да | m:tel CG, T-Mobile |
-| [Черногория: 5 ГБ на 30 дней](https://moresim.online/destinations/montenegro#plan-24726) | 5 ГБ | 30 | пакет | 662,68 ₽ | да | m:tel CG, T-Mobile |
-| [Черногория: 10 ГБ в день на 1 день](https://moresim.online/destinations/montenegro#plan-26395) | 10 ГБ | 1 | суточный | 692,48 ₽ | нет | m:tel CG, T-Mobile |
-| [Черногория: 10 ГБ на 30 дней](https://moresim.online/destinations/montenegro#plan-24897) | 10 ГБ | 30 | пакет | 1214,91 ₽ | да | m:tel CG, T-Mobile |
-| [Черногория: 20 ГБ на 30 дней](https://moresim.online/destinations/montenegro#plan-24898) | 20 ГБ | 30 | пакет | 2319,37 ₽ | да | m:tel CG, T-Mobile |
+| [Черногория: 500 МБ в день на 1 день](https://moresim.online/destinations/montenegro#plan-25725) | 502 МБ | 1 | суточный | 83,15 ₽ | нет | m:tel CG |
+| [Черногория: 1 ГБ в день на 1 день](https://moresim.online/destinations/montenegro#plan-25726) | 1 ГБ | 1 | суточный | 159,3 ₽ | нет | m:tel CG |
+| [Черногория: 1 ГБ на 7 дней](https://moresim.online/destinations/montenegro#plan-24724) | 1 ГБ | 7 | пакет | 158,43 ₽ | да | m:tel CG |
+| [Черногория: 2 ГБ в день на 1 день](https://moresim.online/destinations/montenegro#plan-25727) | 2 ГБ | 1 | суточный | 249,46 ₽ | нет | m:tel CG |
+| [Черногория: 2 ГБ на 15 дней](https://moresim.online/destinations/montenegro#plan-27359) | 2 ГБ | 15 | пакет | 271,34 ₽ | да | m:tel CG |
+| [Черногория: 3 ГБ в день на 1 день](https://moresim.online/destinations/montenegro#plan-26660) | 3 ГБ | 1 | суточный | 286,22 ₽ | нет | m:tel CG |
+| [Черногория: 3 ГБ на 15 дней](https://moresim.online/destinations/montenegro#plan-24725) | 3 ГБ | 15 | пакет | 382,5 ₽ | да | m:tel CG |
+| [Черногория: 3 ГБ на 30 дней](https://moresim.online/destinations/montenegro#plan-25724) | 3 ГБ | 30 | пакет | 399,13 ₽ | да | m:tel CG |
+| [Черногория: 5 ГБ на 30 дней](https://moresim.online/destinations/montenegro#plan-24726) | 5 ГБ | 30 | пакет | 598,69 ₽ | да | m:tel CG |
+| [Черногория: 10 ГБ в день на 1 день](https://moresim.online/destinations/montenegro#plan-26395) | 10 ГБ | 1 | суточный | 624,95 ₽ | нет | m:tel CG |
+| [Черногория: 10 ГБ на 30 дней](https://moresim.online/destinations/montenegro#plan-24897) | 10 ГБ | 30 | пакет | 1097,61 ₽ | да | m:tel CG |
+| [Черногория: 20 ГБ на 30 дней](https://moresim.online/destinations/montenegro#plan-24898) | 20 ГБ | 30 | пакет | 2095,43 ₽ | да | m:tel CG |
 
-Цены проверены: 2026-12-14.
+Цены проверены: 2026-12-16.
 
 ## Сколько гигабайт нужно на поездку
 

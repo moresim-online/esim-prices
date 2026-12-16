@@ -2,29 +2,30 @@
 
 Страница направления: https://moresim.online/destinations/tunisia
 
-Цена «от»: 174,44 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 158,43 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Тунис: 100 МБ на 7 дней](https://moresim.online/destinations/tunisia#plan-25374) | 102 МБ | 7 | пакет | 55,22 ₽ | да | OOREDOO TN |
-| [Тунис: 500 МБ в день на 1 день](https://moresim.online/destinations/tunisia#plan-25670) | 502 МБ | 1 | суточный | 165,67 ₽ | нет | OOREDOO TN |
-| [Тунис: 500 МБ на 7 дней](https://moresim.online/destinations/tunisia#plan-25855) | 502 МБ | 7 | пакет | 184,08 ₽ | да | OOREDOO TN |
-| [Тунис: 1 ГБ в день на 1 день](https://moresim.online/destinations/tunisia#plan-25253) | 1 ГБ | 1 | суточный | 185,83 ₽ | нет | OOREDOO TN |
-| [Тунис: 1 ГБ в день на 1 день](https://moresim.online/destinations/tunisia#plan-26323) | 1 ГБ | 1 | суточный | 274,36 ₽ | нет | OOREDOO TN |
-| [Тунис: 1 ГБ на 7 дней](https://moresim.online/destinations/tunisia#plan-24518) | 1 ГБ | 7 | пакет | 174,44 ₽ | да | OOREDOO TN |
-| [Тунис: 2 ГБ в день на 1 день](https://moresim.online/destinations/tunisia#plan-25671) | 2 ГБ | 1 | суточный | 351,5 ₽ | нет | OOREDOO TN |
-| [Тунис: 2 ГБ в день на 1 день](https://moresim.online/destinations/tunisia#plan-26324) | 2 ГБ | 1 | суточный | 506,65 ₽ | нет | OOREDOO TN |
-| [Тунис: 3 ГБ в день на 1 день](https://moresim.online/destinations/tunisia#plan-26625) | 3 ГБ | 1 | суточный | 692,48 ₽ | нет | OOREDOO TN |
-| [Тунис: 3 ГБ на 15 дней](https://moresim.online/destinations/tunisia#plan-24546) | 3 ГБ | 15 | пакет | 467,21 ₽ | да | OOREDOO TN |
-| [Тунис: 3 ГБ на 30 дней](https://moresim.online/destinations/tunisia#plan-24985) | 3 ГБ | 30 | пакет | 497,01 ₽ | да | OOREDOO TN |
-| [Тунис: 5 ГБ на 30 дней](https://moresim.online/destinations/tunisia#plan-24572) | 5 ГБ | 30 | пакет | 778,38 ₽ | да | OOREDOO TN |
-| [Тунис: 10 ГБ в день на 1 день](https://moresim.online/destinations/tunisia#plan-26322) | 10 ГБ | 1 | суточный | 1428,79 ₽ | нет | OOREDOO TN |
-| [Тунис: 10 ГБ на 30 дней](https://moresim.online/destinations/tunisia#plan-24595) | 10 ГБ | 30 | пакет | 1420,9 ₽ | да | OOREDOO TN |
-| [Тунис: 20 ГБ на 30 дней](https://moresim.online/destinations/tunisia#plan-24795) | 20 ГБ | 30 | пакет | 2413,17 ₽ | да | OOREDOO TN |
+| [Тунис: 100 МБ на 7 дней](https://moresim.online/destinations/tunisia#plan-25374) | 102 МБ | 7 | пакет | 49,89 ₽ | да | OOREDOO TN |
+| [Тунис: 500 МБ в день на 1 день](https://moresim.online/destinations/tunisia#plan-25670) | 502 МБ | 1 | суточный | 149,67 ₽ | нет | OOREDOO TN |
+| [Тунис: 500 МБ на 7 дней](https://moresim.online/destinations/tunisia#plan-25855) | 502 МБ | 7 | пакет | 166,3 ₽ | да | OOREDOO TN |
+| [Тунис: 1 ГБ в день на 1 день](https://moresim.online/destinations/tunisia#plan-25253) | 1 ГБ | 1 | суточный | 168,05 ₽ | нет | OOREDOO TN |
+| [Тунис: 1 ГБ в день на 1 день](https://moresim.online/destinations/tunisia#plan-26323) | 1 ГБ | 1 | суточный | 164,55 ₽ | нет | OOREDOO TN |
+| [Тунис: 1 ГБ на 7 дней](https://moresim.online/destinations/tunisia#plan-24518) | 1 ГБ | 7 | пакет | 158,43 ₽ | да | OOREDOO TN |
+| [Тунис: 2 ГБ в день на 1 день](https://moresim.online/destinations/tunisia#plan-25671) | 2 ГБ | 1 | суточный | 317,73 ₽ | нет | OOREDOO TN |
+| [Тунис: 2 ГБ в день на 1 день](https://moresim.online/destinations/tunisia#plan-26324) | 2 ГБ | 1 | суточный | 312,48 ₽ | нет | OOREDOO TN |
+| [Тунис: 2 ГБ на 15 дней](https://moresim.online/destinations/tunisia#plan-27442) | 2 ГБ | 15 | пакет | 291,47 ₽ | да | OOREDOO TN |
+| [Тунис: 3 ГБ в день на 1 день](https://moresim.online/destinations/tunisia#plan-26625) | 3 ГБ | 1 | суточный | 624,95 ₽ | нет | OOREDOO TN |
+| [Тунис: 3 ГБ на 15 дней](https://moresim.online/destinations/tunisia#plan-24546) | 3 ГБ | 15 | пакет | 422,76 ₽ | да | OOREDOO TN |
+| [Тунис: 3 ГБ на 30 дней](https://moresim.online/destinations/tunisia#plan-24985) | 3 ГБ | 30 | пакет | 449,02 ₽ | да | OOREDOO TN |
+| [Тунис: 5 ГБ на 30 дней](https://moresim.online/destinations/tunisia#plan-24572) | 5 ГБ | 30 | пакет | 703,73 ₽ | да | OOREDOO TN |
+| [Тунис: 10 ГБ в день на 1 день](https://moresim.online/destinations/tunisia#plan-26322) | 10 ГБ | 1 | суточный | 1290,17 ₽ | нет | OOREDOO TN |
+| [Тунис: 10 ГБ на 30 дней](https://moresim.online/destinations/tunisia#plan-24595) | 10 ГБ | 30 | пакет | 1284,04 ₽ | да | OOREDOO TN |
+| [Тунис: 20 ГБ на 30 дней](https://moresim.online/destinations/tunisia#plan-24795) | 20 ГБ | 30 | пакет | 2180,33 ₽ | да | OOREDOO TN |
 
-Цены проверены: 2026-12-14.
+Цены проверены: 2026-12-16.
 
 ## Сколько гигабайт нужно на поездку
 

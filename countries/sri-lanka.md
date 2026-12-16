@@ -2,32 +2,32 @@
 
 Страница направления: https://moresim.online/destinations/sri-lanka
 
-Цена «от»: 193,72 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 175,06 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Шри-Ланка: 100 МБ на 7 дней](https://moresim.online/destinations/sri-lanka#plan-25367) | 102 МБ | 7 | пакет | 55,22 ₽ | да | Hutch |
-| [Шри-Ланка: 500 МБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-25214) | 502 МБ | 1 | суточный | 143,76 ₽ | нет | Hutch |
-| [Шри-Ланка: 500 МБ на 7 дней](https://moresim.online/destinations/sri-lanka#plan-25853) | 502 МБ | 7 | пакет | 128,85 ₽ | да | Hutch |
-| [Шри-Ланка: 1 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-25215) | 1 ГБ | 1 | суточный | 287,51 ₽ | нет | Hutch |
-| [Шри-Ланка: 1 ГБ на 7 дней](https://moresim.online/destinations/sri-lanka#plan-24370) | 1 ГБ | 7 | пакет | 193,72 ₽ | да | Hutch |
-| [Шри-Ланка: 2 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-25216) | 2 ГБ | 1 | суточный | 441,79 ₽ | нет | Hutch |
-| [Шри-Ланка: 2 ГБ на 15 дней](https://moresim.online/destinations/sri-lanka#plan-27355) | 2 ГБ | 15 | пакет | 473,34 ₽ | да | Hutch |
-| [Шри-Ланка: 3 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-25217) | 3 ГБ | 1 | суточный | 662,68 ₽ | нет | Hutch |
-| [Шри-Ланка: 3 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-26640) | 3 ГБ | 1 | суточный | 761,73 ₽ | нет | Hutch |
-| [Шри-Ланка: 3 ГБ на 15 дней](https://moresim.online/destinations/sri-lanka#plan-24371) | 3 ГБ | 15 | пакет | 699,49 ₽ | да | Hutch |
-| [Шри-Ланка: 3 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-25213) | 3 ГБ | 30 | пакет | 550,48 ₽ | да | Hutch |
-| [Шри-Ланка: 5 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-25218) | 5 ГБ | 1 | суточный | 1104,46 ₽ | нет | Hutch |
-| [Шри-Ланка: 5 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24372) | 5 ГБ | 30 | пакет | 846,76 ₽ | да | Hutch |
-| [Шри-Ланка: 10 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-26399) | 10 ГБ | 1 | суточный | 1074,66 ₽ | нет | Hutch |
-| [Шри-Ланка: 10 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24618) | 10 ГБ | 30 | пакет | 1454,21 ₽ | да | Hutch |
-| [Шри-Ланка: 20 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24619) | 20 ГБ | 30 | пакет | 2866,35 ₽ | да | Hutch |
-| [Шри-Ланка: 50 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24620) | 50 ГБ | 30 | пакет | 6810,86 ₽ | да | Hutch |
-| [Шри-Ланка: 50 ГБ на 180 дней](https://moresim.online/destinations/sri-lanka#plan-24974) | 50 ГБ | 180 | пакет | 9019,79 ₽ | да | Hutch |
+| [Шри-Ланка: 100 МБ на 7 дней](https://moresim.online/destinations/sri-lanka#plan-25367) | 102 МБ | 7 | пакет | 49,89 ₽ | да | Hutch |
+| [Шри-Ланка: 500 МБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-25214) | 502 МБ | 1 | суточный | 129,54 ₽ | нет | Hutch |
+| [Шри-Ланка: 500 МБ на 7 дней](https://moresim.online/destinations/sri-lanka#plan-25853) | 502 МБ | 7 | пакет | 116,41 ₽ | да | Hutch |
+| [Шри-Ланка: 1 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-25215) | 1 ГБ | 1 | суточный | 259,08 ₽ | нет | Hutch |
+| [Шри-Ланка: 1 ГБ на 7 дней](https://moresim.online/destinations/sri-lanka#plan-24370) | 1 ГБ | 7 | пакет | 175,06 ₽ | да | Hutch |
+| [Шри-Ланка: 2 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-25216) | 2 ГБ | 1 | суточный | 399,13 ₽ | нет | Hutch |
+| [Шри-Ланка: 2 ГБ на 15 дней](https://moresim.online/destinations/sri-lanka#plan-27355) | 2 ГБ | 15 | пакет | 427,14 ₽ | да | Hutch |
+| [Шри-Ланка: 3 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-25217) | 3 ГБ | 1 | суточный | 598,69 ₽ | нет | Hutch |
+| [Шри-Ланка: 3 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-26640) | 3 ГБ | 1 | суточный | 688,85 ₽ | нет | Hutch |
+| [Шри-Ланка: 3 ГБ на 15 дней](https://moresim.online/destinations/sri-lanka#plan-24371) | 3 ГБ | 15 | пакет | 482,28 ₽ | да | Hutch |
+| [Шри-Ланка: 3 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-25213) | 3 ГБ | 30 | пакет | 497,16 ₽ | да | Hutch |
+| [Шри-Ланка: 5 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-25218) | 5 ГБ | 1 | суточный | 748,37 ₽ | нет | Hutch |
+| [Шри-Ланка: 5 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24372) | 5 ГБ | 30 | пакет | 765 ₽ | да | Hutch |
+| [Шри-Ланка: 10 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-26399) | 10 ГБ | 1 | суточный | 971,56 ₽ | нет | Hutch |
+| [Шри-Ланка: 10 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24618) | 10 ГБ | 30 | пакет | 1313,8 ₽ | да | Hutch |
+| [Шри-Ланка: 20 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24619) | 20 ГБ | 30 | пакет | 2589,09 ₽ | да | Hutch |
+| [Шри-Ланка: 50 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24620) | 50 ГБ | 30 | пакет | 6153,24 ₽ | да | Hutch |
+| [Шри-Ланка: 50 ГБ на 180 дней](https://moresim.online/destinations/sri-lanka#plan-24974) | 50 ГБ | 180 | пакет | 8148,89 ₽ | да | Hutch |
 
-Цены проверены: 2026-12-14.
+Цены проверены: 2026-12-16.
 
 ## Сколько гигабайт нужно на поездку
 

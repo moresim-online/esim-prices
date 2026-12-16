@@ -2,28 +2,28 @@
 
 Страница направления: https://moresim.online/destinations/kazakhstan
 
-Цена «от»: 142 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 127,79 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Казахстан: 100 МБ на 7 дней](https://moresim.online/destinations/kazakhstan#plan-25375) | 102 МБ | 7 | пакет | 55,22 ₽ | да | Beeline |
-| [Казахстан: 500 МБ в день на 1 день](https://moresim.online/destinations/kazakhstan#plan-25679) | 502 МБ | 1 | суточный | 80,64 ₽ | нет | Beeline |
-| [Казахстан: 500 МБ на 7 дней](https://moresim.online/destinations/kazakhstan#plan-25847) | 502 МБ | 7 | пакет | 77,14 ₽ | да | Beeline |
-| [Казахстан: 1 ГБ в день на 1 день](https://moresim.online/destinations/kazakhstan#plan-25680) | 1 ГБ | 1 | суточный | 127,1 ₽ | нет | Beeline |
-| [Казахстан: 1 ГБ на 7 дней](https://moresim.online/destinations/kazakhstan#plan-24782) | 1 ГБ | 7 | пакет | 142 ₽ | да | Beeline |
-| [Казахстан: 2 ГБ в день на 1 день](https://moresim.online/destinations/kazakhstan#plan-25681) | 2 ГБ | 1 | суточный | 220,89 ₽ | нет | Beeline |
-| [Казахстан: 2 ГБ на 15 дней](https://moresim.online/destinations/kazakhstan#plan-27349) | 2 ГБ | 15 | пакет | 261,21 ₽ | да | Beeline |
-| [Казахстан: 3 ГБ в день на 1 день](https://moresim.online/destinations/kazakhstan#plan-26668) | 3 ГБ | 1 | суточный | 428,64 ₽ | нет | Beeline |
-| [Казахстан: 3 ГБ на 15 дней](https://moresim.online/destinations/kazakhstan#plan-24783) | 3 ГБ | 15 | пакет | 379,55 ₽ | да | Beeline |
-| [Казахстан: 3 ГБ на 30 дней](https://moresim.online/destinations/kazakhstan#plan-25678) | 3 ГБ | 30 | пакет | 403,22 ₽ | да | Beeline |
-| [Казахстан: 5 ГБ на 30 дней](https://moresim.online/destinations/kazakhstan#plan-24784) | 5 ГБ | 30 | пакет | 631,12 ₽ | да | Beeline |
-| [Казахстан: 10 ГБ в день на 1 день](https://moresim.online/destinations/kazakhstan#plan-26382) | 10 ГБ | 1 | суточный | 681,09 ₽ | нет | Beeline |
-| [Казахстан: 10 ГБ на 30 дней](https://moresim.online/destinations/kazakhstan#plan-24785) | 10 ГБ | 30 | пакет | 1152,67 ₽ | да | Beeline |
-| [Казахстан: 20 ГБ на 30 дней](https://moresim.online/destinations/kazakhstan#plan-24786) | 20 ГБ | 30 | пакет | 2116,89 ₽ | да | Beeline |
+| [Казахстан: 100 МБ на 7 дней](https://moresim.online/destinations/kazakhstan#plan-25375) | 102 МБ | 7 | пакет | 49,89 ₽ | да | Beeline |
+| [Казахстан: 500 МБ в день на 1 день](https://moresim.online/destinations/kazakhstan#plan-25679) | 502 МБ | 1 | суточный | 73,52 ₽ | нет | Beeline |
+| [Казахстан: 500 МБ на 7 дней](https://moresim.online/destinations/kazakhstan#plan-25847) | 502 МБ | 7 | пакет | 70,02 ₽ | да | Beeline |
+| [Казахстан: 1 ГБ в день на 1 день](https://moresim.online/destinations/kazakhstan#plan-25680) | 1 ГБ | 1 | суточный | 114,66 ₽ | нет | Beeline |
+| [Казахстан: 1 ГБ на 7 дней](https://moresim.online/destinations/kazakhstan#plan-24782) | 1 ГБ | 7 | пакет | 127,79 ₽ | да | Beeline |
+| [Казахстан: 2 ГБ в день на 1 день](https://moresim.online/destinations/kazakhstan#plan-25681) | 2 ГБ | 1 | суточный | 199,56 ₽ | нет | Beeline |
+| [Казахстан: 2 ГБ на 15 дней](https://moresim.online/destinations/kazakhstan#plan-27349) | 2 ГБ | 15 | пакет | 236,33 ₽ | да | Beeline |
+| [Казахстан: 3 ГБ в день на 1 день](https://moresim.online/destinations/kazakhstan#plan-26668) | 3 ГБ | 1 | суточный | 387,75 ₽ | нет | Beeline |
+| [Казахстан: 3 ГБ на 15 дней](https://moresim.online/destinations/kazakhstan#plan-24783) | 3 ГБ | 15 | пакет | 342,24 ₽ | да | Beeline |
+| [Казахстан: 3 ГБ на 30 дней](https://moresim.online/destinations/kazakhstan#plan-25678) | 3 ГБ | 30 | пакет | 364,12 ₽ | да | Beeline |
+| [Казахстан: 5 ГБ на 30 дней](https://moresim.online/destinations/kazakhstan#plan-24784) | 5 ГБ | 30 | пакет | 570,68 ₽ | да | Beeline |
+| [Казахстан: 10 ГБ в день на 1 день](https://moresim.online/destinations/kazakhstan#plan-26382) | 10 ГБ | 1 | суточный | 615,32 ₽ | нет | Beeline |
+| [Казахстан: 10 ГБ на 30 дней](https://moresim.online/destinations/kazakhstan#plan-24785) | 10 ГБ | 30 | пакет | 1040,71 ₽ | да | Beeline |
+| [Казахстан: 20 ГБ на 30 дней](https://moresim.online/destinations/kazakhstan#plan-24786) | 20 ГБ | 30 | пакет | 1912,49 ₽ | да | Beeline |
 
-Цены проверены: 2026-12-14.
+Цены проверены: 2026-12-16.
 
 ## Сколько гигабайт нужно на поездку
 

@@ -2,29 +2,29 @@
 
 Страница направления: https://moresim.online/destinations/seychelles
 
-Цена «от»: 583,79 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 526,92 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Сейшельские о-ва: 500 МБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-25699) | 502 МБ | 1 | суточный | 460,19 ₽ | нет | Airtel |
-| [Сейшельские о-ва: 1 ГБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-25313) | 1 ГБ | 1 | суточный | 596,06 ₽ | нет | Airtel |
-| [Сейшельские о-ва: 1 ГБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-26765) | 1 ГБ | 1 | суточный | 859,9 ₽ | нет | Airtel |
-| [Сейшельские о-ва: 1 ГБ на 7 дней](https://moresim.online/destinations/seychelles#plan-24513) | 1 ГБ | 7 | пакет | 583,79 ₽ | да | Airtel |
-| [Сейшельские о-ва: 2 ГБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-25700) | 2 ГБ | 1 | суточный | 1325,36 ₽ | нет | Airtel |
-| [Сейшельские о-ва: 2 ГБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-26766) | 2 ГБ | 1 | суточный | 1633,03 ₽ | нет | Airtel |
-| [Сейшельские о-ва: 2 ГБ на 15 дней](https://moresim.online/destinations/seychelles#plan-27379) | 2 ГБ | 15 | пакет | 1071,15 ₽ | да | Airtel |
-| [Сейшельские о-ва: 3 ГБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-26767) | 3 ГБ | 1 | суточный | 2319,37 ₽ | нет | Airtel |
-| [Сейшельские о-ва: 3 ГБ на 15 дней](https://moresim.online/destinations/seychelles#plan-24541) | 3 ГБ | 15 | пакет | 1557,64 ₽ | да | Airtel |
-| [Сейшельские о-ва: 3 ГБ на 30 дней](https://moresim.online/destinations/seychelles#plan-25696) | 3 ГБ | 30 | пакет | 1654,94 ₽ | да | Airtel |
-| [Сейшельские о-ва: 5 ГБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-26768) | 5 ГБ | 1 | суточный | 3005,72 ₽ | нет | Airtel |
-| [Сейшельские о-ва: 5 ГБ на 30 дней](https://moresim.online/destinations/seychelles#plan-24567) | 5 ГБ | 30 | пакет | 2595,49 ₽ | да | Airtel |
-| [Сейшельские о-ва: 10 ГБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-26461) | 10 ГБ | 1 | суточный | 5582,8 ₽ | нет | Airtel |
-| [Сейшельские о-ва: 10 ГБ на 30 дней](https://moresim.online/destinations/seychelles#plan-24591) | 10 ГБ | 30 | пакет | 4737,8 ₽ | да | Airtel |
-| [Сейшельские о-ва: 20 ГБ на 30 дней](https://moresim.online/destinations/seychelles#plan-24885) | 20 ГБ | 30 | пакет | 9086,41 ₽ | да | Airtel |
+| [Сейшельские о-ва: 500 МБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-25699) | 502 МБ | 1 | суточный | 415,76 ₽ | нет | Airtel |
+| [Сейшельские о-ва: 1 ГБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-25313) | 1 ГБ | 1 | суточный | 539,17 ₽ | нет | Airtel |
+| [Сейшельские о-ва: 1 ГБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-26765) | 1 ГБ | 1 | суточный | 776,38 ₽ | нет | Airtel |
+| [Сейшельские о-ва: 1 ГБ на 7 дней](https://moresim.online/destinations/seychelles#plan-24513) | 1 ГБ | 7 | пакет | 526,92 ₽ | да | Airtel |
+| [Сейшельские о-ва: 2 ГБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-25700) | 2 ГБ | 1 | суточный | 1197,39 ₽ | нет | Airtel |
+| [Сейшельские о-ва: 2 ГБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-26766) | 2 ГБ | 1 | суточный | 1474,85 ₽ | нет | Airtel |
+| [Сейшельские о-ва: 2 ГБ на 15 дней](https://moresim.online/destinations/seychelles#plan-27379) | 2 ГБ | 15 | пакет | 968,06 ₽ | да | Airtel |
+| [Сейшельские о-ва: 3 ГБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-26767) | 3 ГБ | 1 | суточный | 2095,43 ₽ | нет | Airtel |
+| [Сейшельские о-ва: 3 ГБ на 15 дней](https://moresim.online/destinations/seychelles#plan-24541) | 3 ГБ | 15 | пакет | 1406,58 ₽ | да | Airtel |
+| [Сейшельские о-ва: 3 ГБ на 30 дней](https://moresim.online/destinations/seychelles#plan-25696) | 3 ГБ | 30 | пакет | 1494,98 ₽ | да | Airtel |
+| [Сейшельские о-ва: 5 ГБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-26768) | 5 ГБ | 1 | суточный | 2716 ₽ | нет | Airtel |
+| [Сейшельские о-ва: 5 ГБ на 30 дней](https://moresim.online/destinations/seychelles#plan-24567) | 5 ГБ | 30 | пакет | 2344,88 ₽ | да | Airtel |
+| [Сейшельские о-ва: 10 ГБ в день на 1 день](https://moresim.online/destinations/seychelles#plan-26461) | 10 ГБ | 1 | суточный | 5044,26 ₽ | нет | Airtel |
+| [Сейшельские о-ва: 10 ГБ на 30 дней](https://moresim.online/destinations/seychelles#plan-24591) | 10 ГБ | 30 | пакет | 4281,01 ₽ | да | Airtel |
+| [Сейшельские о-ва: 20 ГБ на 30 дней](https://moresim.online/destinations/seychelles#plan-24885) | 20 ГБ | 30 | пакет | 8208,41 ₽ | да | Airtel |
 
-Цены проверены: 2026-12-14.
+Цены проверены: 2026-12-16.
 
 ## Сколько гигабайт нужно на поездку
 

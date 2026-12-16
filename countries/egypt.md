@@ -2,31 +2,31 @@
 
 Страница направления: https://moresim.online/destinations/egypt
 
-Цена «от»: 239,3 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 216,2 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Египет: 100 МБ на 7 дней](https://moresim.online/destinations/egypt#plan-25400) | 102 МБ | 7 | пакет | 55,22 ₽ | да | Orange |
-| [Египет: 500 МБ в день на 1 день](https://moresim.online/destinations/egypt#plan-25278) | 502 МБ | 1 | суточный | 184,08 ₽ | нет | Orange |
-| [Египет: 500 МБ на 7 дней](https://moresim.online/destinations/egypt#plan-25805) | 502 МБ | 7 | пакет | 184,08 ₽ | да | Orange |
-| [Египет: 1 ГБ в день на 1 день](https://moresim.online/destinations/egypt#plan-25244) | 1 ГБ | 1 | суточный | 267,35 ₽ | нет | Orange |
-| [Египет: 1 ГБ в день на 1 день](https://moresim.online/destinations/egypt#plan-26194) | 1 ГБ | 1 | суточный | 331,34 ₽ | нет | Orange |
-| [Египет: 1 ГБ на 7 дней](https://moresim.online/destinations/egypt#plan-24502) | 1 ГБ | 7 | пакет | 239,3 ₽ | да | Orange |
-| [Египет: 2 ГБ в день на 1 день](https://moresim.online/destinations/egypt#plan-25234) | 2 ГБ | 1 | суточный | 515,42 ₽ | нет | Orange |
-| [Египет: 2 ГБ в день на 1 день](https://moresim.online/destinations/egypt#plan-26195) | 2 ГБ | 1 | суточный | 644,27 ₽ | нет | Orange |
-| [Египет: 2 ГБ на 15 дней](https://moresim.online/destinations/egypt#plan-27326) | 2 ГБ | 15 | пакет | 647,78 ₽ | да | Orange |
-| [Египет: 3 ГБ в день на 1 день](https://moresim.online/destinations/egypt#plan-26337) | 3 ГБ | 1 | суточный | 769,62 ₽ | нет | Orange |
-| [Египет: 3 ГБ в день на 1 день](https://moresim.online/destinations/egypt#plan-26568) | 3 ГБ | 1 | суточный | 848,51 ₽ | нет | Orange |
-| [Египет: 3 ГБ на 15 дней](https://moresim.online/destinations/egypt#plan-24530) | 3 ГБ | 15 | пакет | 699,49 ₽ | да | Orange |
-| [Египет: 3 ГБ на 30 дней](https://moresim.online/destinations/egypt#plan-25210) | 3 ГБ | 30 | пакет | 865,16 ₽ | да | Orange |
-| [Египет: 5 ГБ на 30 дней](https://moresim.online/destinations/egypt#plan-24558) | 5 ГБ | 30 | пакет | 1012,43 ₽ | да | Orange |
-| [Египет: 10 ГБ в день на 1 день](https://moresim.online/destinations/egypt#plan-26218) | 10 ГБ | 1 | суточный | 1969,63 ₽ | нет | Orange |
-| [Египет: 10 ГБ на 30 дней](https://moresim.online/destinations/egypt#plan-24583) | 10 ГБ | 30 | пакет | 2245,74 ₽ | да | Orange |
-| [Египет: 20 ГБ на 30 дней](https://moresim.online/destinations/egypt#plan-25211) | 20 ГБ | 30 | пакет | 3865,62 ₽ | да | Orange |
+| [Египет: 100 МБ на 7 дней](https://moresim.online/destinations/egypt#plan-25400) | 102 МБ | 7 | пакет | 49,89 ₽ | да | Orange |
+| [Египет: 500 МБ в день на 1 день](https://moresim.online/destinations/egypt#plan-25278) | 502 МБ | 1 | суточный | 166,3 ₽ | нет | Orange |
+| [Египет: 500 МБ на 7 дней](https://moresim.online/destinations/egypt#plan-25805) | 502 МБ | 7 | пакет | 166,3 ₽ | да | Orange |
+| [Египет: 1 ГБ в день на 1 день](https://moresim.online/destinations/egypt#plan-25244) | 1 ГБ | 1 | суточный | 241,58 ₽ | нет | Orange |
+| [Египет: 1 ГБ в день на 1 день](https://moresim.online/destinations/egypt#plan-26194) | 1 ГБ | 1 | суточный | 299,35 ₽ | нет | Orange |
+| [Египет: 1 ГБ на 7 дней](https://moresim.online/destinations/egypt#plan-24502) | 1 ГБ | 7 | пакет | 216,2 ₽ | да | Orange |
+| [Египет: 2 ГБ в день на 1 день](https://moresim.online/destinations/egypt#plan-25234) | 2 ГБ | 1 | суточный | 465,65 ₽ | нет | Orange |
+| [Египет: 2 ГБ в день на 1 день](https://moresim.online/destinations/egypt#plan-26195) | 2 ГБ | 1 | суточный | 582,06 ₽ | нет | Orange |
+| [Египет: 2 ГБ на 15 дней](https://moresim.online/destinations/egypt#plan-27326) | 2 ГБ | 15 | пакет | 432,39 ₽ | да | Orange |
+| [Египет: 3 ГБ в день на 1 день](https://moresim.online/destinations/egypt#plan-26337) | 3 ГБ | 1 | суточный | 694,98 ₽ | нет | Orange |
+| [Египет: 3 ГБ в день на 1 день](https://moresim.online/destinations/egypt#plan-26568) | 3 ГБ | 1 | суточный | 766,75 ₽ | нет | Orange |
+| [Египет: 3 ГБ на 15 дней](https://moresim.online/destinations/egypt#plan-24530) | 3 ГБ | 15 | пакет | 598,69 ₽ | да | Orange |
+| [Египет: 3 ГБ на 30 дней](https://moresim.online/destinations/egypt#plan-25210) | 3 ГБ | 30 | пакет | 648,59 ₽ | да | Orange |
+| [Египет: 5 ГБ на 30 дней](https://moresim.online/destinations/egypt#plan-24558) | 5 ГБ | 30 | пакет | 914,67 ₽ | да | Orange |
+| [Египет: 10 ГБ в день на 1 день](https://moresim.online/destinations/egypt#plan-26218) | 10 ГБ | 1 | суточный | 1330,43 ₽ | нет | Orange |
+| [Египет: 10 ГБ на 30 дней](https://moresim.online/destinations/egypt#plan-24583) | 10 ГБ | 30 | пакет | 1646,41 ₽ | да | Orange |
+| [Египет: 20 ГБ на 30 дней](https://moresim.online/destinations/egypt#plan-25211) | 20 ГБ | 30 | пакет | 2827,17 ₽ | да | Orange |
 
-Цены проверены: 2026-12-14.
+Цены проверены: 2026-12-16.
 
 ## Сколько гигабайт нужно на поездку
 
