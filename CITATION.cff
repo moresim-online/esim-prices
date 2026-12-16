@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "MoreSim eSIM prices"
+type: dataset
+authors:
+  - name: "MoreSim"
+    website: "https://moresim.online"
+license: CC-BY-4.0
+url: "https://moresim.online"
+repository-code: "https://github.com/moresim-online/esim-prices"
+abstract: "Daily open dataset of MoreSim travel eSIM prices (data-only plans) for 200+ destinations, in RUB."
+keywords:
+  - esim
+  - travel
+  - prices
+  - roaming
+date-released: "2026-12-15"

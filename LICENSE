@@ -1,0 +1,18 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The data in this repository (data/, countries/, CHANGELOG.md, README.md) is
+licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt it for any purpose, including commercially, provided
+you give appropriate credit. Attribution: "MoreSim, moresim.online", with a
+link to https://moresim.online where possible.
+
+Данные распространяются по лицензии CC BY 4.0. При использовании укажите
+источник: «MoreSim, moresim.online» и, где возможно, ссылку на
+https://moresim.online.
+
+Prices are informational; the price shown at checkout on moresim.online is
+authoritative. Operator roaming prices belong to the respective operators and
+are quoted with links to their public pages.
+
+The scripts in scripts/ and test/ are provided under the same terms.

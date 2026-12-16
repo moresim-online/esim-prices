@@ -1,0 +1,1863 @@
+{
+  "captured": "2026-12-14",
+  "region": "Москва",
+  "note": "Цены роуминга операторов РФ (регион Москва), переписаны со страниц операторов; источник — блок «Роуминг или eSIM» на страницах направлений moresim.online.",
+  "hand_content_slugs": [
+    "armenia",
+    "azerbaijan",
+    "belarus",
+    "china",
+    "cyprus",
+    "dominican-republic",
+    "egypt",
+    "france",
+    "georgia",
+    "germany",
+    "greece",
+    "hong-kong-sar-china",
+    "india",
+    "indonesia",
+    "israel",
+    "italy",
+    "japan",
+    "kazakhstan",
+    "kyrgyzstan",
+    "malaysia",
+    "maldives",
+    "mauritius",
+    "mexico",
+    "mongolia",
+    "montenegro",
+    "oman",
+    "philippines",
+    "qatar",
+    "serbia",
+    "seychelles",
+    "singapore",
+    "south-korea",
+    "spain",
+    "sri-lanka",
+    "tanzania",
+    "thailand",
+    "tunisia",
+    "turkey",
+    "united-arab-emirates",
+    "uzbekistan",
+    "vietnam"
+  ],
+  "operators": {
+    "mts": {
+      "name": "МТС",
+      "name_en": "MTS"
+    },
+    "megafon": {
+      "name": "МегаФон",
+      "name_en": "MegaFon"
+    },
+    "beeline": {
+      "name": "Билайн",
+      "name_en": "Beeline"
+    },
+    "t2": {
+      "name": "Т2",
+      "name_en": "T2"
+    }
+  },
+  "destinations": [
+    {
+      "slug": "turkey",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ в Турции»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 303,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-v-turcii",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 5 ГБ на 30 дней",
+          "gb": 5,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/turkey/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "egypt",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ в Египте»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 443,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-v-egipte",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 5 ГБ на 30 дней",
+          "gb": 5,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Интернет на день: 1 ГБ в сутки",
+          "gb": 1,
+          "days": 1,
+          "price": 450,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/egypt/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/egypt/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "united-arab-emirates",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 3 ГБ на поездку до 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/united-arab-emirates/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ в Азии»: 5 ГБ на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 1150,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-v-azii",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "thailand",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 5 ГБ на 30 дней",
+          "gb": 5,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/thailand/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ в Азии»: 5 ГБ на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 1150,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-v-azii",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "georgia",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 3 дня",
+          "gb": 1,
+          "days": 3,
+          "price": 750,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет S на поездку»: 3 ГБ, поездка до 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/georgia/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "china",
+      "plans": [
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/china/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 5 ГБ на 30 дней",
+          "gb": 5,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ в Азии»: 5 ГБ на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 1150,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-v-azii",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "vietnam",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 5 ГБ на 30 дней",
+          "gb": 5,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/vietnam/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ в Азии»: 5 ГБ на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 1150,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-v-azii",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "armenia",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет S на поездку»: 3 ГБ на 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/armenia/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "indonesia",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ в Азии»: 5 ГБ на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 1150,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-v-azii",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 3 ГБ на 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/indonesia/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "sri-lanka",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет S на поездку»: 1 ГБ на 30 дней",
+          "gb": 1,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/sri-lanka/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ в Азии»: 5 ГБ на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 1150,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-v-azii",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "kazakhstan",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет S»: 3 ГБ на поездку до 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Интернет в Казахстане: 1 ГБ на сутки",
+          "gb": 1,
+          "days": 1,
+          "price": 450,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/kazakhstan/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/kazakhstan/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "japan",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 3 ГБ на 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/japan/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "south-korea",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ в Азии»: 5 ГБ на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 1150,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-v-azii",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 5 ГБ на 30 дней",
+          "gb": 5,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/koreya/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "maldives",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет S на поездку»: 500 МБ на 30 дней",
+          "gb": 0.5,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/maldives/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "uzbekistan",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 10 ГБ на 30 дней",
+          "gb": 10,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/uzbekistan/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "kyrgyzstan",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет S»: 3 ГБ на поездку до 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/kyrgyzstan/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "montenegro",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 3 ГБ на 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/montenegro/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "serbia",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 5 ГБ на 14 дней",
+          "gb": 5,
+          "days": 14,
+          "price": 2600,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет S на поездку»: 1 ГБ, поездка до 30 дней",
+          "gb": 1,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 3 ГБ, поездка до 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/serbia/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "cyprus",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 5 ГБ на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2300,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 3 ГБ на поездку до 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/cyprus/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "greece",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 5 ГБ на 14 дней",
+          "gb": 5,
+          "days": 14,
+          "price": 2600,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет S на поездку»: 1 ГБ, поездка до 30 дней",
+          "gb": 1,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 5 ГБ на 30 дней",
+          "gb": 5,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/greece/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "india",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 1 ГБ до 30 дней",
+          "gb": 1,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "beeline",
+          "label": "Пакет 5 ГБ и 30 минут на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2750,
+          "url": "https://moskva.beeline.ru/customers/products/mobile/roaming/rouming-po-miru/region/india/",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "italy",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 5 ГБ на 14 дней",
+          "gb": 5,
+          "days": 14,
+          "price": 2600,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет S на поездку»: 1 ГБ, поездка до 30 дней",
+          "gb": 1,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 5 ГБ на 30 дней",
+          "gb": 5,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "spain",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 5 ГБ на 14 дней",
+          "gb": 5,
+          "days": 14,
+          "price": 2600,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет S на поездку»: 1 ГБ, поездка до 30 дней",
+          "gb": 1,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 3 ГБ на 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "france",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 5 ГБ на 14 дней",
+          "gb": 5,
+          "days": 14,
+          "price": 2600,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет S на поездку»: 1 ГБ, поездка до 30 дней",
+          "gb": 1,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 5 ГБ на 30 дней",
+          "gb": 5,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "israel",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 5 ГБ на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2300,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 5 ГБ на 14 дней",
+          "gb": 5,
+          "days": 14,
+          "price": 2600,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 5 ГБ на поездку до 30 дней",
+          "gb": 5,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "malaysia",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 3 ГБ на 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "philippines",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 1 ГБ на 30 дней",
+          "gb": 1,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "tunisia",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 1 ГБ на 30 дней",
+          "gb": 1,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "qatar",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 5 ГБ на 30 дней",
+          "gb": 5,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "germany",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 5 ГБ на 14 дней",
+          "gb": 5,
+          "days": 14,
+          "price": 2600,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет S на поездку»: 1 ГБ на 30 дней",
+          "gb": 1,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 5 ГБ на 30 дней",
+          "gb": 5,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "azerbaijan",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет S на поездку»: 3 ГБ, поездка до 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-14",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "seychelles",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет S на поездку»: 500 МБ на 30 дней",
+          "gb": 0.5,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 1 ГБ на 30 дней",
+          "gb": 1,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "tanzania",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет S на поездку»: 500 МБ на 30 дней",
+          "gb": 0.5,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "mauritius",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет S на поездку»: 500 МБ на 30 дней",
+          "gb": 0.5,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 1 ГБ на 30 дней",
+          "gb": 1,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "dominican-republic",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 5 ГБ на 14 дней",
+          "gb": 5,
+          "days": 14,
+          "price": 2600,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 5 ГБ на 30 дней",
+          "gb": 5,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "mexico",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 1 ГБ на 30 дней",
+          "gb": 1,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        }
+      ]
+    },
+    {
+      "slug": "singapore",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ в Азии»: 5 ГБ на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 1150,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-v-azii",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ в Азии»: 10 ГБ на 14 дней",
+          "gb": 10,
+          "days": 14,
+          "price": 1950,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-v-azii",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 3 ГБ на 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "hong-kong-sar-china",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 5 ГБ на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2300,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 5 ГБ на 30 дней",
+          "gb": 5,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "belarus",
+      "plans": [
+        {
+          "operator": "megafon",
+          "label": "«Интернет S на поездку»: 3 ГБ, поездка до 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 999,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_s_na_poezdku.html",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M на поездку»: 10 ГБ, поездка до 30 дней",
+          "gb": 10,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "mongolia",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 5 ГБ на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2300,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 5 ГБ на 14 дней",
+          "gb": 5,
+          "days": 14,
+          "price": 2600,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 10 ГБ на 14 дней",
+          "gb": 10,
+          "days": 14,
+          "price": 3900,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "megafon",
+          "label": "«Интернет M»: 3 ГБ на поездку до 30 дней",
+          "gb": 3,
+          "days": 30,
+          "price": 1799,
+          "url": "https://moscow.megafon.ru/roaming/world/internet_m_na_poezdku.html",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "t2",
+          "label": "5 ГБ в международном роуминге в избранных странах",
+          "gb": 5,
+          "days": 14,
+          "price": 2400,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        },
+        {
+          "operator": "t2",
+          "label": "10 ГБ в международном роуминге в избранных странах",
+          "gb": 10,
+          "days": 30,
+          "price": 3900,
+          "url": "https://msk.t2.ru/promo/online-abroad",
+          "checked": "2026-12-14",
+          "owner_screenshot": true
+        }
+      ]
+    },
+    {
+      "slug": "oman",
+      "plans": [
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 1 ГБ на 7 дней",
+          "gb": 1,
+          "days": 7,
+          "price": 850,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        },
+        {
+          "operator": "mts",
+          "label": "«Пакеты ГБ за границей»: 5 ГБ на 7 дней",
+          "gb": 5,
+          "days": 7,
+          "price": 2300,
+          "url": "https://moskva.mts.ru/personal/mobilnaya-svyaz/uslugi/mobilnaya-svyaz/pakety-gb-za-granicej",
+          "checked": "2026-12-15",
+          "owner_screenshot": false
+        }
+      ]
+    }
+  ]
+}

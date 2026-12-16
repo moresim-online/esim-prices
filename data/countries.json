@@ -1,0 +1,1837 @@
+{
+  "source": "https://moresim.online/ai/plans.json",
+  "updated": "2026-12-14",
+  "currency": "RUB",
+  "licence": "CC BY 4.0",
+  "attribution": "MoreSim, moresim.online",
+  "count": 203,
+  "countries": [
+    {
+      "slug": "afghanistan",
+      "kind": "country",
+      "name_ru": "Афганистан",
+      "name_en": "Afghanistan",
+      "price_from_rub": 274.36,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/afghanistan"
+    },
+    {
+      "slug": "aland-islands",
+      "kind": "country",
+      "name_ru": "Аландские о-ва",
+      "name_en": "Åland Islands",
+      "price_from_rub": 248.94,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/aland-islands"
+    },
+    {
+      "slug": "albania",
+      "kind": "country",
+      "name_ru": "Албания",
+      "name_en": "Albania",
+      "price_from_rub": 163.92,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/albania"
+    },
+    {
+      "slug": "algeria",
+      "kind": "country",
+      "name_ru": "Алжир",
+      "name_en": "Algeria",
+      "price_from_rub": 180.57,
+      "plans": 17,
+      "url": "https://moresim.online/destinations/algeria"
+    },
+    {
+      "slug": "andorra",
+      "kind": "country",
+      "name_ru": "Андорра",
+      "name_en": "Andorra",
+      "price_from_rub": 386.56,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/andorra"
+    },
+    {
+      "slug": "angola",
+      "kind": "country",
+      "name_ru": "Ангола",
+      "name_en": "Angola",
+      "price_from_rub": 1717.18,
+      "plans": 9,
+      "url": "https://moresim.online/destinations/angola"
+    },
+    {
+      "slug": "anguilla",
+      "kind": "country",
+      "name_ru": "Ангилья",
+      "name_en": "Anguilla",
+      "price_from_rub": 945.81,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/anguilla"
+    },
+    {
+      "slug": "antigua-barbuda",
+      "kind": "country",
+      "name_ru": "Антигуа и Барбуда",
+      "name_en": "Antigua & Barbuda",
+      "price_from_rub": 1036.09,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/antigua-barbuda"
+    },
+    {
+      "slug": "argentina",
+      "kind": "country",
+      "name_ru": "Аргентина",
+      "name_en": "Argentina",
+      "price_from_rub": 299.78,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/argentina"
+    },
+    {
+      "slug": "armenia",
+      "kind": "country",
+      "name_ru": "Армения",
+      "name_en": "Armenia",
+      "price_from_rub": 202.49,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/armenia"
+    },
+    {
+      "slug": "aruba",
+      "kind": "country",
+      "name_ru": "Аруба",
+      "name_en": "Aruba",
+      "price_from_rub": 1539.24,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/aruba"
+    },
+    {
+      "slug": "australia",
+      "kind": "country",
+      "name_ru": "Австралия",
+      "name_en": "Australia",
+      "price_from_rub": 128.85,
+      "plans": 30,
+      "url": "https://moresim.online/destinations/australia"
+    },
+    {
+      "slug": "australia-asia",
+      "kind": "region",
+      "name_ru": "Австралия и Азия",
+      "name_en": "Australia & Asia",
+      "price_from_rub": 279.62,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/regions/australia-asia"
+    },
+    {
+      "slug": "austria",
+      "kind": "country",
+      "name_ru": "Австрия",
+      "name_en": "Austria",
+      "price_from_rub": 105.19,
+      "plans": 17,
+      "url": "https://moresim.online/destinations/austria"
+    },
+    {
+      "slug": "azerbaijan",
+      "kind": "country",
+      "name_ru": "Азербайджан",
+      "name_en": "Azerbaijan",
+      "price_from_rub": 319.94,
+      "plans": 17,
+      "url": "https://moresim.online/destinations/azerbaijan"
+    },
+    {
+      "slug": "bahamas",
+      "kind": "country",
+      "name_ru": "Багамы",
+      "name_en": "Bahamas",
+      "price_from_rub": 1277.15,
+      "plans": 9,
+      "url": "https://moresim.online/destinations/bahamas"
+    },
+    {
+      "slug": "bahrain",
+      "kind": "country",
+      "name_ru": "Бахрейн",
+      "name_en": "Bahrain",
+      "price_from_rub": 287.51,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/bahrain"
+    },
+    {
+      "slug": "bangladesh",
+      "kind": "country",
+      "name_ru": "Бангладеш",
+      "name_en": "Bangladesh",
+      "price_from_rub": 163.92,
+      "plans": 12,
+      "url": "https://moresim.online/destinations/bangladesh"
+    },
+    {
+      "slug": "barbados",
+      "kind": "country",
+      "name_ru": "Барбадос",
+      "name_en": "Barbados",
+      "price_from_rub": 927.4,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/barbados"
+    },
+    {
+      "slug": "belarus",
+      "kind": "country",
+      "name_ru": "Беларусь",
+      "name_en": "Belarus",
+      "price_from_rub": 180.57,
+      "plans": 12,
+      "url": "https://moresim.online/destinations/belarus"
+    },
+    {
+      "slug": "belgium",
+      "kind": "country",
+      "name_ru": "Бельгия",
+      "name_en": "Belgium",
+      "price_from_rub": 105.19,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/belgium"
+    },
+    {
+      "slug": "belize",
+      "kind": "country",
+      "name_ru": "Белиз",
+      "name_en": "Belize",
+      "price_from_rub": 1596.21,
+      "plans": 9,
+      "url": "https://moresim.online/destinations/belize"
+    },
+    {
+      "slug": "benin",
+      "kind": "country",
+      "name_ru": "Бенин",
+      "name_en": "Benin",
+      "price_from_rub": 734.56,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/benin"
+    },
+    {
+      "slug": "bermuda",
+      "kind": "country",
+      "name_ru": "Бермудские о-ва",
+      "name_en": "Bermuda",
+      "price_from_rub": 987.01,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/bermuda"
+    },
+    {
+      "slug": "bhutan",
+      "kind": "country",
+      "name_ru": "Бутан",
+      "name_en": "Bhutan",
+      "price_from_rub": 458.44,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/bhutan"
+    },
+    {
+      "slug": "bolivia",
+      "kind": "country",
+      "name_ru": "Боливия",
+      "name_en": "Bolivia",
+      "price_from_rub": 908.99,
+      "plans": 8,
+      "url": "https://moresim.online/destinations/bolivia"
+    },
+    {
+      "slug": "bosnia-herzegovina",
+      "kind": "country",
+      "name_ru": "Босния и Герцеговина",
+      "name_en": "Bosnia & Herzegovina",
+      "price_from_rub": 283.13,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/bosnia-herzegovina"
+    },
+    {
+      "slug": "botswana",
+      "kind": "country",
+      "name_ru": "Ботсвана",
+      "name_en": "Botswana",
+      "price_from_rub": 883.57,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/botswana"
+    },
+    {
+      "slug": "brazil",
+      "kind": "country",
+      "name_ru": "Бразилия",
+      "name_en": "Brazil",
+      "price_from_rub": 235.79,
+      "plans": 18,
+      "url": "https://moresim.online/destinations/brazil"
+    },
+    {
+      "slug": "british-virgin-islands",
+      "kind": "country",
+      "name_ru": "Виргинские о-ва (Великобритания)",
+      "name_en": "British Virgin Islands",
+      "price_from_rub": 1122.87,
+      "plans": 9,
+      "url": "https://moresim.online/destinations/british-virgin-islands"
+    },
+    {
+      "slug": "brunei",
+      "kind": "country",
+      "name_ru": "Бруней",
+      "name_en": "Brunei",
+      "price_from_rub": 525.06,
+      "plans": 9,
+      "url": "https://moresim.online/destinations/brunei"
+    },
+    {
+      "slug": "bulgaria",
+      "kind": "country",
+      "name_ru": "Болгария",
+      "name_en": "Bulgaria",
+      "price_from_rub": 105.19,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/bulgaria"
+    },
+    {
+      "slug": "burkina-faso",
+      "kind": "country",
+      "name_ru": "Буркина-Фасо",
+      "name_en": "Burkina Faso",
+      "price_from_rub": 837.99,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/burkina-faso"
+    },
+    {
+      "slug": "cambodia",
+      "kind": "country",
+      "name_ru": "Камбоджа",
+      "name_en": "Cambodia",
+      "price_from_rub": 165.67,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/cambodia"
+    },
+    {
+      "slug": "cameroon",
+      "kind": "country",
+      "name_ru": "Камерун",
+      "name_en": "Cameroon",
+      "price_from_rub": 828.35,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/cameroon"
+    },
+    {
+      "slug": "canada",
+      "kind": "country",
+      "name_ru": "Канада",
+      "name_en": "Canada",
+      "price_from_rub": 270.86,
+      "plans": 33,
+      "url": "https://moresim.online/destinations/canada"
+    },
+    {
+      "slug": "cape-verde",
+      "kind": "country",
+      "name_ru": "Кабо-Верде",
+      "name_en": "Cape Verde",
+      "price_from_rub": 1616.37,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/cape-verde"
+    },
+    {
+      "slug": "caribbean-islands",
+      "kind": "region",
+      "name_ru": "Карибские острова",
+      "name_en": "Caribbean",
+      "price_from_rub": 977.36,
+      "plans": 7,
+      "url": "https://moresim.online/destinations/regions/caribbean-islands"
+    },
+    {
+      "slug": "caribbean-netherlands",
+      "kind": "country",
+      "name_ru": "Бонэйр, Синт-Эстатиус и Саба",
+      "name_en": "Caribbean Netherlands",
+      "price_from_rub": 950.19,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/caribbean-netherlands"
+    },
+    {
+      "slug": "cayman-islands",
+      "kind": "country",
+      "name_ru": "о-ва Кайман",
+      "name_en": "Cayman Islands",
+      "price_from_rub": 1040.48,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/cayman-islands"
+    },
+    {
+      "slug": "central-african-republic",
+      "kind": "country",
+      "name_ru": "ЦАР",
+      "name_en": "Central African Republic",
+      "price_from_rub": 791.53,
+      "plans": 3,
+      "url": "https://moresim.online/destinations/central-african-republic"
+    },
+    {
+      "slug": "chad",
+      "kind": "country",
+      "name_ru": "Чад",
+      "name_en": "Chad",
+      "price_from_rub": 662.68,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/chad"
+    },
+    {
+      "slug": "chile",
+      "kind": "country",
+      "name_ru": "Чили",
+      "name_en": "Chile",
+      "price_from_rub": 299.78,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/chile"
+    },
+    {
+      "slug": "china",
+      "kind": "country",
+      "name_ru": "Китай",
+      "name_en": "China",
+      "price_from_rub": 128.85,
+      "plans": 35,
+      "url": "https://moresim.online/destinations/china"
+    },
+    {
+      "slug": "colombia",
+      "kind": "country",
+      "name_ru": "Колумбия",
+      "name_en": "Colombia",
+      "price_from_rub": 299.78,
+      "plans": 13,
+      "url": "https://moresim.online/destinations/colombia"
+    },
+    {
+      "slug": "congo-brazzaville",
+      "kind": "country",
+      "name_ru": "Конго",
+      "name_en": "Congo - Brazzaville",
+      "price_from_rub": 802.93,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/congo-brazzaville"
+    },
+    {
+      "slug": "congo-kinshasa",
+      "kind": "country",
+      "name_ru": "ДР Конго",
+      "name_en": "Congo - Kinshasa",
+      "price_from_rub": 528.56,
+      "plans": 13,
+      "url": "https://moresim.online/destinations/congo-kinshasa"
+    },
+    {
+      "slug": "costa-rica",
+      "kind": "country",
+      "name_ru": "Коста-Рика",
+      "name_en": "Costa Rica",
+      "price_from_rub": 353.25,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/costa-rica"
+    },
+    {
+      "slug": "cote-divoire",
+      "kind": "country",
+      "name_ru": "Кот-д’Ивуар",
+      "name_en": "Côte d’Ivoire",
+      "price_from_rub": 938.79,
+      "plans": 7,
+      "url": "https://moresim.online/destinations/cote-divoire"
+    },
+    {
+      "slug": "croatia",
+      "kind": "country",
+      "name_ru": "Хорватия",
+      "name_en": "Croatia",
+      "price_from_rub": 105.19,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/croatia"
+    },
+    {
+      "slug": "curacao",
+      "kind": "country",
+      "name_ru": "Кюрасао",
+      "name_en": "Curaçao",
+      "price_from_rub": 852.01,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/curacao"
+    },
+    {
+      "slug": "cyprus",
+      "kind": "country",
+      "name_ru": "Кипр",
+      "name_en": "Cyprus",
+      "price_from_rub": 105.19,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/cyprus"
+    },
+    {
+      "slug": "czechia",
+      "kind": "country",
+      "name_ru": "Чехия",
+      "name_en": "Czechia",
+      "price_from_rub": 105.19,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/czechia"
+    },
+    {
+      "slug": "denmark",
+      "kind": "country",
+      "name_ru": "Дания",
+      "name_en": "Denmark",
+      "price_from_rub": 105.19,
+      "plans": 17,
+      "url": "https://moresim.online/destinations/denmark"
+    },
+    {
+      "slug": "dominica",
+      "kind": "country",
+      "name_ru": "Доминика",
+      "name_en": "Dominica",
+      "price_from_rub": 958.96,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/dominica"
+    },
+    {
+      "slug": "dominican-republic",
+      "kind": "country",
+      "name_ru": "Доминикана",
+      "name_en": "Dominican Republic",
+      "price_from_rub": 331.34,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/dominican-republic"
+    },
+    {
+      "slug": "ecuador",
+      "kind": "country",
+      "name_ru": "Эквадор",
+      "name_en": "Ecuador",
+      "price_from_rub": 299.78,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/ecuador"
+    },
+    {
+      "slug": "egypt",
+      "kind": "country",
+      "name_ru": "Египет",
+      "name_en": "Egypt",
+      "price_from_rub": 239.3,
+      "plans": 17,
+      "url": "https://moresim.online/destinations/egypt"
+    },
+    {
+      "slug": "el-salvador",
+      "kind": "country",
+      "name_ru": "Сальвадор",
+      "name_en": "El Salvador",
+      "price_from_rub": 299.78,
+      "plans": 7,
+      "url": "https://moresim.online/destinations/el-salvador"
+    },
+    {
+      "slug": "estonia",
+      "kind": "country",
+      "name_ru": "Эстония",
+      "name_en": "Estonia",
+      "price_from_rub": 105.19,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/estonia"
+    },
+    {
+      "slug": "eswatini",
+      "kind": "country",
+      "name_ru": "Эсватини",
+      "name_en": "Eswatini",
+      "price_from_rub": 1546.25,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/eswatini"
+    },
+    {
+      "slug": "ethiopia",
+      "kind": "country",
+      "name_ru": "Эфиопия",
+      "name_en": "Ethiopia",
+      "price_from_rub": 679.33,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/ethiopia"
+    },
+    {
+      "slug": "europe",
+      "kind": "region",
+      "name_ru": "Европа",
+      "name_en": "Europe",
+      "price_from_rub": 113.95,
+      "plans": 70,
+      "url": "https://moresim.online/destinations/regions/europe"
+    },
+    {
+      "slug": "faroe-islands",
+      "kind": "country",
+      "name_ru": "Фарерские о-ва",
+      "name_en": "Faroe Islands",
+      "price_from_rub": 180.57,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/faroe-islands"
+    },
+    {
+      "slug": "fiji",
+      "kind": "country",
+      "name_ru": "Фиджи",
+      "name_en": "Fiji",
+      "price_from_rub": 316.44,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/fiji"
+    },
+    {
+      "slug": "finland",
+      "kind": "country",
+      "name_ru": "Финляндия",
+      "name_en": "Finland",
+      "price_from_rub": 105.19,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/finland"
+    },
+    {
+      "slug": "france",
+      "kind": "country",
+      "name_ru": "Франция",
+      "name_en": "France",
+      "price_from_rub": 128.85,
+      "plans": 18,
+      "url": "https://moresim.online/destinations/france"
+    },
+    {
+      "slug": "french-guiana",
+      "kind": "country",
+      "name_ru": "Французская Гвиана",
+      "name_en": "French Guiana",
+      "price_from_rub": 105.19,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/french-guiana"
+    },
+    {
+      "slug": "french-polynesia",
+      "kind": "country",
+      "name_ru": "Французская Полинезия",
+      "name_en": "French Polynesia",
+      "price_from_rub": 2374.6,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/french-polynesia"
+    },
+    {
+      "slug": "gabon",
+      "kind": "country",
+      "name_ru": "Габон",
+      "name_en": "Gabon",
+      "price_from_rub": 662.68,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/gabon"
+    },
+    {
+      "slug": "gambia",
+      "kind": "country",
+      "name_ru": "Гамбия",
+      "name_en": "Gambia",
+      "price_from_rub": 1452.46,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/gambia"
+    },
+    {
+      "slug": "georgia",
+      "kind": "country",
+      "name_ru": "Грузия",
+      "name_en": "Georgia",
+      "price_from_rub": 158.66,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/georgia"
+    },
+    {
+      "slug": "germany",
+      "kind": "country",
+      "name_ru": "Германия",
+      "name_en": "Germany",
+      "price_from_rub": 105.19,
+      "plans": 18,
+      "url": "https://moresim.online/destinations/germany"
+    },
+    {
+      "slug": "ghana",
+      "kind": "country",
+      "name_ru": "Гана",
+      "name_en": "Ghana",
+      "price_from_rub": 226.15,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/ghana"
+    },
+    {
+      "slug": "gibraltar",
+      "kind": "country",
+      "name_ru": "Гибралтар",
+      "name_en": "Gibraltar",
+      "price_from_rub": 132.36,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/gibraltar"
+    },
+    {
+      "slug": "greece",
+      "kind": "country",
+      "name_ru": "Греция",
+      "name_en": "Greece",
+      "price_from_rub": 105.19,
+      "plans": 20,
+      "url": "https://moresim.online/destinations/greece"
+    },
+    {
+      "slug": "greenland",
+      "kind": "country",
+      "name_ru": "Гренландия",
+      "name_en": "Greenland",
+      "price_from_rub": 1107.97,
+      "plans": 8,
+      "url": "https://moresim.online/destinations/greenland"
+    },
+    {
+      "slug": "grenada",
+      "kind": "country",
+      "name_ru": "Гренада",
+      "name_en": "Grenada",
+      "price_from_rub": 1122.87,
+      "plans": 9,
+      "url": "https://moresim.online/destinations/grenada"
+    },
+    {
+      "slug": "guadeloupe",
+      "kind": "country",
+      "name_ru": "Гваделупа",
+      "name_en": "Guadeloupe",
+      "price_from_rub": 105.19,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/guadeloupe"
+    },
+    {
+      "slug": "guam",
+      "kind": "country",
+      "name_ru": "Гуам",
+      "name_en": "Guam",
+      "price_from_rub": 458.44,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/guam"
+    },
+    {
+      "slug": "guatemala",
+      "kind": "country",
+      "name_ru": "Гватемала",
+      "name_en": "Guatemala",
+      "price_from_rub": 299.78,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/guatemala"
+    },
+    {
+      "slug": "guernsey",
+      "kind": "country",
+      "name_ru": "Гернси",
+      "name_en": "Guernsey",
+      "price_from_rub": 515.42,
+      "plans": 5,
+      "url": "https://moresim.online/destinations/guernsey"
+    },
+    {
+      "slug": "guinea",
+      "kind": "country",
+      "name_ru": "Гвинея",
+      "name_en": "Guinea",
+      "price_from_rub": 801.17,
+      "plans": 9,
+      "url": "https://moresim.online/destinations/guinea"
+    },
+    {
+      "slug": "guinea-bissau",
+      "kind": "country",
+      "name_ru": "Гвинея-Бисау",
+      "name_en": "Guinea-Bissau",
+      "price_from_rub": 791.53,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/guinea-bissau"
+    },
+    {
+      "slug": "guyana",
+      "kind": "country",
+      "name_ru": "Гайана",
+      "name_en": "Guyana",
+      "price_from_rub": 901.98,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/guyana"
+    },
+    {
+      "slug": "haiti",
+      "kind": "country",
+      "name_ru": "Гаити",
+      "name_en": "Haiti",
+      "price_from_rub": 1454.21,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/haiti"
+    },
+    {
+      "slug": "honduras",
+      "kind": "country",
+      "name_ru": "Гондурас",
+      "name_en": "Honduras",
+      "price_from_rub": 299.78,
+      "plans": 13,
+      "url": "https://moresim.online/destinations/honduras"
+    },
+    {
+      "slug": "hong-kong-sar-china",
+      "kind": "country",
+      "name_ru": "Гонконг (САР)",
+      "name_en": "Hong Kong SAR China",
+      "price_from_rub": 128.85,
+      "plans": 19,
+      "url": "https://moresim.online/destinations/hong-kong-sar-china"
+    },
+    {
+      "slug": "hungary",
+      "kind": "country",
+      "name_ru": "Венгрия",
+      "name_en": "Hungary",
+      "price_from_rub": 105.19,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/hungary"
+    },
+    {
+      "slug": "iceland",
+      "kind": "country",
+      "name_ru": "Исландия",
+      "name_en": "Iceland",
+      "price_from_rub": 105.19,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/iceland"
+    },
+    {
+      "slug": "india",
+      "kind": "country",
+      "name_ru": "Индия",
+      "name_en": "India",
+      "price_from_rub": 220.89,
+      "plans": 28,
+      "url": "https://moresim.online/destinations/india"
+    },
+    {
+      "slug": "indonesia",
+      "kind": "country",
+      "name_ru": "Индонезия",
+      "name_en": "Indonesia",
+      "price_from_rub": 128.85,
+      "plans": 28,
+      "url": "https://moresim.online/destinations/indonesia"
+    },
+    {
+      "slug": "iraq",
+      "kind": "country",
+      "name_ru": "Ирак",
+      "name_en": "Iraq",
+      "price_from_rub": 254.2,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/iraq"
+    },
+    {
+      "slug": "ireland",
+      "kind": "country",
+      "name_ru": "Ирландия",
+      "name_en": "Ireland",
+      "price_from_rub": 105.19,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/ireland"
+    },
+    {
+      "slug": "isle-of-man",
+      "kind": "country",
+      "name_ru": "о-в Мэн",
+      "name_en": "Isle of Man",
+      "price_from_rub": 202.49,
+      "plans": 9,
+      "url": "https://moresim.online/destinations/isle-of-man"
+    },
+    {
+      "slug": "israel",
+      "kind": "country",
+      "name_ru": "Израиль",
+      "name_en": "Israel",
+      "price_from_rub": 165.67,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/israel"
+    },
+    {
+      "slug": "italy",
+      "kind": "country",
+      "name_ru": "Италия",
+      "name_en": "Italy",
+      "price_from_rub": 105.19,
+      "plans": 17,
+      "url": "https://moresim.online/destinations/italy"
+    },
+    {
+      "slug": "jamaica",
+      "kind": "country",
+      "name_ru": "Ямайка",
+      "name_en": "Jamaica",
+      "price_from_rub": 918.63,
+      "plans": 8,
+      "url": "https://moresim.online/destinations/jamaica"
+    },
+    {
+      "slug": "japan",
+      "kind": "country",
+      "name_ru": "Япония",
+      "name_en": "Japan",
+      "price_from_rub": 128.85,
+      "plans": 52,
+      "url": "https://moresim.online/destinations/japan"
+    },
+    {
+      "slug": "jersey",
+      "kind": "country",
+      "name_ru": "Джерси",
+      "name_en": "Jersey",
+      "price_from_rub": 128.85,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/jersey"
+    },
+    {
+      "slug": "jordan",
+      "kind": "country",
+      "name_ru": "Иордания",
+      "name_en": "Jordan",
+      "price_from_rub": 342.73,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/jordan"
+    },
+    {
+      "slug": "kazakhstan",
+      "kind": "country",
+      "name_ru": "Казахстан",
+      "name_en": "Kazakhstan",
+      "price_from_rub": 142,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/kazakhstan"
+    },
+    {
+      "slug": "kenya",
+      "kind": "country",
+      "name_ru": "Кения",
+      "name_en": "Kenya",
+      "price_from_rub": 327.83,
+      "plans": 17,
+      "url": "https://moresim.online/destinations/kenya"
+    },
+    {
+      "slug": "kosovo",
+      "kind": "country",
+      "name_ru": "Косово",
+      "name_en": "Kosovo",
+      "price_from_rub": 662.68,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/kosovo"
+    },
+    {
+      "slug": "kuwait",
+      "kind": "country",
+      "name_ru": "Кувейт",
+      "name_en": "Kuwait",
+      "price_from_rub": 250.7,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/kuwait"
+    },
+    {
+      "slug": "kyrgyzstan",
+      "kind": "country",
+      "name_ru": "Киргизия",
+      "name_en": "Kyrgyzstan",
+      "price_from_rub": 138.5,
+      "plans": 12,
+      "url": "https://moresim.online/destinations/kyrgyzstan"
+    },
+    {
+      "slug": "laos",
+      "kind": "country",
+      "name_ru": "Лаос",
+      "name_en": "Laos",
+      "price_from_rub": 242.81,
+      "plans": 24,
+      "url": "https://moresim.online/destinations/laos"
+    },
+    {
+      "slug": "latvia",
+      "kind": "country",
+      "name_ru": "Латвия",
+      "name_en": "Latvia",
+      "price_from_rub": 105.19,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/latvia"
+    },
+    {
+      "slug": "lesotho",
+      "kind": "country",
+      "name_ru": "Лесото",
+      "name_en": "Lesotho",
+      "price_from_rub": 1157.93,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/lesotho"
+    },
+    {
+      "slug": "liberia",
+      "kind": "country",
+      "name_ru": "Либерия",
+      "name_en": "Liberia",
+      "price_from_rub": 791.53,
+      "plans": 4,
+      "url": "https://moresim.online/destinations/liberia"
+    },
+    {
+      "slug": "liechtenstein",
+      "kind": "country",
+      "name_ru": "Лихтенштейн",
+      "name_en": "Liechtenstein",
+      "price_from_rub": 105.19,
+      "plans": 12,
+      "url": "https://moresim.online/destinations/liechtenstein"
+    },
+    {
+      "slug": "lithuania",
+      "kind": "country",
+      "name_ru": "Литва",
+      "name_en": "Lithuania",
+      "price_from_rub": 105.19,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/lithuania"
+    },
+    {
+      "slug": "luxembourg",
+      "kind": "country",
+      "name_ru": "Люксембург",
+      "name_en": "Luxembourg",
+      "price_from_rub": 105.19,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/luxembourg"
+    },
+    {
+      "slug": "macao-sar-china",
+      "kind": "country",
+      "name_ru": "Макао (САР)",
+      "name_en": "Macao SAR China",
+      "price_from_rub": 128.85,
+      "plans": 28,
+      "url": "https://moresim.online/destinations/macao-sar-china"
+    },
+    {
+      "slug": "madagascar",
+      "kind": "country",
+      "name_ru": "Мадагаскар",
+      "name_en": "Madagascar",
+      "price_from_rub": 1015.93,
+      "plans": 4,
+      "url": "https://moresim.online/destinations/madagascar"
+    },
+    {
+      "slug": "malawi",
+      "kind": "country",
+      "name_ru": "Малави",
+      "name_en": "Malawi",
+      "price_from_rub": 662.68,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/malawi"
+    },
+    {
+      "slug": "malaysia",
+      "kind": "country",
+      "name_ru": "Малайзия",
+      "name_en": "Malaysia",
+      "price_from_rub": 128.85,
+      "plans": 23,
+      "url": "https://moresim.online/destinations/malaysia"
+    },
+    {
+      "slug": "maldives",
+      "kind": "country",
+      "name_ru": "Мальдивы",
+      "name_en": "Maldives",
+      "price_from_rub": 1214.91,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/maldives"
+    },
+    {
+      "slug": "mali",
+      "kind": "country",
+      "name_ru": "Мали",
+      "name_en": "Mali",
+      "price_from_rub": 791.53,
+      "plans": 2,
+      "url": "https://moresim.online/destinations/mali"
+    },
+    {
+      "slug": "malta",
+      "kind": "country",
+      "name_ru": "Мальта",
+      "name_en": "Malta",
+      "price_from_rub": 110.45,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/malta"
+    },
+    {
+      "slug": "martinique",
+      "kind": "country",
+      "name_ru": "Мартиника",
+      "name_en": "Martinique",
+      "price_from_rub": 105.19,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/martinique"
+    },
+    {
+      "slug": "mauritania",
+      "kind": "country",
+      "name_ru": "Мавритания",
+      "name_en": "Mauritania",
+      "price_from_rub": 1445.45,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/mauritania"
+    },
+    {
+      "slug": "mauritius",
+      "kind": "country",
+      "name_ru": "Маврикий",
+      "name_en": "Mauritius",
+      "price_from_rub": 336.6,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/mauritius"
+    },
+    {
+      "slug": "mayotte",
+      "kind": "country",
+      "name_ru": "Майотта",
+      "name_en": "Mayotte",
+      "price_from_rub": 105.19,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/mayotte"
+    },
+    {
+      "slug": "mexico",
+      "kind": "country",
+      "name_ru": "Мексика",
+      "name_en": "Mexico",
+      "price_from_rub": 285.76,
+      "plans": 17,
+      "url": "https://moresim.online/destinations/mexico"
+    },
+    {
+      "slug": "moldova",
+      "kind": "country",
+      "name_ru": "Молдова",
+      "name_en": "Moldova",
+      "price_from_rub": 105.19,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/moldova"
+    },
+    {
+      "slug": "monaco",
+      "kind": "country",
+      "name_ru": "Монако",
+      "name_en": "Monaco",
+      "price_from_rub": 2930.34,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/monaco"
+    },
+    {
+      "slug": "mongolia",
+      "kind": "country",
+      "name_ru": "Монголия",
+      "name_en": "Mongolia",
+      "price_from_rub": 510.16,
+      "plans": 13,
+      "url": "https://moresim.online/destinations/mongolia"
+    },
+    {
+      "slug": "montenegro",
+      "kind": "country",
+      "name_ru": "Черногория",
+      "name_en": "Montenegro",
+      "price_from_rub": 174.44,
+      "plans": 12,
+      "url": "https://moresim.online/destinations/montenegro"
+    },
+    {
+      "slug": "montserrat",
+      "kind": "country",
+      "name_ru": "Монтсеррат",
+      "name_en": "Montserrat",
+      "price_from_rub": 985.25,
+      "plans": 9,
+      "url": "https://moresim.online/destinations/montserrat"
+    },
+    {
+      "slug": "morocco",
+      "kind": "country",
+      "name_ru": "Марокко",
+      "name_en": "Morocco",
+      "price_from_rub": 219.14,
+      "plans": 18,
+      "url": "https://moresim.online/destinations/morocco"
+    },
+    {
+      "slug": "mozambique",
+      "kind": "country",
+      "name_ru": "Мозамбик",
+      "name_en": "Mozambique",
+      "price_from_rub": 780.14,
+      "plans": 7,
+      "url": "https://moresim.online/destinations/mozambique"
+    },
+    {
+      "slug": "nauru",
+      "kind": "country",
+      "name_ru": "Науру",
+      "name_en": "Nauru",
+      "price_from_rub": 383.06,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/nauru"
+    },
+    {
+      "slug": "nepal",
+      "kind": "country",
+      "name_ru": "Непал",
+      "name_en": "Nepal",
+      "price_from_rub": 356.76,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/nepal"
+    },
+    {
+      "slug": "netherlands",
+      "kind": "country",
+      "name_ru": "Нидерланды",
+      "name_en": "Netherlands",
+      "price_from_rub": 113.95,
+      "plans": 17,
+      "url": "https://moresim.online/destinations/netherlands"
+    },
+    {
+      "slug": "new-caledonia",
+      "kind": "country",
+      "name_ru": "Новая Каледония",
+      "name_en": "New Caledonia",
+      "price_from_rub": 4215.37,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/new-caledonia"
+    },
+    {
+      "slug": "new-zealand",
+      "kind": "country",
+      "name_ru": "Новая Зеландия",
+      "name_en": "New Zealand",
+      "price_from_rub": 156.9,
+      "plans": 17,
+      "url": "https://moresim.online/destinations/new-zealand"
+    },
+    {
+      "slug": "nicaragua",
+      "kind": "country",
+      "name_ru": "Никарагуа",
+      "name_en": "Nicaragua",
+      "price_from_rub": 299.78,
+      "plans": 13,
+      "url": "https://moresim.online/destinations/nicaragua"
+    },
+    {
+      "slug": "niger",
+      "kind": "country",
+      "name_ru": "Нигер",
+      "name_en": "Niger",
+      "price_from_rub": 662.68,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/niger"
+    },
+    {
+      "slug": "nigeria",
+      "kind": "country",
+      "name_ru": "Нигерия",
+      "name_en": "Nigeria",
+      "price_from_rub": 525.06,
+      "plans": 12,
+      "url": "https://moresim.online/destinations/nigeria"
+    },
+    {
+      "slug": "north-macedonia",
+      "kind": "country",
+      "name_ru": "Северная Македония",
+      "name_en": "North Macedonia",
+      "price_from_rub": 213.88,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/north-macedonia"
+    },
+    {
+      "slug": "norway",
+      "kind": "country",
+      "name_ru": "Норвегия",
+      "name_en": "Norway",
+      "price_from_rub": 105.19,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/norway"
+    },
+    {
+      "slug": "oman",
+      "kind": "country",
+      "name_ru": "Оман",
+      "name_en": "Oman",
+      "price_from_rub": 294.52,
+      "plans": 13,
+      "url": "https://moresim.online/destinations/oman"
+    },
+    {
+      "slug": "pakistan",
+      "kind": "country",
+      "name_ru": "Пакистан",
+      "name_en": "Pakistan",
+      "price_from_rub": 143.76,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/pakistan"
+    },
+    {
+      "slug": "panama",
+      "kind": "country",
+      "name_ru": "Панама",
+      "name_en": "Panama",
+      "price_from_rub": 653.91,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/panama"
+    },
+    {
+      "slug": "papua-new-guinea",
+      "kind": "country",
+      "name_ru": "Папуа — Новая Гвинея",
+      "name_en": "Papua New Guinea",
+      "price_from_rub": 510.16,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/papua-new-guinea"
+    },
+    {
+      "slug": "paraguay",
+      "kind": "country",
+      "name_ru": "Парагвай",
+      "name_en": "Paraguay",
+      "price_from_rub": 299.78,
+      "plans": 13,
+      "url": "https://moresim.online/destinations/paraguay"
+    },
+    {
+      "slug": "peru",
+      "kind": "country",
+      "name_ru": "Перу",
+      "name_en": "Peru",
+      "price_from_rub": 299.78,
+      "plans": 17,
+      "url": "https://moresim.online/destinations/peru"
+    },
+    {
+      "slug": "philippines",
+      "kind": "country",
+      "name_ru": "Филиппины",
+      "name_en": "Philippines",
+      "price_from_rub": 156.9,
+      "plans": 19,
+      "url": "https://moresim.online/destinations/philippines"
+    },
+    {
+      "slug": "poland",
+      "kind": "country",
+      "name_ru": "Польша",
+      "name_en": "Poland",
+      "price_from_rub": 105.19,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/poland"
+    },
+    {
+      "slug": "portugal",
+      "kind": "country",
+      "name_ru": "Португалия",
+      "name_en": "Portugal",
+      "price_from_rub": 105.19,
+      "plans": 17,
+      "url": "https://moresim.online/destinations/portugal"
+    },
+    {
+      "slug": "puerto-rico",
+      "kind": "country",
+      "name_ru": "Пуэрто-Рико",
+      "name_en": "Puerto Rico",
+      "price_from_rub": 299.78,
+      "plans": 4,
+      "url": "https://moresim.online/destinations/puerto-rico"
+    },
+    {
+      "slug": "qatar",
+      "kind": "country",
+      "name_ru": "Катар",
+      "name_en": "Qatar",
+      "price_from_rub": 276.12,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/qatar"
+    },
+    {
+      "slug": "reunion",
+      "kind": "country",
+      "name_ru": "Реюньон",
+      "name_en": "Réunion",
+      "price_from_rub": 105.19,
+      "plans": 17,
+      "url": "https://moresim.online/destinations/reunion"
+    },
+    {
+      "slug": "romania",
+      "kind": "country",
+      "name_ru": "Румыния",
+      "name_en": "Romania",
+      "price_from_rub": 105.19,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/romania"
+    },
+    {
+      "slug": "russia",
+      "kind": "country",
+      "name_ru": "Россия",
+      "name_en": "Russia",
+      "price_from_rub": 219.14,
+      "plans": 12,
+      "url": "https://moresim.online/destinations/russia"
+    },
+    {
+      "slug": "rwanda",
+      "kind": "country",
+      "name_ru": "Руанда",
+      "name_en": "Rwanda",
+      "price_from_rub": 714.4,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/rwanda"
+    },
+    {
+      "slug": "samoa",
+      "kind": "country",
+      "name_ru": "Самоа",
+      "name_en": "Samoa",
+      "price_from_rub": 510.16,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/samoa"
+    },
+    {
+      "slug": "san-marino",
+      "kind": "country",
+      "name_ru": "Сан-Марино",
+      "name_en": "San Marino",
+      "price_from_rub": 105.19,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/san-marino"
+    },
+    {
+      "slug": "saudi-arabia",
+      "kind": "country",
+      "name_ru": "Саудовская Аравия",
+      "name_en": "Saudi Arabia",
+      "price_from_rub": 298.03,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/saudi-arabia"
+    },
+    {
+      "slug": "senegal",
+      "kind": "country",
+      "name_ru": "Сенегал",
+      "name_en": "Senegal",
+      "price_from_rub": 390.07,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/senegal"
+    },
+    {
+      "slug": "serbia",
+      "kind": "country",
+      "name_ru": "Сербия",
+      "name_en": "Serbia",
+      "price_from_rub": 158.66,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/serbia"
+    },
+    {
+      "slug": "seychelles",
+      "kind": "country",
+      "name_ru": "Сейшельские о-ва",
+      "name_en": "Seychelles",
+      "price_from_rub": 583.79,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/seychelles"
+    },
+    {
+      "slug": "sierra-leone",
+      "kind": "country",
+      "name_ru": "Сьерра-Леоне",
+      "name_en": "Sierra Leone",
+      "price_from_rub": 980.87,
+      "plans": 10,
+      "url": "https://moresim.online/destinations/sierra-leone"
+    },
+    {
+      "slug": "singapore",
+      "kind": "country",
+      "name_ru": "Сингапур",
+      "name_en": "Singapore",
+      "price_from_rub": 101.68,
+      "plans": 31,
+      "url": "https://moresim.online/destinations/singapore"
+    },
+    {
+      "slug": "slovakia",
+      "kind": "country",
+      "name_ru": "Словакия",
+      "name_en": "Slovakia",
+      "price_from_rub": 105.19,
+      "plans": 12,
+      "url": "https://moresim.online/destinations/slovakia"
+    },
+    {
+      "slug": "slovenia",
+      "kind": "country",
+      "name_ru": "Словения",
+      "name_en": "Slovenia",
+      "price_from_rub": 105.19,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/slovenia"
+    },
+    {
+      "slug": "south-africa",
+      "kind": "country",
+      "name_ru": "ЮАР",
+      "name_en": "South Africa",
+      "price_from_rub": 205.99,
+      "plans": 16,
+      "url": "https://moresim.online/destinations/south-africa"
+    },
+    {
+      "slug": "south-korea",
+      "kind": "country",
+      "name_ru": "Южная Корея",
+      "name_en": "South Korea",
+      "price_from_rub": 128.85,
+      "plans": 19,
+      "url": "https://moresim.online/destinations/south-korea"
+    },
+    {
+      "slug": "south-sudan",
+      "kind": "country",
+      "name_ru": "Южный Судан",
+      "name_en": "South Sudan",
+      "price_from_rub": 1934.56,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/south-sudan"
+    },
+    {
+      "slug": "spain",
+      "kind": "country",
+      "name_ru": "Испания",
+      "name_en": "Spain",
+      "price_from_rub": 105.19,
+      "plans": 17,
+      "url": "https://moresim.online/destinations/spain"
+    },
+    {
+      "slug": "sri-lanka",
+      "kind": "country",
+      "name_ru": "Шри-Ланка",
+      "name_en": "Sri Lanka",
+      "price_from_rub": 193.72,
+      "plans": 18,
+      "url": "https://moresim.online/destinations/sri-lanka"
+    },
+    {
+      "slug": "st-barthelemy",
+      "kind": "country",
+      "name_ru": "Сен-Бартелеми",
+      "name_en": "St. Barthélemy",
+      "price_from_rub": 105.19,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/st-barthelemy"
+    },
+    {
+      "slug": "st-kitts-nevis",
+      "kind": "country",
+      "name_ru": "Сент-Китс и Невис",
+      "name_en": "St. Kitts & Nevis",
+      "price_from_rub": 1122.87,
+      "plans": 9,
+      "url": "https://moresim.online/destinations/st-kitts-nevis"
+    },
+    {
+      "slug": "st-lucia",
+      "kind": "country",
+      "name_ru": "Сент-Люсия",
+      "name_en": "St. Lucia",
+      "price_from_rub": 1122.87,
+      "plans": 9,
+      "url": "https://moresim.online/destinations/st-lucia"
+    },
+    {
+      "slug": "st-martin",
+      "kind": "country",
+      "name_ru": "Сен-Мартен",
+      "name_en": "St. Martin",
+      "price_from_rub": 105.19,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/st-martin"
+    },
+    {
+      "slug": "st-vincent-grenadines",
+      "kind": "country",
+      "name_ru": "Сент-Винсент и Гренадины",
+      "name_en": "St. Vincent & Grenadines",
+      "price_from_rub": 1380.58,
+      "plans": 9,
+      "url": "https://moresim.online/destinations/st-vincent-grenadines"
+    },
+    {
+      "slug": "sudan",
+      "kind": "country",
+      "name_ru": "Судан",
+      "name_en": "Sudan",
+      "price_from_rub": 883.57,
+      "plans": 3,
+      "url": "https://moresim.online/destinations/sudan"
+    },
+    {
+      "slug": "suriname",
+      "kind": "country",
+      "name_ru": "Суринам",
+      "name_en": "Suriname",
+      "price_from_rub": 764.36,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/suriname"
+    },
+    {
+      "slug": "sweden",
+      "kind": "country",
+      "name_ru": "Швеция",
+      "name_en": "Sweden",
+      "price_from_rub": 105.19,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/sweden"
+    },
+    {
+      "slug": "switzerland",
+      "kind": "country",
+      "name_ru": "Швейцария",
+      "name_en": "Switzerland",
+      "price_from_rub": 105.19,
+      "plans": 20,
+      "url": "https://moresim.online/destinations/switzerland"
+    },
+    {
+      "slug": "tajikistan",
+      "kind": "country",
+      "name_ru": "Таджикистан",
+      "name_en": "Tajikistan",
+      "price_from_rub": 346.24,
+      "plans": 12,
+      "url": "https://moresim.online/destinations/tajikistan"
+    },
+    {
+      "slug": "tanzania",
+      "kind": "country",
+      "name_ru": "Танзания",
+      "name_en": "Tanzania",
+      "price_from_rub": 618.85,
+      "plans": 12,
+      "url": "https://moresim.online/destinations/tanzania"
+    },
+    {
+      "slug": "thailand",
+      "kind": "country",
+      "name_ru": "Таиланд",
+      "name_en": "Thailand",
+      "price_from_rub": 128.85,
+      "plans": 35,
+      "url": "https://moresim.online/destinations/thailand"
+    },
+    {
+      "slug": "tonga",
+      "kind": "country",
+      "name_ru": "Тонга",
+      "name_en": "Tonga",
+      "price_from_rub": 510.16,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/tonga"
+    },
+    {
+      "slug": "trinidad-tobago",
+      "kind": "country",
+      "name_ru": "Тринидад и Тобаго",
+      "name_en": "Trinidad & Tobago",
+      "price_from_rub": 881.82,
+      "plans": 9,
+      "url": "https://moresim.online/destinations/trinidad-tobago"
+    },
+    {
+      "slug": "tunisia",
+      "kind": "country",
+      "name_ru": "Тунис",
+      "name_en": "Tunisia",
+      "price_from_rub": 174.44,
+      "plans": 15,
+      "url": "https://moresim.online/destinations/tunisia"
+    },
+    {
+      "slug": "turkey",
+      "kind": "country",
+      "name_ru": "Турция",
+      "name_en": "Türkiye",
+      "price_from_rub": 85.03,
+      "plans": 31,
+      "url": "https://moresim.online/destinations/turkey"
+    },
+    {
+      "slug": "turks-caicos-islands",
+      "kind": "country",
+      "name_ru": "Тёркс и Кайкос",
+      "name_en": "Turks & Caicos Islands",
+      "price_from_rub": 859.9,
+      "plans": 9,
+      "url": "https://moresim.online/destinations/turks-caicos-islands"
+    },
+    {
+      "slug": "uganda",
+      "kind": "country",
+      "name_ru": "Уганда",
+      "name_en": "Uganda",
+      "price_from_rub": 714.4,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/uganda"
+    },
+    {
+      "slug": "ukraine",
+      "kind": "country",
+      "name_ru": "Украина",
+      "name_en": "Ukraine",
+      "price_from_rub": 105.19,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/ukraine"
+    },
+    {
+      "slug": "united-arab-emirates",
+      "kind": "country",
+      "name_ru": "ОАЭ",
+      "name_en": "United Arab Emirates",
+      "price_from_rub": 322.57,
+      "plans": 20,
+      "url": "https://moresim.online/destinations/united-arab-emirates"
+    },
+    {
+      "slug": "united-kingdom",
+      "kind": "country",
+      "name_ru": "Великобритания",
+      "name_en": "United Kingdom",
+      "price_from_rub": 105.19,
+      "plans": 19,
+      "url": "https://moresim.online/destinations/united-kingdom"
+    },
+    {
+      "slug": "united-states",
+      "kind": "country",
+      "name_ru": "США",
+      "name_en": "United States",
+      "price_from_rub": 152.52,
+      "plans": 24,
+      "url": "https://moresim.online/destinations/united-states"
+    },
+    {
+      "slug": "uruguay",
+      "kind": "country",
+      "name_ru": "Уругвай",
+      "name_en": "Uruguay",
+      "price_from_rub": 414.61,
+      "plans": 13,
+      "url": "https://moresim.online/destinations/uruguay"
+    },
+    {
+      "slug": "uzbekistan",
+      "kind": "country",
+      "name_ru": "Узбекистан",
+      "name_en": "Uzbekistan",
+      "price_from_rub": 128.85,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/uzbekistan"
+    },
+    {
+      "slug": "vanuatu",
+      "kind": "country",
+      "name_ru": "Вануату",
+      "name_en": "Vanuatu",
+      "price_from_rub": 510.16,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/vanuatu"
+    },
+    {
+      "slug": "vatican-city",
+      "kind": "country",
+      "name_ru": "Ватикан",
+      "name_en": "Vatican City",
+      "price_from_rub": 105.19,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/vatican-city"
+    },
+    {
+      "slug": "venezuela",
+      "kind": "country",
+      "name_ru": "Венесуэла",
+      "name_en": "Venezuela",
+      "price_from_rub": 1417.4,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/venezuela"
+    },
+    {
+      "slug": "vietnam",
+      "kind": "country",
+      "name_ru": "Вьетнам",
+      "name_en": "Vietnam",
+      "price_from_rub": 156.9,
+      "plans": 26,
+      "url": "https://moresim.online/destinations/vietnam"
+    },
+    {
+      "slug": "yemen",
+      "kind": "country",
+      "name_ru": "Йемен",
+      "name_en": "Yemen",
+      "price_from_rub": 2429.82,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/yemen"
+    },
+    {
+      "slug": "zambia",
+      "kind": "country",
+      "name_ru": "Замбия",
+      "name_en": "Zambia",
+      "price_from_rub": 662.68,
+      "plans": 14,
+      "url": "https://moresim.online/destinations/zambia"
+    },
+    {
+      "slug": "zimbabwe",
+      "kind": "country",
+      "name_ru": "Зимбабве",
+      "name_en": "Zimbabwe",
+      "price_from_rub": 383.06,
+      "plans": 11,
+      "url": "https://moresim.online/destinations/zimbabwe"
+    }
+  ]
+}
