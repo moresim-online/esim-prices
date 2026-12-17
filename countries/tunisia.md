@@ -25,7 +25,7 @@
 | [Тунис: 10 ГБ на 30 дней](https://moresim.online/destinations/tunisia#plan-24595) | 10 ГБ | 30 | пакет | 1284,04 ₽ | да | OOREDOO TN |
 | [Тунис: 20 ГБ на 30 дней](https://moresim.online/destinations/tunisia#plan-24795) | 20 ГБ | 30 | пакет | 2180,33 ₽ | да | OOREDOO TN |
 
-Цены проверены: 2026-12-16.
+Цены проверены: 2026-12-17.
 
 ## Сколько гигабайт нужно на поездку
 

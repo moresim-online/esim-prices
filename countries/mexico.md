@@ -26,7 +26,7 @@
 | [Мексика: 20 ГБ на 30 дней](https://moresim.online/destinations/mexico#plan-24811) | 20 ГБ | 30 | пакет | 4104,2 ₽ | да | Movistar, Telcel |
 | [Мексика: 50 ГБ на 30 дней](https://moresim.online/destinations/mexico#plan-24812) | 50 ГБ | 30 | пакет | 10260,95 ₽ | да | Movistar, Telcel |
 
-Цены проверены: 2026-12-16.
+Цены проверены: 2026-12-17.
 
 ## Сколько гигабайт нужно на поездку
 

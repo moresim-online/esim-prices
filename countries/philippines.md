@@ -29,7 +29,7 @@
 | [Филиппины: 50 ГБ на 30 дней](https://moresim.online/destinations/philippines#plan-27321) | 50 ГБ | 30 | пакет | 4926,1 ₽ | да | Globe, SMART |
 | [Филиппины: 50 ГБ на 180 дней](https://moresim.online/destinations/philippines#plan-24978) | 50 ГБ | 180 | пакет | 6119,98 ₽ | да | Globe, SMART |
 
-Цены проверены: 2026-12-16.
+Цены проверены: 2026-12-17.
 
 ## Сколько гигабайт нужно на поездку
 

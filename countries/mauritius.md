@@ -24,7 +24,7 @@
 | [Маврикий: 10 ГБ на 30 дней](https://moresim.online/destinations/mauritius#plan-25614) | 10 ГБ | 30 | пакет | 2470,05 ₽ | да | Emtel, my.t |
 | [Маврикий: 20 ГБ на 30 дней](https://moresim.online/destinations/mauritius#plan-25615) | 20 ГБ | 30 | пакет | 4736,16 ₽ | да | Emtel, my.t |
 
-Цены проверены: 2026-12-16.
+Цены проверены: 2026-12-17.
 
 ## Сколько гигабайт нужно на поездку
 

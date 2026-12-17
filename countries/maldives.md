@@ -19,7 +19,7 @@
 | [Мальдивы: 10 ГБ на 30 дней](https://moresim.online/destinations/maldives#plan-25561) | 10 ГБ | 30 | пакет | 9032,05 ₽ | да | Dhiraagu |
 | [Мальдивы: 20 ГБ на 30 дней](https://moresim.online/destinations/maldives#plan-25562) | 20 ГБ | 30 | пакет | 17321,86 ₽ | да | Dhiraagu |
 
-Цены проверены: 2026-12-16.
+Цены проверены: 2026-12-17.
 
 ## Сколько гигабайт нужно на поездку
 

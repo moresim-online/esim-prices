@@ -26,7 +26,7 @@
 | [Азербайджан: 10 ГБ на 30 дней](https://moresim.online/destinations/azerbaijan#plan-24420) | 10 ГБ | 30 | пакет | 2341,38 ₽ | да | Azercell, Bakcell |
 | [Азербайджан: 20 ГБ на 30 дней](https://moresim.online/destinations/azerbaijan#plan-24860) | 20 ГБ | 30 | пакет | 4297,64 ₽ | да | Azercell, Bakcell |
 
-Цены проверены: 2026-12-16.
+Цены проверены: 2026-12-17.
 
 ## Сколько гигабайт нужно на поездку
 

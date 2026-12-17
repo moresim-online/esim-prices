@@ -42,7 +42,7 @@
 | [Малайзия: 50 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-24628) | 50 ГБ | 30 | пакет | 3309,45 ₽ | да | CelcomDigi, Maxis |
 | [Малайзия: 50 ГБ на 180 дней](https://moresim.online/destinations/malaysia#plan-24977) | 50 ГБ | 180 | пакет | 4157,6 ₽ | да | CelcomDigi, Maxis |
 
-Цены проверены: 2026-12-16.
+Цены проверены: 2026-12-17.
 
 ## Сколько гигабайт нужно на поездку
 

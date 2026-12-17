@@ -23,7 +23,7 @@
 | [Грузия: 10 ГБ на 30 дней](https://moresim.online/destinations/georgia#plan-24770) | 10 ГБ | 30 | пакет | 1269,16 ₽ | да | Beeline, Geocell(Silknet), Magti |
 | [Грузия: 20 ГБ на 30 дней](https://moresim.online/destinations/georgia#plan-24771) | 20 ГБ | 30 | пакет | 2379,9 ₽ | да | Beeline, Geocell(Silknet), Magti |
 
-Цены проверены: 2026-12-16.
+Цены проверены: 2026-12-17.
 
 ## Сколько гигабайт нужно на поездку
 
