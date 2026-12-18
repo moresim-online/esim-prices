@@ -2,24 +2,24 @@
 
 Страница направления: https://moresim.online/destinations/kyrgyzstan
 
-Цена «от»: 125,17 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 125,71 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Киргизия: 500 МБ в день на 1 день](https://moresim.online/destinations/kyrgyzstan#plan-25763) | 502 МБ | 1 | суточный | 83,15 ₽ | нет | Beeline |
-| [Киргизия: 1 ГБ в день на 1 день](https://moresim.online/destinations/kyrgyzstan#plan-25764) | 1 ГБ | 1 | суточный | 109,41 ₽ | нет | Beeline |
-| [Киргизия: 1 ГБ на 7 дней](https://moresim.online/destinations/kyrgyzstan#plan-24788) | 1 ГБ | 7 | пакет | 125,17 ₽ | да | Beeline |
-| [Киргизия: 2 ГБ в день на 1 день](https://moresim.online/destinations/kyrgyzstan#plan-25765) | 2 ГБ | 1 | суточный | 192,56 ₽ | нет | Beeline |
-| [Киргизия: 2 ГБ на 15 дней](https://moresim.online/destinations/kyrgyzstan#plan-27351) | 2 ГБ | 15 | пакет | 229,32 ₽ | да | Beeline |
-| [Киргизия: 3 ГБ в день на 1 день](https://moresim.online/destinations/kyrgyzstan#plan-26695) | 3 ГБ | 1 | суточный | 387,75 ₽ | нет | Beeline |
-| [Киргизия: 3 ГБ на 15 дней](https://moresim.online/destinations/kyrgyzstan#plan-24789) | 3 ГБ | 15 | пакет | 332,61 ₽ | да | Beeline |
-| [Киргизия: 3 ГБ на 30 дней](https://moresim.online/destinations/kyrgyzstan#plan-25762) | 3 ГБ | 30 | пакет | 350,99 ₽ | да | Beeline |
-| [Киргизия: 5 ГБ на 30 дней](https://moresim.online/destinations/kyrgyzstan#plan-24790) | 5 ГБ | 30 | пакет | 550,55 ₽ | да | Beeline |
-| [Киргизия: 10 ГБ в день на 1 день](https://moresim.online/destinations/kyrgyzstan#plan-26392) | 10 ГБ | 1 | суточный | 615,32 ₽ | нет | Beeline |
-| [Киргизия: 10 ГБ на 30 дней](https://moresim.online/destinations/kyrgyzstan#plan-24791) | 10 ГБ | 30 | пакет | 1006,58 ₽ | да | Beeline |
-| [Киргизия: 20 ГБ на 30 дней](https://moresim.online/destinations/kyrgyzstan#plan-24792) | 20 ГБ | 30 | пакет | 1829,34 ₽ | да | Beeline |
+| [Киргизия: 500 МБ в день на 1 день](https://moresim.online/destinations/kyrgyzstan#plan-25763) | 502 МБ | 1 | суточный | 83,51 ₽ | нет | Beeline |
+| [Киргизия: 1 ГБ в день на 1 день](https://moresim.online/destinations/kyrgyzstan#plan-25764) | 1 ГБ | 1 | суточный | 109,89 ₽ | нет | Beeline |
+| [Киргизия: 1 ГБ на 7 дней](https://moresim.online/destinations/kyrgyzstan#plan-24788) | 1 ГБ | 7 | пакет | 125,71 ₽ | да | Beeline |
+| [Киргизия: 2 ГБ в день на 1 день](https://moresim.online/destinations/kyrgyzstan#plan-25765) | 2 ГБ | 1 | суточный | 193,4 ₽ | нет | Beeline |
+| [Киргизия: 2 ГБ на 15 дней](https://moresim.online/destinations/kyrgyzstan#plan-27351) | 2 ГБ | 15 | пакет | 230,32 ₽ | да | Beeline |
+| [Киргизия: 3 ГБ в день на 1 день](https://moresim.online/destinations/kyrgyzstan#plan-26695) | 3 ГБ | 1 | суточный | 389,44 ₽ | нет | Beeline |
+| [Киргизия: 3 ГБ на 15 дней](https://moresim.online/destinations/kyrgyzstan#plan-24789) | 3 ГБ | 15 | пакет | 334,06 ₽ | да | Beeline |
+| [Киргизия: 3 ГБ на 30 дней](https://moresim.online/destinations/kyrgyzstan#plan-25762) | 3 ГБ | 30 | пакет | 352,52 ₽ | да | Beeline |
+| [Киргизия: 5 ГБ на 30 дней](https://moresim.online/destinations/kyrgyzstan#plan-24790) | 5 ГБ | 30 | пакет | 552,95 ₽ | да | Beeline |
+| [Киргизия: 10 ГБ в день на 1 день](https://moresim.online/destinations/kyrgyzstan#plan-26392) | 10 ГБ | 1 | суточный | 618 ₽ | нет | Beeline |
+| [Киргизия: 10 ГБ на 30 дней](https://moresim.online/destinations/kyrgyzstan#plan-24791) | 10 ГБ | 30 | пакет | 1010,96 ₽ | да | Beeline |
+| [Киргизия: 20 ГБ на 30 дней](https://moresim.online/destinations/kyrgyzstan#plan-24792) | 20 ГБ | 30 | пакет | 1837,31 ₽ | да | Beeline |
 
 Цены проверены: 2026-12-17.
 

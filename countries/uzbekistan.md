@@ -2,26 +2,26 @@
 
 Страница направления: https://moresim.online/destinations/uzbekistan
 
-Цена «от»: 116,41 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 116,92 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Узбекистан: 100 МБ на 7 дней](https://moresim.online/destinations/uzbekistan#plan-25379) | 102 МБ | 7 | пакет | 49,89 ₽ | да | Beeline |
-| [Узбекистан: 500 МБ в день на 1 день](https://moresim.online/destinations/uzbekistan#plan-25667) | 502 МБ | 1 | суточный | 83,15 ₽ | нет | Beeline |
-| [Узбекистан: 500 МБ на 7 дней](https://moresim.online/destinations/uzbekistan#plan-25856) | 502 МБ | 7 | пакет | 66,52 ₽ | да | Beeline |
-| [Узбекистан: 1 ГБ в день на 1 день](https://moresim.online/destinations/uzbekistan#plan-25668) | 1 ГБ | 1 | суточный | 116,41 ₽ | нет | Beeline |
-| [Узбекистан: 1 ГБ на 7 дней](https://moresim.online/destinations/uzbekistan#plan-24673) | 1 ГБ | 7 | пакет | 116,41 ₽ | да | Beeline |
-| [Узбекистан: 2 ГБ в день на 1 день](https://moresim.online/destinations/uzbekistan#plan-25669) | 2 ГБ | 1 | суточный | 232,83 ₽ | нет | Beeline |
-| [Узбекистан: 2 ГБ на 15 дней](https://moresim.online/destinations/uzbekistan#plan-27350) | 2 ГБ | 15 | пакет | 301,1 ₽ | да | Beeline |
-| [Узбекистан: 3 ГБ в день на 1 день](https://moresim.online/destinations/uzbekistan#plan-26678) | 3 ГБ | 1 | суточный | 387,75 ₽ | нет | Beeline |
-| [Узбекистан: 3 ГБ на 15 дней](https://moresim.online/destinations/uzbekistan#plan-24741) | 3 ГБ | 15 | пакет | 308,1 ₽ | да | Beeline |
-| [Узбекистан: 3 ГБ на 30 дней](https://moresim.online/destinations/uzbekistan#plan-24933) | 3 ГБ | 30 | пакет | 315,98 ₽ | да | Beeline |
-| [Узбекистан: 5 ГБ на 30 дней](https://moresim.online/destinations/uzbekistan#plan-24742) | 5 ГБ | 30 | пакет | 482,28 ₽ | да | Beeline |
-| [Узбекистан: 10 ГБ в день на 1 день](https://moresim.online/destinations/uzbekistan#plan-26402) | 10 ГБ | 1 | суточный | 615,32 ₽ | нет | Beeline |
-| [Узбекистан: 10 ГБ на 30 дней](https://moresim.online/destinations/uzbekistan#plan-24796) | 10 ГБ | 30 | пакет | 969,81 ₽ | да | Beeline |
-| [Узбекистан: 20 ГБ на 30 дней](https://moresim.online/destinations/uzbekistan#plan-24797) | 20 ГБ | 30 | пакет | 1888,86 ₽ | да | Beeline |
+| [Узбекистан: 100 МБ на 7 дней](https://moresim.online/destinations/uzbekistan#plan-25379) | 102 МБ | 7 | пакет | 50,11 ₽ | да | Beeline |
+| [Узбекистан: 500 МБ в день на 1 день](https://moresim.online/destinations/uzbekistan#plan-25667) | 502 МБ | 1 | суточный | 83,51 ₽ | нет | Beeline |
+| [Узбекистан: 500 МБ на 7 дней](https://moresim.online/destinations/uzbekistan#plan-25856) | 502 МБ | 7 | пакет | 66,81 ₽ | да | Beeline |
+| [Узбекистан: 1 ГБ в день на 1 день](https://moresim.online/destinations/uzbekistan#plan-25668) | 1 ГБ | 1 | суточный | 116,92 ₽ | нет | Beeline |
+| [Узбекистан: 1 ГБ на 7 дней](https://moresim.online/destinations/uzbekistan#plan-24673) | 1 ГБ | 7 | пакет | 116,92 ₽ | да | Beeline |
+| [Узбекистан: 2 ГБ в день на 1 день](https://moresim.online/destinations/uzbekistan#plan-25669) | 2 ГБ | 1 | суточный | 233,84 ₽ | нет | Beeline |
+| [Узбекистан: 2 ГБ на 15 дней](https://moresim.online/destinations/uzbekistan#plan-27350) | 2 ГБ | 15 | пакет | 302,41 ₽ | да | Beeline |
+| [Узбекистан: 3 ГБ в день на 1 день](https://moresim.online/destinations/uzbekistan#plan-26678) | 3 ГБ | 1 | суточный | 389,44 ₽ | нет | Beeline |
+| [Узбекистан: 3 ГБ на 15 дней](https://moresim.online/destinations/uzbekistan#plan-24741) | 3 ГБ | 15 | пакет | 309,44 ₽ | да | Beeline |
+| [Узбекистан: 3 ГБ на 30 дней](https://moresim.online/destinations/uzbekistan#plan-24933) | 3 ГБ | 30 | пакет | 317,35 ₽ | да | Beeline |
+| [Узбекистан: 5 ГБ на 30 дней](https://moresim.online/destinations/uzbekistan#plan-24742) | 5 ГБ | 30 | пакет | 484,38 ₽ | да | Beeline |
+| [Узбекистан: 10 ГБ в день на 1 день](https://moresim.online/destinations/uzbekistan#plan-26402) | 10 ГБ | 1 | суточный | 618 ₽ | нет | Beeline |
+| [Узбекистан: 10 ГБ на 30 дней](https://moresim.online/destinations/uzbekistan#plan-24796) | 10 ГБ | 30 | пакет | 974,04 ₽ | да | Beeline |
+| [Узбекистан: 20 ГБ на 30 дней](https://moresim.online/destinations/uzbekistan#plan-24797) | 20 ГБ | 30 | пакет | 1897,09 ₽ | да | Beeline |
 
 Цены проверены: 2026-12-17.
 

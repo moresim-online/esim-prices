@@ -2,32 +2,32 @@
 
 Страница направления: https://moresim.online/destinations/greece
 
-Цена «от»: 94,53 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 94,94 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Греция: 100 МБ на 7 дней](https://moresim.online/destinations/greece#plan-25663) | 102 МБ | 7 | пакет | 49,89 ₽ | да | Vodafone, Wind |
-| [Греция: 500 МБ в день на 1 день](https://moresim.online/destinations/greece#plan-25525) | 502 МБ | 1 | суточный | 53,39 ₽ | нет | Vodafone, Wind |
-| [Греция: 500 МБ на 7 дней](https://moresim.online/destinations/greece#plan-25824) | 502 МБ | 7 | пакет | 51,64 ₽ | да | Vodafone, Wind |
-| [Греция: 1 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-25318) | 1 ГБ | 1 | суточный | 90,15 ₽ | нет | Vodafone, Wind |
-| [Греция: 1 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-26142) | 1 ГБ | 1 | суточный | 105,03 ₽ | нет | Vodafone, Wind |
-| [Греция: 1 ГБ на 7 дней](https://moresim.online/destinations/greece#plan-24265) | 1 ГБ | 7 | пакет | 94,53 ₽ | да | Vodafone, Wind |
-| [Греция: 2 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-25526) | 2 ГБ | 1 | суточный | 168,05 ₽ | нет | Vodafone, Wind |
-| [Греция: 2 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-26143) | 2 ГБ | 1 | суточный | 199,56 ₽ | нет | Vodafone, Wind |
-| [Греция: 2 ГБ на 15 дней](https://moresim.online/destinations/greece#plan-27339) | 2 ГБ | 15 | пакет | 173,31 ₽ | да | Vodafone, Wind |
-| [Греция: 3 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-26340) | 3 ГБ | 1 | суточный | 236,33 ₽ | нет | Vodafone, Wind |
-| [Греция: 3 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-26596) | 3 ГБ | 1 | суточный | 282,72 ₽ | нет | Vodafone, Wind |
-| [Греция: 3 ГБ на 15 дней](https://moresim.online/destinations/greece#plan-24266) | 3 ГБ | 15 | пакет | 249,46 ₽ | да | Vodafone, Wind |
-| [Греция: 3 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24173) | 3 ГБ | 30 | пакет | 266,09 ₽ | да | Vodafone, Wind |
-| [Греция: 5 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-26804) | 5 ГБ | 1 | суточный | 341,36 ₽ | нет | Vodafone, Wind |
-| [Греция: 5 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24211) | 5 ГБ | 30 | пакет | 395,63 ₽ | да | Vodafone, Wind |
-| [Греция: 10 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-25793) | 10 ГБ | 1 | суточный | 681,85 ₽ | нет | Vodafone, Wind |
-| [Греция: 10 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24267) | 10 ГБ | 30 | пакет | 711,61 ₽ | да | Vodafone, Wind |
-| [Греция: 20 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24634) | 20 ГБ | 30 | пакет | 1572,88 ₽ | да | Vodafone, Wind |
-| [Греция: 50 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24635) | 50 ГБ | 30 | пакет | 3492,38 ₽ | да | Vodafone, Wind |
-| [Греция: 50 ГБ на 180 дней](https://moresim.online/destinations/greece#plan-24930) | 50 ГБ | 180 | пакет | 3658,68 ₽ | да | Vodafone, Wind |
+| [Греция: 100 МБ на 7 дней](https://moresim.online/destinations/greece#plan-25663) | 102 МБ | 7 | пакет | 50,11 ₽ | да | Vodafone, Wind |
+| [Греция: 500 МБ в день на 1 день](https://moresim.online/destinations/greece#plan-25525) | 502 МБ | 1 | суточный | 53,62 ₽ | нет | Vodafone, Wind |
+| [Греция: 500 МБ на 7 дней](https://moresim.online/destinations/greece#plan-25824) | 502 МБ | 7 | пакет | 51,87 ₽ | да | Vodafone, Wind |
+| [Греция: 1 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-25318) | 1 ГБ | 1 | суточный | 90,55 ₽ | нет | Vodafone, Wind |
+| [Греция: 1 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-26142) | 1 ГБ | 1 | суточный | 105,49 ₽ | нет | Vodafone, Wind |
+| [Греция: 1 ГБ на 7 дней](https://moresim.online/destinations/greece#plan-24265) | 1 ГБ | 7 | пакет | 94,94 ₽ | да | Vodafone, Wind |
+| [Греция: 2 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-25526) | 2 ГБ | 1 | суточный | 168,79 ₽ | нет | Vodafone, Wind |
+| [Греция: 2 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-26143) | 2 ГБ | 1 | суточный | 200,43 ₽ | нет | Vodafone, Wind |
+| [Греция: 2 ГБ на 15 дней](https://moresim.online/destinations/greece#plan-27339) | 2 ГБ | 15 | пакет | 174,06 ₽ | да | Vodafone, Wind |
+| [Греция: 3 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-26340) | 3 ГБ | 1 | суточный | 237,36 ₽ | нет | Vodafone, Wind |
+| [Греция: 3 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-26596) | 3 ГБ | 1 | суточный | 283,95 ₽ | нет | Vodafone, Wind |
+| [Греция: 3 ГБ на 15 дней](https://moresim.online/destinations/greece#plan-24266) | 3 ГБ | 15 | пакет | 250,54 ₽ | да | Vodafone, Wind |
+| [Греция: 3 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24173) | 3 ГБ | 30 | пакет | 267,24 ₽ | да | Vodafone, Wind |
+| [Греция: 5 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-26804) | 5 ГБ | 1 | суточный | 342,85 ₽ | нет | Vodafone, Wind |
+| [Греция: 5 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24211) | 5 ГБ | 30 | пакет | 397,35 ₽ | да | Vodafone, Wind |
+| [Греция: 10 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-25793) | 10 ГБ | 1 | суточный | 684,81 ₽ | нет | Vodafone, Wind |
+| [Греция: 10 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24267) | 10 ГБ | 30 | пакет | 714,7 ₽ | да | Vodafone, Wind |
+| [Греция: 20 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24634) | 20 ГБ | 30 | пакет | 1579,73 ₽ | да | Vodafone, Wind |
+| [Греция: 50 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24635) | 50 ГБ | 30 | пакет | 3507,59 ₽ | да | Vodafone, Wind |
+| [Греция: 50 ГБ на 180 дней](https://moresim.online/destinations/greece#plan-24930) | 50 ГБ | 180 | пакет | 3674,62 ₽ | да | Vodafone, Wind |
 
 Цены проверены: 2026-12-17.
 

@@ -2,26 +2,26 @@
 
 Страница направления: https://moresim.online/destinations/serbia
 
-Цена «от»: 142,67 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 143,29 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Сербия: 100 МБ на 7 дней](https://moresim.online/destinations/serbia#plan-25364) | 102 МБ | 7 | пакет | 53,39 ₽ | да | VIP |
-| [Сербия: 500 МБ в день на 1 день](https://moresim.online/destinations/serbia#plan-25721) | 502 МБ | 1 | суточный | 81,4 ₽ | нет | VIP |
-| [Сербия: 500 МБ на 7 дней](https://moresim.online/destinations/serbia#plan-25852) | 502 МБ | 7 | пакет | 77,9 ₽ | да | VIP |
-| [Сербия: 1 ГБ в день на 1 день](https://moresim.online/destinations/serbia#plan-25722) | 1 ГБ | 1 | суточный | 126,04 ₽ | нет | VIP |
-| [Сербия: 1 ГБ на 7 дней](https://moresim.online/destinations/serbia#plan-24666) | 1 ГБ | 7 | пакет | 142,67 ₽ | да | VIP |
-| [Сербия: 2 ГБ в день на 1 день](https://moresim.online/destinations/serbia#plan-25723) | 2 ГБ | 1 | суточный | 223,2 ₽ | нет | VIP |
-| [Сербия: 2 ГБ на 15 дней](https://moresim.online/destinations/serbia#plan-27352) | 2 ГБ | 15 | пакет | 262,59 ₽ | да | VIP |
-| [Сербия: 3 ГБ в день на 1 день](https://moresim.online/destinations/serbia#plan-26623) | 3 ГБ | 1 | суточный | 329,11 ₽ | нет | VIP |
-| [Сербия: 3 ГБ на 15 дней](https://moresim.online/destinations/serbia#plan-24737) | 3 ГБ | 15 | пакет | 380,75 ₽ | да | VIP |
-| [Сербия: 3 ГБ на 30 дней](https://moresim.online/destinations/serbia#plan-24198) | 3 ГБ | 30 | пакет | 406,13 ₽ | да | VIP |
-| [Сербия: 5 ГБ на 30 дней](https://moresim.online/destinations/serbia#plan-24236) | 5 ГБ | 30 | пакет | 635,46 ₽ | да | VIP |
-| [Сербия: 10 ГБ в день на 1 день](https://moresim.online/destinations/serbia#plan-26408) | 10 ГБ | 1 | суточный | 874,41 ₽ | нет | VIP |
-| [Сербия: 10 ГБ на 30 дней](https://moresim.online/destinations/serbia#plan-24817) | 10 ГБ | 30 | пакет | 1160,63 ₽ | да | VIP |
-| [Сербия: 20 ГБ на 30 дней](https://moresim.online/destinations/serbia#plan-24818) | 20 ГБ | 30 | пакет | 1930,88 ₽ | да | VIP |
+| [Сербия: 100 МБ на 7 дней](https://moresim.online/destinations/serbia#plan-25364) | 102 МБ | 7 | пакет | 53,62 ₽ | да | VIP |
+| [Сербия: 500 МБ в день на 1 день](https://moresim.online/destinations/serbia#plan-25721) | 502 МБ | 1 | суточный | 81,76 ₽ | нет | VIP |
+| [Сербия: 500 МБ на 7 дней](https://moresim.online/destinations/serbia#plan-25852) | 502 МБ | 7 | пакет | 78,24 ₽ | да | VIP |
+| [Сербия: 1 ГБ в день на 1 день](https://moresim.online/destinations/serbia#plan-25722) | 1 ГБ | 1 | суточный | 126,59 ₽ | нет | VIP |
+| [Сербия: 1 ГБ на 7 дней](https://moresim.online/destinations/serbia#plan-24666) | 1 ГБ | 7 | пакет | 143,29 ₽ | да | VIP |
+| [Сербия: 2 ГБ в день на 1 день](https://moresim.online/destinations/serbia#plan-25723) | 2 ГБ | 1 | суточный | 224,17 ₽ | нет | VIP |
+| [Сербия: 2 ГБ на 15 дней](https://moresim.online/destinations/serbia#plan-27352) | 2 ГБ | 15 | пакет | 263,73 ₽ | да | VIP |
+| [Сербия: 3 ГБ в день на 1 день](https://moresim.online/destinations/serbia#plan-26623) | 3 ГБ | 1 | суточный | 330,54 ₽ | нет | VIP |
+| [Сербия: 3 ГБ на 15 дней](https://moresim.online/destinations/serbia#plan-24737) | 3 ГБ | 15 | пакет | 382,41 ₽ | да | VIP |
+| [Сербия: 3 ГБ на 30 дней](https://moresim.online/destinations/serbia#plan-24198) | 3 ГБ | 30 | пакет | 407,9 ₽ | да | VIP |
+| [Сербия: 5 ГБ на 30 дней](https://moresim.online/destinations/serbia#plan-24236) | 5 ГБ | 30 | пакет | 638,22 ₽ | да | VIP |
+| [Сербия: 10 ГБ в день на 1 день](https://moresim.online/destinations/serbia#plan-26408) | 10 ГБ | 1 | суточный | 878,22 ₽ | нет | VIP |
+| [Сербия: 10 ГБ на 30 дней](https://moresim.online/destinations/serbia#plan-24817) | 10 ГБ | 30 | пакет | 1165,68 ₽ | да | VIP |
+| [Сербия: 20 ГБ на 30 дней](https://moresim.online/destinations/serbia#plan-24818) | 20 ГБ | 30 | пакет | 1939,28 ₽ | да | VIP |
 
 Цены проверены: 2026-12-17.
 
