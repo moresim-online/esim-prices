@@ -2,28 +2,28 @@
 
 Страница направления: https://moresim.online/destinations/mongolia
 
-Цена «от»: 462,4 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 460,87 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Монголия: 1 ГБ в день на 1 день](https://moresim.online/destinations/mongolia#plan-25291) | 1 ГБ | 1 | суточный | 437,79 ₽ | нет | Mobicom |
-| [Монголия: 1 ГБ в день на 1 день](https://moresim.online/destinations/mongolia#plan-27147) | 1 ГБ | 1 | суточный | 514,27 ₽ | нет | Mobicom |
-| [Монголия: 1 ГБ на 7 дней](https://moresim.online/destinations/mongolia#plan-24678) | 1 ГБ | 7 | пакет | 462,4 ₽ | да | Mobicom |
-| [Монголия: 2 ГБ в день на 1 день](https://moresim.online/destinations/mongolia#plan-27148) | 2 ГБ | 1 | суточный | 977,55 ₽ | нет | Mobicom |
-| [Монголия: 2 ГБ на 15 дней](https://moresim.online/destinations/mongolia#plan-27498) | 2 ГБ | 15 | пакет | 821,95 ₽ | да | Mobicom |
-| [Монголия: 3 ГБ в день на 1 день](https://moresim.online/destinations/mongolia#plan-26332) | 3 ГБ | 1 | суточный | 1156,01 ₽ | нет | Mobicom |
-| [Монголия: 3 ГБ в день на 1 день](https://moresim.online/destinations/mongolia#plan-27149) | 3 ГБ | 1 | суточный | 1388,09 ₽ | нет | Mobicom |
-| [Монголия: 3 ГБ на 15 дней](https://moresim.online/destinations/mongolia#plan-24722) | 3 ГБ | 15 | пакет | 1232,49 ₽ | да | Mobicom |
-| [Монголия: 3 ГБ на 30 дней](https://moresim.online/destinations/mongolia#plan-26045) | 3 ГБ | 30 | пакет | 1311,61 ₽ | да | Mobicom |
-| [Монголия: 5 ГБ в день на 1 день](https://moresim.online/destinations/mongolia#plan-27150) | 5 ГБ | 1 | суточный | 1798,63 ₽ | нет | Mobicom |
-| [Монголия: 5 ГБ на 30 дней](https://moresim.online/destinations/mongolia#plan-24723) | 5 ГБ | 30 | пакет | 2056,2 ₽ | да | Mobicom |
-| [Монголия: 10 ГБ в день на 1 день](https://moresim.online/destinations/mongolia#plan-27151) | 10 ГБ | 1 | суточный | 3340,56 ₽ | нет | Mobicom |
-| [Монголия: 10 ГБ на 30 дней](https://moresim.online/destinations/mongolia#plan-24850) | 10 ГБ | 30 | пакет | 3483,85 ₽ | да | Mobicom |
-| [Монголия: 20 ГБ на 30 дней](https://moresim.online/destinations/mongolia#plan-24848) | 20 ГБ | 30 | пакет | 6681,12 ₽ | да | Mobicom |
+| [Монголия: 1 ГБ в день на 1 день](https://moresim.online/destinations/mongolia#plan-25291) | 1 ГБ | 1 | суточный | 436,34 ₽ | нет | Mobicom |
+| [Монголия: 1 ГБ в день на 1 день](https://moresim.online/destinations/mongolia#plan-27147) | 1 ГБ | 1 | суточный | 512,57 ₽ | нет | Mobicom |
+| [Монголия: 1 ГБ на 7 дней](https://moresim.online/destinations/mongolia#plan-24678) | 1 ГБ | 7 | пакет | 460,87 ₽ | да | Mobicom |
+| [Монголия: 2 ГБ в день на 1 день](https://moresim.online/destinations/mongolia#plan-27148) | 2 ГБ | 1 | суточный | 974,31 ₽ | нет | Mobicom |
+| [Монголия: 2 ГБ на 15 дней](https://moresim.online/destinations/mongolia#plan-27498) | 2 ГБ | 15 | пакет | 819,23 ₽ | да | Mobicom |
+| [Монголия: 3 ГБ в день на 1 день](https://moresim.online/destinations/mongolia#plan-26332) | 3 ГБ | 1 | суточный | 1152,18 ₽ | нет | Mobicom |
+| [Монголия: 3 ГБ в день на 1 день](https://moresim.online/destinations/mongolia#plan-27149) | 3 ГБ | 1 | суточный | 1383,49 ₽ | нет | Mobicom |
+| [Монголия: 3 ГБ на 15 дней](https://moresim.online/destinations/mongolia#plan-24722) | 3 ГБ | 15 | пакет | 1228,41 ₽ | да | Mobicom |
+| [Монголия: 3 ГБ на 30 дней](https://moresim.online/destinations/mongolia#plan-26045) | 3 ГБ | 30 | пакет | 1307,26 ₽ | да | Mobicom |
+| [Монголия: 5 ГБ в день на 1 день](https://moresim.online/destinations/mongolia#plan-27150) | 5 ГБ | 1 | суточный | 1792,67 ₽ | нет | Mobicom |
+| [Монголия: 5 ГБ на 30 дней](https://moresim.online/destinations/mongolia#plan-24723) | 5 ГБ | 30 | пакет | 2049,39 ₽ | да | Mobicom |
+| [Монголия: 10 ГБ в день на 1 день](https://moresim.online/destinations/mongolia#plan-27151) | 10 ГБ | 1 | суточный | 3329,49 ₽ | нет | Mobicom |
+| [Монголия: 10 ГБ на 30 дней](https://moresim.online/destinations/mongolia#plan-24850) | 10 ГБ | 30 | пакет | 3472,3 ₽ | да | Mobicom |
+| [Монголия: 20 ГБ на 30 дней](https://moresim.online/destinations/mongolia#plan-24848) | 20 ГБ | 30 | пакет | 6658,97 ₽ | да | Mobicom |
 
-Цены проверены: 2026-12-17.
+Цены проверены: 2026-12-19.
 
 ## Сколько гигабайт нужно на поездку
 

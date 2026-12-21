@@ -2,42 +2,42 @@
 
 Страница направления: https://moresim.online/destinations/india
 
-Цена «от»: 200,43 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 199,77 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Индия: 100 МБ на 7 дней](https://moresim.online/destinations/india#plan-25369) | 102 МБ | 7 | пакет | 68,57 ₽ | да | AirTel |
-| [Индия: 500 МБ в день на 1 день](https://moresim.online/destinations/india#plan-25007) | 502 МБ | 1 | суточный | 116,92 ₽ | нет | AirTel |
-| [Индия: 500 МБ на 7 дней](https://moresim.online/destinations/india#plan-25809) | 502 МБ | 7 | пакет | 175,82 ₽ | да | AirTel |
-| [Индия: 1 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-25008) | 1 ГБ | 1 | суточный | 178,46 ₽ | нет | AirTel |
-| [Индия: 1 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-26208) | 1 ГБ | 1 | суточный | 211,86 ₽ | нет | AirTel |
-| [Индия: 1 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-27413) | 1 ГБ | 1 | суточный | 387,68 ₽ | нет | AirTel, Jio |
-| [Индия: 1 ГБ на 7 дней](https://moresim.online/destinations/india#plan-24392) | 1 ГБ | 7 | пакет | 200,43 ₽ | да | AirTel |
-| [Индия: 1 ГБ на 7 дней](https://moresim.online/destinations/india#plan-27407) | 1 ГБ | 7 | пакет | 349 ₽ | да | AirTel, Jio |
-| [Индия: 2 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-25277) | 2 ГБ | 1 | суточный | 312,08 ₽ | нет | AirTel |
-| [Индия: 2 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-26209) | 2 ГБ | 1 | суточный | 400,87 ₽ | нет | AirTel |
-| [Индия: 2 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-27414) | 2 ГБ | 1 | суточный | 736,68 ₽ | нет | AirTel, Jio |
-| [Индия: 2 ГБ на 15 дней](https://moresim.online/destinations/india#plan-27354) | 2 ГБ | 15 | пакет | 429 ₽ | да | AirTel |
-| [Индия: 3 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-26578) | 3 ГБ | 1 | суточный | 601,3 ₽ | нет | AirTel |
-| [Индия: 3 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-27415) | 3 ГБ | 1 | суточный | 1047 ₽ | нет | AirTel, Jio |
-| [Индия: 3 ГБ на 15 дней](https://moresim.online/destinations/india#plan-24393) | 3 ГБ | 15 | пакет | 534,49 ₽ | да | AirTel |
-| [Индия: 3 ГБ на 15 дней](https://moresim.online/destinations/india#plan-27408) | 3 ГБ | 15 | пакет | 931,84 ₽ | да | AirTel, Jio |
-| [Индия: 3 ГБ на 30 дней](https://moresim.online/destinations/india#plan-25222) | 3 ГБ | 30 | пакет | 567,9 ₽ | да | AirTel |
-| [Индия: 3 ГБ на 30 дней](https://moresim.online/destinations/india#plan-27409) | 3 ГБ | 30 | пакет | 988,98 ₽ | да | AirTel, Jio |
-| [Индия: 5 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-27416) | 5 ГБ | 1 | суточный | 1358,2 ₽ | нет | AirTel, Jio |
-| [Индия: 5 ГБ на 30 дней](https://moresim.online/destinations/india#plan-24394) | 5 ГБ | 30 | пакет | 890,52 ₽ | да | AirTel |
-| [Индия: 5 ГБ на 30 дней](https://moresim.online/destinations/india#plan-27410) | 5 ГБ | 30 | пакет | 1551,6 ₽ | да | AirTel, Jio |
-| [Индия: 10 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-25329) | 10 ГБ | 1 | суточный | 1224,58 ₽ | нет | AirTel |
-| [Индия: 10 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-27417) | 10 ГБ | 1 | суточный | 2522,12 ₽ | нет | AirTel, Jio |
-| [Индия: 10 ГБ на 30 дней](https://moresim.online/destinations/india#plan-24772) | 10 ГБ | 30 | пакет | 1770,5 ₽ | да | AirTel |
-| [Индия: 10 ГБ на 30 дней](https://moresim.online/destinations/india#plan-27411) | 10 ГБ | 30 | пакет | 2832,44 ₽ | да | AirTel, Jio |
-| [Индия: 20 ГБ на 30 дней](https://moresim.online/destinations/india#plan-24773) | 20 ГБ | 30 | пакет | 3082,98 ₽ | да | AirTel |
-| [Индия: 20 ГБ на 30 дней](https://moresim.online/destinations/india#plan-27412) | 20 ГБ | 30 | пакет | 5821,36 ₽ | да | AirTel, Jio |
-| [Индия: 50 ГБ на 30 дней](https://moresim.online/destinations/india#plan-24774) | 50 ГБ | 30 | пакет | 7182,2 ₽ | да | AirTel |
+| [Индия: 100 МБ на 7 дней](https://moresim.online/destinations/india#plan-25369) | 102 МБ | 7 | пакет | 68,34 ₽ | да | AirTel |
+| [Индия: 500 МБ в день на 1 день](https://moresim.online/destinations/india#plan-25007) | 502 МБ | 1 | суточный | 116,53 ₽ | нет | AirTel |
+| [Индия: 500 МБ на 7 дней](https://moresim.online/destinations/india#plan-25809) | 502 МБ | 7 | пакет | 175,24 ₽ | да | AirTel |
+| [Индия: 1 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-25008) | 1 ГБ | 1 | суточный | 177,86 ₽ | нет | AirTel |
+| [Индия: 1 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-26208) | 1 ГБ | 1 | суточный | 211,16 ₽ | нет | AirTel |
+| [Индия: 1 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-27413) | 1 ГБ | 1 | суточный | 386,4 ₽ | нет | AirTel, Jio |
+| [Индия: 1 ГБ на 7 дней](https://moresim.online/destinations/india#plan-24392) | 1 ГБ | 7 | пакет | 199,77 ₽ | да | AirTel |
+| [Индия: 1 ГБ на 7 дней](https://moresim.online/destinations/india#plan-27407) | 1 ГБ | 7 | пакет | 347,84 ₽ | да | AirTel, Jio |
+| [Индия: 2 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-25277) | 2 ГБ | 1 | суточный | 311,04 ₽ | нет | AirTel |
+| [Индия: 2 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-26209) | 2 ГБ | 1 | суточный | 399,54 ₽ | нет | AirTel |
+| [Индия: 2 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-27414) | 2 ГБ | 1 | суточный | 734,24 ₽ | нет | AirTel, Jio |
+| [Индия: 2 ГБ на 15 дней](https://moresim.online/destinations/india#plan-27354) | 2 ГБ | 15 | пакет | 427,58 ₽ | да | AirTel |
+| [Индия: 3 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-26578) | 3 ГБ | 1 | суточный | 599,31 ₽ | нет | AirTel |
+| [Индия: 3 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-27415) | 3 ГБ | 1 | суточный | 1043,53 ₽ | нет | AirTel, Jio |
+| [Индия: 3 ГБ на 15 дней](https://moresim.online/destinations/india#plan-24393) | 3 ГБ | 15 | пакет | 532,72 ₽ | да | AirTel |
+| [Индия: 3 ГБ на 15 дней](https://moresim.online/destinations/india#plan-27408) | 3 ГБ | 15 | пакет | 928,75 ₽ | да | AirTel, Jio |
+| [Индия: 3 ГБ на 30 дней](https://moresim.online/destinations/india#plan-25222) | 3 ГБ | 30 | пакет | 566,01 ₽ | да | AirTel |
+| [Индия: 3 ГБ на 30 дней](https://moresim.online/destinations/india#plan-27409) | 3 ГБ | 30 | пакет | 985,7 ₽ | да | AirTel, Jio |
+| [Индия: 5 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-27416) | 5 ГБ | 1 | суточный | 1353,7 ₽ | нет | AirTel, Jio |
+| [Индия: 5 ГБ на 30 дней](https://moresim.online/destinations/india#plan-24394) | 5 ГБ | 30 | пакет | 887,57 ₽ | да | AirTel |
+| [Индия: 5 ГБ на 30 дней](https://moresim.online/destinations/india#plan-27410) | 5 ГБ | 30 | пакет | 1546,46 ₽ | да | AirTel, Jio |
+| [Индия: 10 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-25329) | 10 ГБ | 1 | суточный | 1220,52 ₽ | нет | AirTel |
+| [Индия: 10 ГБ в день на 1 день](https://moresim.online/destinations/india#plan-27417) | 10 ГБ | 1 | суточный | 2513,76 ₽ | нет | AirTel, Jio |
+| [Индия: 10 ГБ на 30 дней](https://moresim.online/destinations/india#plan-24772) | 10 ГБ | 30 | пакет | 1764,63 ₽ | да | AirTel |
+| [Индия: 10 ГБ на 30 дней](https://moresim.online/destinations/india#plan-27411) | 10 ГБ | 30 | пакет | 2823,05 ₽ | да | AirTel, Jio |
+| [Индия: 20 ГБ на 30 дней](https://moresim.online/destinations/india#plan-24773) | 20 ГБ | 30 | пакет | 3072,77 ₽ | да | AirTel |
+| [Индия: 20 ГБ на 30 дней](https://moresim.online/destinations/india#plan-27412) | 20 ГБ | 30 | пакет | 5802,07 ₽ | да | AirTel, Jio |
+| [Индия: 50 ГБ на 30 дней](https://moresim.online/destinations/india#plan-24774) | 50 ГБ | 30 | пакет | 7158,4 ₽ | да | AirTel |
 
-Цены проверены: 2026-12-17.
+Цены проверены: 2026-12-19.
 
 ## Сколько гигабайт нужно на поездку
 
