@@ -2,34 +2,34 @@
 
 Страница направления: https://moresim.online/destinations/united-arab-emirates
 
-Цена «от»: 291,77 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 291 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [ОАЭ: 100 МБ на 7 дней](https://moresim.online/destinations/united-arab-emirates#plan-25403) | 102 МБ | 7 | пакет | 49,94 ₽ | да | Du |
-| [ОАЭ: 500 МБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-25263) | 502 МБ | 1 | суточный | 164,72 ₽ | нет | Du |
-| [ОАЭ: 500 МБ на 7 дней](https://moresim.online/destinations/united-arab-emirates#plan-25846) | 502 МБ | 7 | пакет | 183,12 ₽ | да | Du |
-| [ОАЭ: 1 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-25250) | 1 ГБ | 1 | суточный | 251,46 ₽ | нет | Du |
-| [ОАЭ: 1 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-26139) | 1 ГБ | 1 | суточный | 283,01 ₽ | нет | Du |
-| [ОАЭ: 1 ГБ на 7 дней](https://moresim.online/destinations/united-arab-emirates#plan-24672) | 1 ГБ | 7 | пакет | 291,77 ₽ | да | Du |
-| [ОАЭ: 2 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-25264) | 2 ГБ | 1 | суточный | 438,09 ₽ | нет | Du |
-| [ОАЭ: 2 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-25857) | 2 ГБ | 1 | суточный | 532,72 ₽ | нет | Du |
-| [ОАЭ: 2 ГБ на 15 дней](https://moresim.online/destinations/united-arab-emirates#plan-27366) | 2 ГБ | 15 | пакет | 582,66 ₽ | да | Du |
-| [ОАЭ: 3 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-26346) | 3 ГБ | 1 | суточный | 632,6 ₽ | нет | Du |
-| [ОАЭ: 3 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-26624) | 3 ГБ | 1 | суточный | 799,08 ₽ | нет | Du |
-| [ОАЭ: 3 ГБ на 15 дней](https://moresim.online/destinations/united-arab-emirates#plan-24738) | 3 ГБ | 15 | пакет | 778,92 ₽ | да | Du |
-| [ОАЭ: 3 ГБ на 30 дней](https://moresim.online/destinations/united-arab-emirates#plan-24156) | 3 ГБ | 30 | пакет | 782,43 ₽ | да | Du |
-| [ОАЭ: 5 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-25265) | 5 ГБ | 1 | суточный | 1010,24 ₽ | нет | Du |
-| [ОАЭ: 5 ГБ на 30 дней](https://moresim.online/destinations/united-arab-emirates#plan-24739) | 5 ГБ | 30 | пакет | 1263,45 ₽ | да | Du |
-| [ОАЭ: 10 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-25333) | 10 ГБ | 1 | суточный | 1614,8 ₽ | нет | Du |
-| [ОАЭ: 10 ГБ на 30 дней](https://moresim.online/destinations/united-arab-emirates#plan-25094) | 10 ГБ | 30 | пакет | 1897,81 ₽ | да | Du |
-| [ОАЭ: 10 ГБ на 60 дней](https://moresim.online/destinations/united-arab-emirates#plan-24740) | 10 ГБ | 60 | пакет | 2493,61 ₽ | да | Du |
-| [ОАЭ: 20 ГБ на 30 дней](https://moresim.online/destinations/united-arab-emirates#plan-25093) | 20 ГБ | 30 | пакет | 3338,25 ₽ | да | Du |
-| [ОАЭ: 50 ГБ на 180 дней](https://moresim.online/destinations/united-arab-emirates#plan-25350) | 50 ГБ | 180 | пакет | 8340,36 ₽ | да | Du |
+| [ОАЭ: 100 МБ на 7 дней](https://moresim.online/destinations/united-arab-emirates#plan-25403) | 102 МБ | 7 | пакет | 50 ₽ | да | Du |
+| [ОАЭ: 500 МБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-25263) | 502 МБ | 1 | суточный | 165 ₽ | нет | Du |
+| [ОАЭ: 500 МБ на 7 дней](https://moresim.online/destinations/united-arab-emirates#plan-25846) | 502 МБ | 7 | пакет | 183 ₽ | да | Du |
+| [ОАЭ: 1 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-25250) | 1 ГБ | 1 | суточный | 251 ₽ | нет | Du |
+| [ОАЭ: 1 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-26139) | 1 ГБ | 1 | суточный | 283 ₽ | нет | Du |
+| [ОАЭ: 1 ГБ на 7 дней](https://moresim.online/destinations/united-arab-emirates#plan-24672) | 1 ГБ | 7 | пакет | 291 ₽ | да | Du |
+| [ОАЭ: 2 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-25264) | 2 ГБ | 1 | суточный | 437 ₽ | нет | Du |
+| [ОАЭ: 2 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-25857) | 2 ГБ | 1 | суточный | 532 ₽ | нет | Du |
+| [ОАЭ: 2 ГБ на 15 дней](https://moresim.online/destinations/united-arab-emirates#plan-27366) | 2 ГБ | 15 | пакет | 582 ₽ | да | Du |
+| [ОАЭ: 3 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-26346) | 3 ГБ | 1 | суточный | 631 ₽ | нет | Du |
+| [ОАЭ: 3 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-26624) | 3 ГБ | 1 | суточный | 797 ₽ | нет | Du |
+| [ОАЭ: 3 ГБ на 15 дней](https://moresim.online/destinations/united-arab-emirates#plan-24738) | 3 ГБ | 15 | пакет | 777 ₽ | да | Du |
+| [ОАЭ: 3 ГБ на 30 дней](https://moresim.online/destinations/united-arab-emirates#plan-24156) | 3 ГБ | 30 | пакет | 781 ₽ | да | Du |
+| [ОАЭ: 5 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-25265) | 5 ГБ | 1 | суточный | 1008 ₽ | нет | Du |
+| [ОАЭ: 5 ГБ на 30 дней](https://moresim.online/destinations/united-arab-emirates#plan-24739) | 5 ГБ | 30 | пакет | 1260 ₽ | да | Du |
+| [ОАЭ: 10 ГБ в день на 1 день](https://moresim.online/destinations/united-arab-emirates#plan-25333) | 10 ГБ | 1 | суточный | 1611 ₽ | нет | Du |
+| [ОАЭ: 10 ГБ на 30 дней](https://moresim.online/destinations/united-arab-emirates#plan-25094) | 10 ГБ | 30 | пакет | 1893 ₽ | да | Du |
+| [ОАЭ: 10 ГБ на 60 дней](https://moresim.online/destinations/united-arab-emirates#plan-24740) | 10 ГБ | 60 | пакет | 2487 ₽ | да | Du |
+| [ОАЭ: 20 ГБ на 30 дней](https://moresim.online/destinations/united-arab-emirates#plan-25093) | 20 ГБ | 30 | пакет | 3329 ₽ | да | Du |
+| [ОАЭ: 50 ГБ на 180 дней](https://moresim.online/destinations/united-arab-emirates#plan-25350) | 50 ГБ | 180 | пакет | 8317 ₽ | да | Du |
 
-Цены проверены: 2026-12-19.
+Цены проверены: 2026-12-22.
 
 ## Сколько гигабайт нужно на поездку
 

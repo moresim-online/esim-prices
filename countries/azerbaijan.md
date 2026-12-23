@@ -2,31 +2,31 @@
 
 Страница направления: https://moresim.online/destinations/azerbaijan
 
-Цена «от»: 290,02 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 290 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Азербайджан: 100 МБ на 7 дней](https://moresim.online/destinations/azerbaijan#plan-25393) | 102 МБ | 7 | пакет | 49,94 ₽ | да | Azercell, Bakcell |
-| [Азербайджан: 500 МБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-25766) | 502 МБ | 1 | суточный | 164,72 ₽ | нет | Azercell, Bakcell |
-| [Азербайджан: 500 МБ на 7 дней](https://moresim.online/destinations/azerbaijan#plan-25801) | 502 МБ | 7 | пакет | 156,84 ₽ | да | Azercell, Bakcell |
-| [Азербайджан: 1 ГБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-25767) | 1 ГБ | 1 | суточный | 273,37 ₽ | нет | Azercell, Bakcell |
-| [Азербайджан: 1 ГБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-26947) | 1 ГБ | 1 | суточный | 346,09 ₽ | нет | Azercell, Bakcell |
-| [Азербайджан: 1 ГБ на 7 дней](https://moresim.online/destinations/azerbaijan#plan-24417) | 1 ГБ | 7 | пакет | 290,02 ₽ | да | Azercell, Bakcell |
-| [Азербайджан: 2 ГБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-25768) | 2 ГБ | 1 | суточный | 499,42 ₽ | нет | Azercell, Bakcell |
-| [Азербайджан: 2 ГБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-26948) | 2 ГБ | 1 | суточный | 658,01 ₽ | нет | Azercell, Bakcell |
-| [Азербайджан: 2 ГБ на 15 дней](https://moresim.online/destinations/azerbaijan#plan-27370) | 2 ГБ | 15 | пакет | 566,01 ₽ | да | Azercell, Bakcell |
-| [Азербайджан: 3 ГБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-26661) | 3 ГБ | 1 | суточный | 867,42 ₽ | нет | Azercell, Bakcell |
-| [Азербайджан: 3 ГБ на 15 дней](https://moresim.online/destinations/azerbaijan#plan-24418) | 3 ГБ | 15 | пакет | 771,04 ₽ | да | Azercell, Bakcell |
-| [Азербайджан: 3 ГБ на 30 дней](https://moresim.online/destinations/azerbaijan#plan-24157) | 3 ГБ | 30 | пакет | 819,23 ₽ | да | Azercell, Bakcell |
-| [Азербайджан: 5 ГБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-26949) | 5 ГБ | 1 | суточный | 1210,01 ₽ | нет | Azercell, Bakcell |
-| [Азербайджан: 5 ГБ на 30 дней](https://moresim.online/destinations/azerbaijan#plan-24419) | 5 ГБ | 30 | пакет | 1283,6 ₽ | да | Azercell, Bakcell |
-| [Азербайджан: 10 ГБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-26385) | 10 ГБ | 1 | суточный | 1599,91 ₽ | нет | Azercell, Bakcell |
-| [Азербайджан: 10 ГБ на 30 дней](https://moresim.online/destinations/azerbaijan#plan-24420) | 10 ГБ | 30 | пакет | 2343,78 ₽ | да | Azercell, Bakcell |
-| [Азербайджан: 20 ГБ на 30 дней](https://moresim.online/destinations/azerbaijan#plan-24860) | 20 ГБ | 30 | пакет | 4302,05 ₽ | да | Azercell, Bakcell |
+| [Азербайджан: 100 МБ на 7 дней](https://moresim.online/destinations/azerbaijan#plan-25393) | 102 МБ | 7 | пакет | 50 ₽ | да | Azercell, Bakcell |
+| [Азербайджан: 500 МБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-25766) | 502 МБ | 1 | суточный | 165 ₽ | нет | Azercell, Bakcell |
+| [Азербайджан: 500 МБ на 7 дней](https://moresim.online/destinations/azerbaijan#plan-25801) | 502 МБ | 7 | пакет | 157 ₽ | да | Azercell, Bakcell |
+| [Азербайджан: 1 ГБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-25767) | 1 ГБ | 1 | суточный | 273 ₽ | нет | Azercell, Bakcell |
+| [Азербайджан: 1 ГБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-26947) | 1 ГБ | 1 | суточный | 346 ₽ | нет | Azercell, Bakcell |
+| [Азербайджан: 1 ГБ на 7 дней](https://moresim.online/destinations/azerbaijan#plan-24417) | 1 ГБ | 7 | пакет | 290 ₽ | да | Azercell, Bakcell |
+| [Азербайджан: 2 ГБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-25768) | 2 ГБ | 1 | суточный | 499 ₽ | нет | Azercell, Bakcell |
+| [Азербайджан: 2 ГБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-26948) | 2 ГБ | 1 | суточный | 657 ₽ | нет | Azercell, Bakcell |
+| [Азербайджан: 2 ГБ на 15 дней](https://moresim.online/destinations/azerbaijan#plan-27370) | 2 ГБ | 15 | пакет | 565 ₽ | да | Azercell, Bakcell |
+| [Азербайджан: 3 ГБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-26661) | 3 ГБ | 1 | суточный | 865 ₽ | нет | Azercell, Bakcell |
+| [Азербайджан: 3 ГБ на 15 дней](https://moresim.online/destinations/azerbaijan#plan-24418) | 3 ГБ | 15 | пакет | 769 ₽ | да | Azercell, Bakcell |
+| [Азербайджан: 3 ГБ на 30 дней](https://moresim.online/destinations/azerbaijan#plan-24157) | 3 ГБ | 30 | пакет | 817 ₽ | да | Azercell, Bakcell |
+| [Азербайджан: 5 ГБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-26949) | 5 ГБ | 1 | суточный | 1207 ₽ | нет | Azercell, Bakcell |
+| [Азербайджан: 5 ГБ на 30 дней](https://moresim.online/destinations/azerbaijan#plan-24419) | 5 ГБ | 30 | пакет | 1280 ₽ | да | Azercell, Bakcell |
+| [Азербайджан: 10 ГБ в день на 1 день](https://moresim.online/destinations/azerbaijan#plan-26385) | 10 ГБ | 1 | суточный | 1596 ₽ | нет | Azercell, Bakcell |
+| [Азербайджан: 10 ГБ на 30 дней](https://moresim.online/destinations/azerbaijan#plan-24420) | 10 ГБ | 30 | пакет | 2338 ₽ | да | Azercell, Bakcell |
+| [Азербайджан: 20 ГБ на 30 дней](https://moresim.online/destinations/azerbaijan#plan-24860) | 20 ГБ | 30 | пакет | 4290 ₽ | да | Azercell, Bakcell |
 
-Цены проверены: 2026-12-19.
+Цены проверены: 2026-12-22.
 
 ## Сколько гигабайт нужно на поездку
 

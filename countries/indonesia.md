@@ -2,33 +2,33 @@
 
 Страница направления: https://moresim.online/destinations/indonesia
 
-Цена «от»: 116,53 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 117 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Индонезия: 100 МБ на 7 дней](https://moresim.online/destinations/indonesia#plan-25371) | 102 МБ | 7 | пакет | 49,94 ₽ | да | Indosat, Telkomsel, XL |
-| [Индонезия: 500 МБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-25009) | 502 МБ | 1 | суточный | 83,24 ₽ | нет | Indosat, Telkomsel, XL |
-| [Индонезия: 500 МБ на 7 дней](https://moresim.online/destinations/indonesia#plan-25832) | 502 МБ | 7 | пакет | 66,59 ₽ | да | Indosat, Telkomsel, XL |
-| [Индонезия: 1 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-25010) | 1 ГБ | 1 | суточный | 123,54 ₽ | нет | Indosat, Telkomsel, XL |
-| [Индонезия: 1 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-26182) | 1 ГБ | 1 | суточный | 138,44 ₽ | нет | Indosat, Telkomsel, XL |
-| [Индонезия: 1 ГБ на 7 дней](https://moresim.online/destinations/indonesia#plan-24388) | 1 ГБ | 7 | пакет | 116,53 ₽ | да | Indosat, Telkomsel, XL |
-| [Индонезия: 2 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-25142) | 2 ГБ | 1 | суточный | 236,57 ₽ | нет | Indosat, Telkomsel, XL |
-| [Индонезия: 2 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-26183) | 2 ГБ | 1 | суточный | 262,85 ₽ | нет | Indosat, Telkomsel, XL |
-| [Индонезия: 2 ГБ на 15 дней](https://moresim.online/destinations/indonesia#plan-27322) | 2 ГБ | 15 | пакет | 199,77 ₽ | да | Indosat, Telkomsel, XL |
-| [Индонезия: 3 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-25143) | 3 ГБ | 1 | суточный | 336,45 ₽ | нет | Indosat, Telkomsel, XL |
-| [Индонезия: 3 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-26573) | 3 ГБ | 1 | суточный | 375,01 ₽ | нет | Indosat, Telkomsel, XL |
-| [Индонезия: 3 ГБ на 15 дней](https://moresim.online/destinations/indonesia#plan-24389) | 3 ГБ | 15 | пакет | 283,01 ₽ | да | Indosat, Telkomsel, XL |
-| [Индонезия: 3 ГБ на 30 дней](https://moresim.online/destinations/indonesia#plan-25077) | 3 ГБ | 30 | пакет | 299,65 ₽ | да | Indosat, Telkomsel, XL |
-| [Индонезия: 5 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-26706) | 5 ГБ | 1 | суточный | 486,28 ₽ | нет | Indosat, Telkomsel, XL |
-| [Индонезия: 5 ГБ на 30 дней](https://moresim.online/destinations/indonesia#plan-24390) | 5 ГБ | 30 | пакет | 449,48 ₽ | да | Indosat, Telkomsel, XL |
-| [Индонезия: 10 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-25144) | 10 ГБ | 1 | суточный | 902,47 ₽ | нет | Indosat, Telkomsel, XL |
-| [Индонезия: 10 ГБ на 30 дней](https://moresim.online/destinations/indonesia#plan-24391) | 10 ГБ | 30 | пакет | 782,43 ₽ | да | Indosat, Telkomsel, XL |
-| [Индонезия: 20 ГБ на 30 дней](https://moresim.online/destinations/indonesia#plan-24775) | 20 ГБ | 30 | пакет | 1365,09 ₽ | да | Indosat, Telkomsel, XL |
-| [Индонезия: 50 ГБ на 30 дней](https://moresim.online/destinations/indonesia#plan-24776) | 50 ГБ | 30 | пакет | 3828,91 ₽ | да | Indosat, Telkomsel, XL |
+| [Индонезия: 100 МБ на 7 дней](https://moresim.online/destinations/indonesia#plan-25371) | 102 МБ | 7 | пакет | 50 ₽ | да | Indosat, Telkomsel, XL |
+| [Индонезия: 500 МБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-25009) | 502 МБ | 1 | суточный | 83 ₽ | нет | Indosat, Telkomsel, XL |
+| [Индонезия: 500 МБ на 7 дней](https://moresim.online/destinations/indonesia#plan-25832) | 502 МБ | 7 | пакет | 67 ₽ | да | Indosat, Telkomsel, XL |
+| [Индонезия: 1 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-25010) | 1 ГБ | 1 | суточный | 124 ₽ | нет | Indosat, Telkomsel, XL |
+| [Индонезия: 1 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-26182) | 1 ГБ | 1 | суточный | 139 ₽ | нет | Indosat, Telkomsel, XL |
+| [Индонезия: 1 ГБ на 7 дней](https://moresim.online/destinations/indonesia#plan-24388) | 1 ГБ | 7 | пакет | 117 ₽ | да | Indosat, Telkomsel, XL |
+| [Индонезия: 2 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-25142) | 2 ГБ | 1 | суточный | 236 ₽ | нет | Indosat, Telkomsel, XL |
+| [Индонезия: 2 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-26183) | 2 ГБ | 1 | суточный | 263 ₽ | нет | Indosat, Telkomsel, XL |
+| [Индонезия: 2 ГБ на 15 дней](https://moresim.online/destinations/indonesia#plan-27322) | 2 ГБ | 15 | пакет | 200 ₽ | да | Indosat, Telkomsel, XL |
+| [Индонезия: 3 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-25143) | 3 ГБ | 1 | суточный | 336 ₽ | нет | Indosat, Telkomsel, XL |
+| [Индонезия: 3 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-26573) | 3 ГБ | 1 | суточный | 374 ₽ | нет | Indosat, Telkomsel, XL |
+| [Индонезия: 3 ГБ на 15 дней](https://moresim.online/destinations/indonesia#plan-24389) | 3 ГБ | 15 | пакет | 283 ₽ | да | Indosat, Telkomsel, XL |
+| [Индонезия: 3 ГБ на 30 дней](https://moresim.online/destinations/indonesia#plan-25077) | 3 ГБ | 30 | пакет | 299 ₽ | да | Indosat, Telkomsel, XL |
+| [Индонезия: 5 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-26706) | 5 ГБ | 1 | суточный | 485 ₽ | нет | Indosat, Telkomsel, XL |
+| [Индонезия: 5 ГБ на 30 дней](https://moresim.online/destinations/indonesia#plan-24390) | 5 ГБ | 30 | пакет | 449 ₽ | да | Indosat, Telkomsel, XL |
+| [Индонезия: 10 ГБ в день на 1 день](https://moresim.online/destinations/indonesia#plan-25144) | 10 ГБ | 1 | суточный | 900 ₽ | нет | Indosat, Telkomsel, XL |
+| [Индонезия: 10 ГБ на 30 дней](https://moresim.online/destinations/indonesia#plan-24391) | 10 ГБ | 30 | пакет | 781 ₽ | да | Indosat, Telkomsel, XL |
+| [Индонезия: 20 ГБ на 30 дней](https://moresim.online/destinations/indonesia#plan-24775) | 20 ГБ | 30 | пакет | 1362 ₽ | да | Indosat, Telkomsel, XL |
+| [Индонезия: 50 ГБ на 30 дней](https://moresim.online/destinations/indonesia#plan-24776) | 50 ГБ | 30 | пакет | 3819 ₽ | да | Indosat, Telkomsel, XL |
 
-Цены проверены: 2026-12-19.
+Цены проверены: 2026-12-22.
 
 ## Сколько гигабайт нужно на поездку
 

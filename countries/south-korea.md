@@ -2,33 +2,33 @@
 
 Страница направления: https://moresim.online/destinations/south-korea
 
-Цена «от»: 116,53 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 117 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Южная Корея: 100 МБ на 7 дней](https://moresim.online/destinations/south-korea#plan-25415) | 102 МБ | 7 | пакет | 49,94 ₽ | да | LG Uplus, SKTelecom |
-| [Южная Корея: 500 МБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-25048) | 502 МБ | 1 | суточный | 66,59 ₽ | нет | LG Uplus, SKTelecom |
-| [Южная Корея: 500 МБ на 7 дней](https://moresim.online/destinations/south-korea#plan-25828) | 502 МБ | 7 | пакет | 66,59 ₽ | да | LG Uplus, SKTelecom |
-| [Южная Корея: 1 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-25021) | 1 ГБ | 1 | суточный | 133,18 ₽ | нет | LG Uplus, SKTelecom |
-| [Южная Корея: 1 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-26188) | 1 ГБ | 1 | суточный | 133,18 ₽ | нет | LG Uplus, SKTelecom |
-| [Южная Корея: 1 ГБ на 7 дней](https://moresim.online/destinations/south-korea#plan-24401) | 1 ГБ | 7 | пакет | 116,53 ₽ | да | LG Uplus, SKTelecom |
-| [Южная Корея: 2 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-25463) | 2 ГБ | 1 | суточный | 241,83 ₽ | нет | LG Uplus, SKTelecom |
-| [Южная Корея: 2 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-26189) | 2 ГБ | 1 | суточный | 249,71 ₽ | нет | LG Uplus, SKTelecom |
-| [Южная Корея: 2 ГБ на 15 дней](https://moresim.online/destinations/south-korea#plan-27376) | 2 ГБ | 15 | пакет | 199,77 ₽ | да | LG Uplus, SKTelecom |
-| [Южная Корея: 3 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-25491) | 3 ГБ | 1 | суточный | 306,66 ₽ | нет | LG Uplus, SKTelecom |
-| [Южная Корея: 3 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-26789) | 3 ГБ | 1 | суточный | 256,72 ₽ | нет | LG Uplus, SKTelecom |
-| [Южная Корея: 3 ГБ на 15 дней](https://moresim.online/destinations/south-korea#plan-24402) | 3 ГБ | 15 | пакет | 283,01 ₽ | да | LG Uplus, SKTelecom |
-| [Южная Корея: 3 ГБ на 30 дней](https://moresim.online/destinations/south-korea#plan-25043) | 3 ГБ | 30 | пакет | 299,65 ₽ | да | LG Uplus, SKTelecom |
-| [Южная Корея: 5 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-25517) | 5 ГБ | 1 | суточный | 512,57 ₽ | нет | LG Uplus, SKTelecom |
-| [Южная Корея: 5 ГБ на 30 дней](https://moresim.online/destinations/south-korea#plan-24403) | 5 ГБ | 30 | пакет | 449,48 ₽ | да | LG Uplus, SKTelecom |
-| [Южная Корея: 10 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-25518) | 10 ГБ | 1 | суточный | 806,09 ₽ | нет | LG Uplus, SKTelecom |
-| [Южная Корея: 10 ГБ на 30 дней](https://moresim.online/destinations/south-korea#plan-24404) | 10 ГБ | 30 | пакет | 782,43 ₽ | да | LG Uplus, SKTelecom |
-| [Южная Корея: 20 ГБ на 30 дней](https://moresim.online/destinations/south-korea#plan-24781) | 20 ГБ | 30 | пакет | 1365,09 ₽ | да | LG Uplus, SKTelecom |
-| [Южная Корея: 50 ГБ на 30 дней](https://moresim.online/destinations/south-korea#plan-25044) | 50 ГБ | 30 | пакет | 3995,38 ₽ | да | LG Uplus, SKTelecom |
+| [Южная Корея: 100 МБ на 7 дней](https://moresim.online/destinations/south-korea#plan-25415) | 102 МБ | 7 | пакет | 50 ₽ | да | LG Uplus, SKTelecom |
+| [Южная Корея: 500 МБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-25048) | 502 МБ | 1 | суточный | 67 ₽ | нет | LG Uplus, SKTelecom |
+| [Южная Корея: 500 МБ на 7 дней](https://moresim.online/destinations/south-korea#plan-25828) | 502 МБ | 7 | пакет | 67 ₽ | да | LG Uplus, SKTelecom |
+| [Южная Корея: 1 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-25021) | 1 ГБ | 1 | суточный | 133 ₽ | нет | LG Uplus, SKTelecom |
+| [Южная Корея: 1 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-26188) | 1 ГБ | 1 | суточный | 133 ₽ | нет | LG Uplus, SKTelecom |
+| [Южная Корея: 1 ГБ на 7 дней](https://moresim.online/destinations/south-korea#plan-24401) | 1 ГБ | 7 | пакет | 117 ₽ | да | LG Uplus, SKTelecom |
+| [Южная Корея: 2 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-25463) | 2 ГБ | 1 | суточный | 242 ₽ | нет | LG Uplus, SKTelecom |
+| [Южная Корея: 2 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-26189) | 2 ГБ | 1 | суточный | 250 ₽ | нет | LG Uplus, SKTelecom |
+| [Южная Корея: 2 ГБ на 15 дней](https://moresim.online/destinations/south-korea#plan-27376) | 2 ГБ | 15 | пакет | 200 ₽ | да | LG Uplus, SKTelecom |
+| [Южная Корея: 3 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-25491) | 3 ГБ | 1 | суточный | 306 ₽ | нет | LG Uplus, SKTelecom |
+| [Южная Корея: 3 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-26789) | 3 ГБ | 1 | суточный | 256 ₽ | нет | LG Uplus, SKTelecom |
+| [Южная Корея: 3 ГБ на 15 дней](https://moresim.online/destinations/south-korea#plan-24402) | 3 ГБ | 15 | пакет | 283 ₽ | да | LG Uplus, SKTelecom |
+| [Южная Корея: 3 ГБ на 30 дней](https://moresim.online/destinations/south-korea#plan-25043) | 3 ГБ | 30 | пакет | 299 ₽ | да | LG Uplus, SKTelecom |
+| [Южная Корея: 5 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-25517) | 5 ГБ | 1 | суточный | 512 ₽ | нет | LG Uplus, SKTelecom |
+| [Южная Корея: 5 ГБ на 30 дней](https://moresim.online/destinations/south-korea#plan-24403) | 5 ГБ | 30 | пакет | 449 ₽ | да | LG Uplus, SKTelecom |
+| [Южная Корея: 10 ГБ в день на 1 день](https://moresim.online/destinations/south-korea#plan-25518) | 10 ГБ | 1 | суточный | 804 ₽ | нет | LG Uplus, SKTelecom |
+| [Южная Корея: 10 ГБ на 30 дней](https://moresim.online/destinations/south-korea#plan-24404) | 10 ГБ | 30 | пакет | 781 ₽ | да | LG Uplus, SKTelecom |
+| [Южная Корея: 20 ГБ на 30 дней](https://moresim.online/destinations/south-korea#plan-24781) | 20 ГБ | 30 | пакет | 1362 ₽ | да | LG Uplus, SKTelecom |
+| [Южная Корея: 50 ГБ на 30 дней](https://moresim.online/destinations/south-korea#plan-25044) | 50 ГБ | 30 | пакет | 3985 ₽ | да | LG Uplus, SKTelecom |
 
-Цены проверены: 2026-12-19.
+Цены проверены: 2026-12-22.
 
 ## Сколько гигабайт нужно на поездку
 

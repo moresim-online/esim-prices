@@ -2,29 +2,29 @@
 
 Страница направления: https://moresim.online/destinations/mauritius
 
-Цена «от»: 304,91 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 305 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Маврикий: 500 МБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-25616) | 502 МБ | 1 | суточный | 212,91 ₽ | нет | Emtel, my.t |
-| [Маврикий: 1 ГБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-25283) | 1 ГБ | 1 | суточный | 354,85 ₽ | нет | Emtel, my.t |
-| [Маврикий: 1 ГБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-27120) | 1 ГБ | 1 | суточный | 416,19 ₽ | нет | Emtel, my.t |
-| [Маврикий: 1 ГБ на 7 дней](https://moresim.online/destinations/mauritius#plan-25610) | 1 ГБ | 7 | пакет | 304,91 ₽ | да | Emtel, my.t |
-| [Маврикий: 2 ГБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-25239) | 2 ГБ | 1 | суточный | 665,9 ₽ | нет | Emtel, my.t |
-| [Маврикий: 2 ГБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-27121) | 2 ГБ | 1 | суточный | 791,19 ₽ | нет | Emtel, my.t |
-| [Маврикий: 2 ГБ на 15 дней](https://moresim.online/destinations/mauritius#plan-27375) | 2 ГБ | 15 | пакет | 559 ₽ | да | Emtel, my.t |
-| [Маврикий: 3 ГБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-26677) | 3 ГБ | 1 | суточный | 1124,14 ₽ | нет | Emtel, my.t |
-| [Маврикий: 3 ГБ на 15 дней](https://moresim.online/destinations/mauritius#plan-25611) | 3 ГБ | 15 | пакет | 812,22 ₽ | да | Emtel, my.t |
-| [Маврикий: 3 ГБ на 30 дней](https://moresim.online/destinations/mauritius#plan-25612) | 3 ГБ | 30 | пакет | 863,91 ₽ | да | Emtel, my.t |
-| [Маврикий: 5 ГБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-27122) | 5 ГБ | 1 | суточный | 1457,09 ₽ | нет | Emtel, my.t |
-| [Маврикий: 5 ГБ на 30 дней](https://moresim.online/destinations/mauritius#plan-25613) | 5 ГБ | 30 | пакет | 1355,45 ₽ | да | Emtel, my.t |
-| [Маврикий: 10 ГБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-26383) | 10 ГБ | 1 | суточный | 2705,65 ₽ | нет | Emtel, my.t |
-| [Маврикий: 10 ГБ на 30 дней](https://moresim.online/destinations/mauritius#plan-25614) | 10 ГБ | 30 | пакет | 2472,58 ₽ | да | Emtel, my.t |
-| [Маврикий: 20 ГБ на 30 дней](https://moresim.online/destinations/mauritius#plan-25615) | 20 ГБ | 30 | пакет | 4741,01 ₽ | да | Emtel, my.t |
+| [Маврикий: 500 МБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-25616) | 502 МБ | 1 | суточный | 213 ₽ | нет | Emtel, my.t |
+| [Маврикий: 1 ГБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-25283) | 1 ГБ | 1 | суточный | 354 ₽ | нет | Emtel, my.t |
+| [Маврикий: 1 ГБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-27120) | 1 ГБ | 1 | суточный | 416 ₽ | нет | Emtel, my.t |
+| [Маврикий: 1 ГБ на 7 дней](https://moresim.online/destinations/mauritius#plan-25610) | 1 ГБ | 7 | пакет | 305 ₽ | да | Emtel, my.t |
+| [Маврикий: 2 ГБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-25239) | 2 ГБ | 1 | суточный | 665 ₽ | нет | Emtel, my.t |
+| [Маврикий: 2 ГБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-27121) | 2 ГБ | 1 | суточный | 789 ₽ | нет | Emtel, my.t |
+| [Маврикий: 2 ГБ на 15 дней](https://moresim.online/destinations/mauritius#plan-27375) | 2 ГБ | 15 | пакет | 558 ₽ | да | Emtel, my.t |
+| [Маврикий: 3 ГБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-26677) | 3 ГБ | 1 | суточный | 1121 ₽ | нет | Emtel, my.t |
+| [Маврикий: 3 ГБ на 15 дней](https://moresim.online/destinations/mauritius#plan-25611) | 3 ГБ | 15 | пакет | 810 ₽ | да | Emtel, my.t |
+| [Маврикий: 3 ГБ на 30 дней](https://moresim.online/destinations/mauritius#plan-25612) | 3 ГБ | 30 | пакет | 862 ₽ | да | Emtel, my.t |
+| [Маврикий: 5 ГБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-27122) | 5 ГБ | 1 | суточный | 1453 ₽ | нет | Emtel, my.t |
+| [Маврикий: 5 ГБ на 30 дней](https://moresim.online/destinations/mauritius#plan-25613) | 5 ГБ | 30 | пакет | 1352 ₽ | да | Emtel, my.t |
+| [Маврикий: 10 ГБ в день на 1 день](https://moresim.online/destinations/mauritius#plan-26383) | 10 ГБ | 1 | суточный | 2699 ₽ | нет | Emtel, my.t |
+| [Маврикий: 10 ГБ на 30 дней](https://moresim.online/destinations/mauritius#plan-25614) | 10 ГБ | 30 | пакет | 2466 ₽ | да | Emtel, my.t |
+| [Маврикий: 20 ГБ на 30 дней](https://moresim.online/destinations/mauritius#plan-25615) | 20 ГБ | 30 | пакет | 4728 ₽ | да | Emtel, my.t |
 
-Цены проверены: 2026-12-19.
+Цены проверены: 2026-12-22.
 
 ## Сколько гигабайт нужно на поездку
 

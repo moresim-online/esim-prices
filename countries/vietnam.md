@@ -2,53 +2,53 @@
 
 Страница направления: https://moresim.online/destinations/vietnam
 
-Цена «от»: 141,94 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 142 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Вьетнам: 100 МБ на 7 дней](https://moresim.online/destinations/vietnam#plan-25381) | 102 МБ | 7 | пакет | 49,94 ₽ | да | Viettel Mobile, Vinaphone |
-| [Вьетнам: 500 МБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-25226) | 502 МБ | 1 | суточный | 103,39 ₽ | нет | Viettel Mobile, Vinaphone |
-| [Вьетнам: 500 МБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-25485) | 502 МБ | 1 | суточный | 84,99 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
-| [Вьетнам: 500 МБ на 7 дней](https://moresim.online/destinations/vietnam#plan-25840) | 502 МБ | 7 | пакет | 76,23 ₽ | да | Viettel Mobile, Vinaphone |
-| [Вьетнам: 1 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-25096) | 1 ГБ | 1 | суточный | 159,46 ₽ | нет | Viettel Mobile, Vinaphone |
-| [Вьетнам: 1 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-25486) | 1 ГБ | 1 | суточный | 212,91 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
-| [Вьетнам: 1 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26232) | 1 ГБ | 1 | суточный | 133,18 ₽ | нет | Viettel Mobile, Vinaphone |
-| [Вьетнам: 1 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26732) | 1 ГБ | 1 | суточный | 194,51 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
-| [Вьетнам: 1 ГБ на 7 дней](https://moresim.online/destinations/vietnam#plan-24380) | 1 ГБ | 7 | пакет | 141,94 ₽ | да | Viettel Mobile, Vinaphone |
-| [Вьетнам: 1 ГБ на 7 дней](https://moresim.online/destinations/vietnam#plan-25480) | 1 ГБ | 7 | пакет | 262,85 ₽ | да | MobiFone, Viettel Mobile, Vinaphone |
-| [Вьетнам: 2 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-25279) | 2 ГБ | 1 | суточный | 279,5 ₽ | нет | Viettel Mobile, Vinaphone |
-| [Вьетнам: 2 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-25487) | 2 ГБ | 1 | суточный | 409,18 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
-| [Вьетнам: 2 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26233) | 2 ГБ | 1 | суточный | 266,36 ₽ | нет | Viettel Mobile, Vinaphone |
-| [Вьетнам: 2 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26733) | 2 ГБ | 1 | суточный | 369,75 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
-| [Вьетнам: 2 ГБ на 15 дней](https://moresim.online/destinations/vietnam#plan-27368) | 2 ГБ | 15 | пакет | 259,35 ₽ | да | Viettel Mobile, Vinaphone |
-| [Вьетнам: 3 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26631) | 3 ГБ | 1 | суточный | 587,92 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
-| [Вьетнам: 3 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26790) | 3 ГБ | 1 | суточный | 366,24 ₽ | нет | Viettel Mobile, Vinaphone |
-| [Вьетнам: 3 ГБ на 15 дней](https://moresim.online/destinations/vietnam#plan-24381) | 3 ГБ | 15 | пакет | 375,88 ₽ | да | Viettel Mobile, Vinaphone |
-| [Вьетнам: 3 ГБ на 15 дней](https://moresim.online/destinations/vietnam#plan-25481) | 3 ГБ | 15 | пакет | 672,91 ₽ | да | MobiFone, Viettel Mobile, Vinaphone |
-| [Вьетнам: 3 ГБ на 15 дней](https://moresim.online/destinations/vietnam#plan-27428) | 3 ГБ | 15 | пакет | 166,47 ₽ | нет | Vinaphone |
-| [Вьетнам: 3 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-25225) | 3 ГБ | 30 | пакет | 399,54 ₽ | да | Viettel Mobile, Vinaphone |
-| [Вьетнам: 3 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-25893) | 3 ГБ | 30 | пакет | 689,55 ₽ | да | MobiFone, Viettel Mobile, Vinaphone |
-| [Вьетнам: 3 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-27429) | 3 ГБ | 30 | пакет | 177,86 ₽ | нет | Vinaphone |
-| [Вьетнам: 5 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26734) | 5 ГБ | 1 | суточный | 679,04 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
-| [Вьетнам: 5 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26985) | 5 ГБ | 1 | суточный | 516,07 ₽ | нет | Viettel Mobile, Vinaphone |
-| [Вьетнам: 5 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-27433) | 5 ГБ | 1 | суточный | 242,7 ₽ | нет | Vinaphone |
-| [Вьетнам: 5 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-24382) | 5 ГБ | 30 | пакет | 627,35 ₽ | да | Viettel Mobile, Vinaphone |
-| [Вьетнам: 5 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-25482) | 5 ГБ | 30 | пакет | 1025,13 ₽ | да | MobiFone, Viettel Mobile, Vinaphone |
-| [Вьетнам: 5 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-27430) | 5 ГБ | 30 | пакет | 277,75 ₽ | нет | Vinaphone |
-| [Вьетнам: 10 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-25194) | 10 ГБ | 1 | суточный | 1098,73 ₽ | нет | Viettel Mobile, Vinaphone |
-| [Вьетнам: 10 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26735) | 10 ГБ | 1 | суточный | 1261,7 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
-| [Вьетнам: 10 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-27434) | 10 ГБ | 1 | суточный | 452,99 ₽ | нет | Vinaphone |
-| [Вьетнам: 10 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-24383) | 10 ГБ | 30 | пакет | 1145,17 ₽ | да | Viettel Mobile, Vinaphone |
-| [Вьетнам: 10 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-25483) | 10 ГБ | 30 | пакет | 1786,53 ₽ | да | MobiFone, Viettel Mobile, Vinaphone |
-| [Вьетнам: 10 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-27431) | 10 ГБ | 30 | пакет | 508,18 ₽ | нет | Vinaphone |
-| [Вьетнам: 20 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-24621) | 20 ГБ | 30 | пакет | 2102,83 ₽ | да | Viettel Mobile, Vinaphone |
-| [Вьетнам: 20 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-25484) | 20 ГБ | 30 | пакет | 2929,95 ₽ | да | MobiFone, Viettel Mobile, Vinaphone |
-| [Вьетнам: 20 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-27432) | 20 ГБ | 30 | пакет | 1043,53 ₽ | нет | Vinaphone |
-| [Вьетнам: 50 ГБ на 180 дней](https://moresim.online/destinations/vietnam#plan-24975) | 50 ГБ | 180 | пакет | 7271,42 ₽ | да | Viettel Mobile, Vinaphone |
+| [Вьетнам: 100 МБ на 7 дней](https://moresim.online/destinations/vietnam#plan-25381) | 102 МБ | 7 | пакет | 50 ₽ | да | Viettel Mobile, Vinaphone |
+| [Вьетнам: 500 МБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-25226) | 502 МБ | 1 | суточный | 104 ₽ | нет | Viettel Mobile, Vinaphone |
+| [Вьетнам: 500 МБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-25485) | 502 МБ | 1 | суточный | 85 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
+| [Вьетнам: 500 МБ на 7 дней](https://moresim.online/destinations/vietnam#plan-25840) | 502 МБ | 7 | пакет | 77 ₽ | да | Viettel Mobile, Vinaphone |
+| [Вьетнам: 1 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-25096) | 1 ГБ | 1 | суточный | 160 ₽ | нет | Viettel Mobile, Vinaphone |
+| [Вьетнам: 1 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-25486) | 1 ГБ | 1 | суточный | 213 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
+| [Вьетнам: 1 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26232) | 1 ГБ | 1 | суточный | 133 ₽ | нет | Viettel Mobile, Vinaphone |
+| [Вьетнам: 1 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26732) | 1 ГБ | 1 | суточный | 194 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
+| [Вьетнам: 1 ГБ на 7 дней](https://moresim.online/destinations/vietnam#plan-24380) | 1 ГБ | 7 | пакет | 142 ₽ | да | Viettel Mobile, Vinaphone |
+| [Вьетнам: 1 ГБ на 7 дней](https://moresim.online/destinations/vietnam#plan-25480) | 1 ГБ | 7 | пакет | 263 ₽ | да | MobiFone, Viettel Mobile, Vinaphone |
+| [Вьетнам: 2 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-25279) | 2 ГБ | 1 | суточный | 279 ₽ | нет | Viettel Mobile, Vinaphone |
+| [Вьетнам: 2 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-25487) | 2 ГБ | 1 | суточный | 409 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
+| [Вьетнам: 2 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26233) | 2 ГБ | 1 | суточный | 266 ₽ | нет | Viettel Mobile, Vinaphone |
+| [Вьетнам: 2 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26733) | 2 ГБ | 1 | суточный | 369 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
+| [Вьетнам: 2 ГБ на 15 дней](https://moresim.online/destinations/vietnam#plan-27368) | 2 ГБ | 15 | пакет | 259 ₽ | да | Viettel Mobile, Vinaphone |
+| [Вьетнам: 3 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26631) | 3 ГБ | 1 | суточный | 587 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
+| [Вьетнам: 3 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26790) | 3 ГБ | 1 | суточный | 366 ₽ | нет | Viettel Mobile, Vinaphone |
+| [Вьетнам: 3 ГБ на 15 дней](https://moresim.online/destinations/vietnam#plan-24381) | 3 ГБ | 15 | пакет | 375 ₽ | да | Viettel Mobile, Vinaphone |
+| [Вьетнам: 3 ГБ на 15 дней](https://moresim.online/destinations/vietnam#plan-25481) | 3 ГБ | 15 | пакет | 672 ₽ | да | MobiFone, Viettel Mobile, Vinaphone |
+| [Вьетнам: 3 ГБ на 15 дней](https://moresim.online/destinations/vietnam#plan-27428) | 3 ГБ | 15 | пакет | 167 ₽ | нет | Vinaphone |
+| [Вьетнам: 3 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-25225) | 3 ГБ | 30 | пакет | 399 ₽ | да | Viettel Mobile, Vinaphone |
+| [Вьетнам: 3 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-25893) | 3 ГБ | 30 | пакет | 688 ₽ | да | MobiFone, Viettel Mobile, Vinaphone |
+| [Вьетнам: 3 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-27429) | 3 ГБ | 30 | пакет | 178 ₽ | нет | Vinaphone |
+| [Вьетнам: 5 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26734) | 5 ГБ | 1 | суточный | 678 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
+| [Вьетнам: 5 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26985) | 5 ГБ | 1 | суточный | 515 ₽ | нет | Viettel Mobile, Vinaphone |
+| [Вьетнам: 5 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-27433) | 5 ГБ | 1 | суточный | 243 ₽ | нет | Vinaphone |
+| [Вьетнам: 5 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-24382) | 5 ГБ | 30 | пакет | 626 ₽ | да | Viettel Mobile, Vinaphone |
+| [Вьетнам: 5 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-25482) | 5 ГБ | 30 | пакет | 1023 ₽ | да | MobiFone, Viettel Mobile, Vinaphone |
+| [Вьетнам: 5 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-27430) | 5 ГБ | 30 | пакет | 277 ₽ | нет | Vinaphone |
+| [Вьетнам: 10 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-25194) | 10 ГБ | 1 | суточный | 1096 ₽ | нет | Viettel Mobile, Vinaphone |
+| [Вьетнам: 10 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-26735) | 10 ГБ | 1 | суточный | 1259 ₽ | нет | MobiFone, Viettel Mobile, Vinaphone |
+| [Вьетнам: 10 ГБ в день на 1 день](https://moresim.online/destinations/vietnam#plan-27434) | 10 ГБ | 1 | суточный | 452 ₽ | нет | Vinaphone |
+| [Вьетнам: 10 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-24383) | 10 ГБ | 30 | пакет | 1142 ₽ | да | Viettel Mobile, Vinaphone |
+| [Вьетнам: 10 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-25483) | 10 ГБ | 30 | пакет | 1782 ₽ | да | MobiFone, Viettel Mobile, Vinaphone |
+| [Вьетнам: 10 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-27431) | 10 ГБ | 30 | пакет | 507 ₽ | нет | Vinaphone |
+| [Вьетнам: 20 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-24621) | 20 ГБ | 30 | пакет | 2097 ₽ | да | Viettel Mobile, Vinaphone |
+| [Вьетнам: 20 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-25484) | 20 ГБ | 30 | пакет | 2922 ₽ | да | MobiFone, Viettel Mobile, Vinaphone |
+| [Вьетнам: 20 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-27432) | 20 ГБ | 30 | пакет | 1041 ₽ | нет | Vinaphone |
+| [Вьетнам: 50 ГБ на 180 дней](https://moresim.online/destinations/vietnam#plan-24975) | 50 ГБ | 180 | пакет | 7251 ₽ | да | Viettel Mobile, Vinaphone |
 
-Цены проверены: 2026-12-19.
+Цены проверены: 2026-12-22.
 
 ## Сколько гигабайт нужно на поездку
 

@@ -2,31 +2,31 @@
 
 Страница направления: https://moresim.online/destinations/italy
 
-Цена «от»: 94,63 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 95 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Италия: 500 МБ в день на 1 день](https://moresim.online/destinations/italy#plan-25274) | 502 МБ | 1 | суточный | 53,45 ₽ | нет | Iliad, TIM, Wind |
-| [Италия: 1 ГБ в день на 1 день](https://moresim.online/destinations/italy#plan-25231) | 1 ГБ | 1 | суточный | 90,25 ₽ | нет | Iliad, TIM, Wind |
-| [Италия: 1 ГБ в день на 1 день](https://moresim.online/destinations/italy#plan-26126) | 1 ГБ | 1 | суточный | 105,14 ₽ | нет | Iliad, TIM, Wind |
-| [Италия: 1 ГБ на 7 дней](https://moresim.online/destinations/italy#plan-24317) | 1 ГБ | 7 | пакет | 94,63 ₽ | да | Iliad, TIM, Wind |
-| [Италия: 2 ГБ в день на 1 день](https://moresim.online/destinations/italy#plan-25275) | 2 ГБ | 1 | суточный | 168,23 ₽ | нет | Iliad, TIM, Wind |
-| [Италия: 2 ГБ в день на 1 день](https://moresim.online/destinations/italy#plan-26127) | 2 ГБ | 1 | суточный | 199,77 ₽ | нет | Iliad, TIM, Wind |
-| [Италия: 2 ГБ на 15 дней](https://moresim.online/destinations/italy#plan-27330) | 2 ГБ | 15 | пакет | 206,78 ₽ | да | Iliad, TIM, Wind |
-| [Италия: 3 ГБ в день на 1 день](https://moresim.online/destinations/italy#plan-26584) | 3 ГБ | 1 | суточный | 283,01 ₽ | нет | Iliad, TIM, Wind |
-| [Италия: 3 ГБ на 15 дней](https://moresim.online/destinations/italy#plan-24318) | 3 ГБ | 15 | пакет | 249,71 ₽ | да | Iliad, TIM, Wind |
-| [Италия: 3 ГБ на 30 дней](https://moresim.online/destinations/italy#plan-24177) | 3 ГБ | 30 | пакет | 266,36 ₽ | да | Iliad, TIM, Wind |
-| [Италия: 5 ГБ в день на 1 день](https://moresim.online/destinations/italy#plan-25276) | 5 ГБ | 1 | суточный | 341,71 ₽ | нет | Iliad, TIM, Wind |
-| [Италия: 5 ГБ на 30 дней](https://moresim.online/destinations/italy#plan-24215) | 5 ГБ | 30 | пакет | 396,03 ₽ | да | Iliad, TIM, Wind |
-| [Италия: 10 ГБ в день на 1 день](https://moresim.online/destinations/italy#plan-25498) | 10 ГБ | 1 | суточный | 682,54 ₽ | нет | Iliad, TIM, Wind |
-| [Италия: 10 ГБ на 30 дней](https://moresim.online/destinations/italy#plan-24319) | 10 ГБ | 30 | пакет | 712,33 ₽ | да | Iliad, TIM, Wind |
-| [Италия: 20 ГБ на 30 дней](https://moresim.online/destinations/italy#plan-24642) | 20 ГБ | 30 | пакет | 1265,21 ₽ | да | Iliad, TIM, Wind |
-| [Италия: 50 ГБ на 30 дней](https://moresim.online/destinations/italy#plan-24643) | 50 ГБ | 30 | пакет | 2830,06 ₽ | да | Iliad, TIM, Wind |
-| [Италия: 50 ГБ на 180 дней](https://moresim.online/destinations/italy#plan-24940) | 50 ГБ | 180 | пакет | 3662,44 ₽ | да | Iliad, TIM, Wind |
+| [Италия: 500 МБ в день на 1 день](https://moresim.online/destinations/italy#plan-25274) | 502 МБ | 1 | суточный | 54 ₽ | нет | Iliad, TIM, Wind |
+| [Италия: 1 ГБ в день на 1 день](https://moresim.online/destinations/italy#plan-25231) | 1 ГБ | 1 | суточный | 90 ₽ | нет | Iliad, TIM, Wind |
+| [Италия: 1 ГБ в день на 1 день](https://moresim.online/destinations/italy#plan-26126) | 1 ГБ | 1 | суточный | 105 ₽ | нет | Iliad, TIM, Wind |
+| [Италия: 1 ГБ на 7 дней](https://moresim.online/destinations/italy#plan-24317) | 1 ГБ | 7 | пакет | 95 ₽ | да | Iliad, TIM, Wind |
+| [Италия: 2 ГБ в день на 1 день](https://moresim.online/destinations/italy#plan-25275) | 2 ГБ | 1 | суточный | 168 ₽ | нет | Iliad, TIM, Wind |
+| [Италия: 2 ГБ в день на 1 день](https://moresim.online/destinations/italy#plan-26127) | 2 ГБ | 1 | суточный | 200 ₽ | нет | Iliad, TIM, Wind |
+| [Италия: 2 ГБ на 15 дней](https://moresim.online/destinations/italy#plan-27330) | 2 ГБ | 15 | пакет | 207 ₽ | да | Iliad, TIM, Wind |
+| [Италия: 3 ГБ в день на 1 день](https://moresim.online/destinations/italy#plan-26584) | 3 ГБ | 1 | суточный | 283 ₽ | нет | Iliad, TIM, Wind |
+| [Италия: 3 ГБ на 15 дней](https://moresim.online/destinations/italy#plan-24318) | 3 ГБ | 15 | пакет | 250 ₽ | да | Iliad, TIM, Wind |
+| [Италия: 3 ГБ на 30 дней](https://moresim.online/destinations/italy#plan-24177) | 3 ГБ | 30 | пакет | 266 ₽ | да | Iliad, TIM, Wind |
+| [Италия: 5 ГБ в день на 1 день](https://moresim.online/destinations/italy#plan-25276) | 5 ГБ | 1 | суточный | 341 ₽ | нет | Iliad, TIM, Wind |
+| [Италия: 5 ГБ на 30 дней](https://moresim.online/destinations/italy#plan-24215) | 5 ГБ | 30 | пакет | 395 ₽ | да | Iliad, TIM, Wind |
+| [Италия: 10 ГБ в день на 1 день](https://moresim.online/destinations/italy#plan-25498) | 10 ГБ | 1 | суточный | 681 ₽ | нет | Iliad, TIM, Wind |
+| [Италия: 10 ГБ на 30 дней](https://moresim.online/destinations/italy#plan-24319) | 10 ГБ | 30 | пакет | 711 ₽ | да | Iliad, TIM, Wind |
+| [Италия: 20 ГБ на 30 дней](https://moresim.online/destinations/italy#plan-24642) | 20 ГБ | 30 | пакет | 1262 ₽ | да | Iliad, TIM, Wind |
+| [Италия: 50 ГБ на 30 дней](https://moresim.online/destinations/italy#plan-24643) | 50 ГБ | 30 | пакет | 2823 ₽ | да | Iliad, TIM, Wind |
+| [Италия: 50 ГБ на 180 дней](https://moresim.online/destinations/italy#plan-24940) | 50 ГБ | 180 | пакет | 3653 ₽ | да | Iliad, TIM, Wind |
 
-Цены проверены: 2026-12-19.
+Цены проверены: 2026-12-22.
 
 ## Сколько гигабайт нужно на поездку
 
