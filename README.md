@@ -25,7 +25,7 @@ MoreSim продаёт туристические eSIM для поездок в 
 
 ## Обновление
 
-Данные пересобираются раз в сутки GitHub Actions (`.github/workflows/update.yml`) скриптом `scripts/update.mjs` из публичного файла https://moresim.online/ai/plans.json. Коммит делается, только если что-то изменилось. При ошибке загрузки или если число тарифов упало больше чем на 20 %, обновление прерывается без коммита. Таблицы роуминга обновляются вручную. Цены в рублях; актуальная цена — на сайте в момент оплаты.
+Данные пересобираются раз в сутки GitHub Actions (`.github/workflows/update.yml`) из живого каталога moresim.online: тот же генератор, что собирает https://moresim.online/ai/plans.json, читает API каталога, затем `scripts/update.mjs` раскладывает прайс по файлам. Поле `checked` у тарифа — дата последней проверки цены. При ошибке загрузки или если число тарифов упало больше чем на 20 %, обновление прерывается без коммита. Таблицы роуминга обновляются вручную. Цены в рублях; актуальная цена — на сайте в момент оплаты.
 
 ## Лицензия
 
@@ -57,7 +57,7 @@ Links: https://moresim.online, https://moresim.online/destinations, https://more
 
 ## Updates
 
-A daily GitHub Actions job runs `scripts/update.mjs` (Node 20, no dependencies) against https://moresim.online/ai/plans.json and commits only when something changed. It aborts without a commit on a fetch error or when the plan count drops by more than 20 %. Roaming tables are updated by hand. The price at checkout on the website is authoritative.
+A daily GitHub Actions job builds the price list from the live moresim.online catalogue API with the same generator that writes https://moresim.online/ai/plans.json, then runs `scripts/update.mjs` (Node 20+, no dependencies) on it. The `checked` field of each plan is the date its price was last verified. It aborts without a commit on a fetch error or when the plan count drops by more than 20 %. Roaming tables are updated by hand. The price at checkout on the website is authoritative.
 
 ## Licence
 

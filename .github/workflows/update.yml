@@ -15,17 +15,31 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
       - run: node --test test/*.test.mjs
-      - run: node scripts/update.mjs
+      # The price list is built from the live catalogue API by the same generator that
+      # writes moresim.online/ai/plans.json. The site's copy is only rebuilt on deploys,
+      # so reading it would leave this repo as stale as the last release.
+      - name: checkout catalogue generator
+        uses: actions/checkout@v4
+        with:
+          repository: Sferaseti/esim
+          ssh-key: ${{ secrets.ESIM_SRC_KEY }}
+          path: src
+          sparse-checkout: |
+            tools
+            landing
+      - name: build price list from live catalogue
+        run: node src/tools/build-destinations.js --plans-only --api https://app.moresim.online
+      - run: node scripts/update.mjs --from src/landing/ai/plans.json
       - name: commit if changed
         run: |
-          if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
+          if git diff --quiet && [ -z "$(git status --porcelain -- data countries CHANGELOG.md)" ]; then
             echo "no changes"; exit 0
           fi
           git config user.name "moresim-bot"
