@@ -2,28 +2,28 @@
 
 Страница направления: https://moresim.online/destinations/georgia
 
-Цена «от»: 143 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 141 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Грузия: 500 МБ в день на 1 день](https://moresim.online/destinations/georgia#plan-25544) | 502 МБ | 1 | суточный | 90 ₽ | нет | Beeline, Geocell(Silknet), Magti |
-| [Грузия: 1 ГБ в день на 1 день](https://moresim.online/destinations/georgia#plan-25545) | 1 ГБ | 1 | суточный | 155 ₽ | нет | Beeline, Geocell(Silknet), Magti |
-| [Грузия: 1 ГБ в день на 1 день](https://moresim.online/destinations/georgia#plan-26230) | 1 ГБ | 1 | суточный | 172 ₽ | нет | Beeline, Geocell(Silknet), Magti |
-| [Грузия: 1 ГБ на 7 дней](https://moresim.online/destinations/georgia#plan-24653) | 1 ГБ | 7 | пакет | 143 ₽ | да | Beeline, Geocell(Silknet), Magti |
-| [Грузия: 2 ГБ в день на 1 день](https://moresim.online/destinations/georgia#plan-25546) | 2 ГБ | 1 | суточный | 283 ₽ | нет | Beeline, Geocell(Silknet), Magti |
-| [Грузия: 2 ГБ в день на 1 день](https://moresim.online/destinations/georgia#plan-26231) | 2 ГБ | 1 | суточный | 314 ₽ | нет | Beeline, Geocell(Silknet), Magti |
-| [Грузия: 2 ГБ на 15 дней](https://moresim.online/destinations/georgia#plan-27327) | 2 ГБ | 15 | пакет | 410 ₽ | да | Beeline, Geocell(Silknet), Magti |
-| [Грузия: 3 ГБ в день на 1 день](https://moresim.online/destinations/georgia#plan-26634) | 3 ГБ | 1 | суточный | 331 ₽ | нет | Beeline, Geocell(Silknet), Magti |
-| [Грузия: 3 ГБ на 15 дней](https://moresim.online/destinations/georgia#plan-24705) | 3 ГБ | 15 | пакет | 412 ₽ | да | Beeline, Geocell(Silknet), Magti |
-| [Грузия: 3 ГБ на 30 дней](https://moresim.online/destinations/georgia#plan-24158) | 3 ГБ | 30 | пакет | 439 ₽ | да | Beeline, Geocell(Silknet), Magti |
-| [Грузия: 5 ГБ на 30 дней](https://moresim.online/destinations/georgia#plan-24706) | 5 ГБ | 30 | пакет | 635 ₽ | да | Beeline, Geocell(Silknet), Magti |
-| [Грузия: 10 ГБ в день на 1 день](https://moresim.online/destinations/georgia#plan-26229) | 10 ГБ | 1 | суточный | 864 ₽ | нет | Beeline, Geocell(Silknet), Magti |
-| [Грузия: 10 ГБ на 30 дней](https://moresim.online/destinations/georgia#plan-24770) | 10 ГБ | 30 | пакет | 1267 ₽ | да | Beeline, Geocell(Silknet), Magti |
-| [Грузия: 20 ГБ на 30 дней](https://moresim.online/destinations/georgia#plan-24771) | 20 ГБ | 30 | пакет | 2376 ₽ | да | Beeline, Geocell(Silknet), Magti |
+| [Грузия: 500 МБ в день на 1 день](https://moresim.online/destinations/georgia#plan-25544) | 502 МБ | 1 | суточный | 89 ₽ | нет | Beeline, Geocell(Silknet), Magti |
+| [Грузия: 1 ГБ в день на 1 день](https://moresim.online/destinations/georgia#plan-25545) | 1 ГБ | 1 | суточный | 153 ₽ | нет | Beeline, Geocell(Silknet), Magti |
+| [Грузия: 1 ГБ в день на 1 день](https://moresim.online/destinations/georgia#plan-26230) | 1 ГБ | 1 | суточный | 169 ₽ | нет | Beeline, Geocell(Silknet), Magti |
+| [Грузия: 1 ГБ на 7 дней](https://moresim.online/destinations/georgia#plan-24653) | 1 ГБ | 7 | пакет | 141 ₽ | да | Beeline, Geocell(Silknet), Magti |
+| [Грузия: 2 ГБ в день на 1 день](https://moresim.online/destinations/georgia#plan-25546) | 2 ГБ | 1 | суточный | 278 ₽ | нет | Beeline, Geocell(Silknet), Magti |
+| [Грузия: 2 ГБ в день на 1 день](https://moresim.online/destinations/georgia#plan-26231) | 2 ГБ | 1 | суточный | 309 ₽ | нет | Beeline, Geocell(Silknet), Magti |
+| [Грузия: 2 ГБ на 15 дней](https://moresim.online/destinations/georgia#plan-27327) | 2 ГБ | 15 | пакет | 404 ₽ | да | Beeline, Geocell(Silknet), Magti |
+| [Грузия: 3 ГБ в день на 1 день](https://moresim.online/destinations/georgia#plan-26634) | 3 ГБ | 1 | суточный | 326 ₽ | нет | Beeline, Geocell(Silknet), Magti |
+| [Грузия: 3 ГБ на 15 дней](https://moresim.online/destinations/georgia#plan-24705) | 3 ГБ | 15 | пакет | 406 ₽ | да | Beeline, Geocell(Silknet), Magti |
+| [Грузия: 3 ГБ на 30 дней](https://moresim.online/destinations/georgia#plan-24158) | 3 ГБ | 30 | пакет | 432 ₽ | да | Beeline, Geocell(Silknet), Magti |
+| [Грузия: 5 ГБ на 30 дней](https://moresim.online/destinations/georgia#plan-24706) | 5 ГБ | 30 | пакет | 625 ₽ | да | Beeline, Geocell(Silknet), Magti |
+| [Грузия: 10 ГБ в день на 1 день](https://moresim.online/destinations/georgia#plan-26229) | 10 ГБ | 1 | суточный | 850 ₽ | нет | Beeline, Geocell(Silknet), Magti |
+| [Грузия: 10 ГБ на 30 дней](https://moresim.online/destinations/georgia#plan-24770) | 10 ГБ | 30 | пакет | 1247 ₽ | да | Beeline, Geocell(Silknet), Magti |
+| [Грузия: 20 ГБ на 30 дней](https://moresim.online/destinations/georgia#plan-24771) | 20 ГБ | 30 | пакет | 2339 ₽ | да | Beeline, Geocell(Silknet), Magti |
 
-Цены проверены: 2026-12-22.
+Цены проверены: 2026-12-27.
 
 ## Сколько гигабайт нужно на поездку
 

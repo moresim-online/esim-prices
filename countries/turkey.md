@@ -2,7 +2,7 @@
 
 Страница направления: https://moresim.online/destinations/turkey
 
-Цена «от»: 77 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 75 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
@@ -12,24 +12,24 @@
 | [Турция: 500 МБ в день на 1 день](https://moresim.online/destinations/turkey#plan-25257) | 502 МБ | 1 | суточный | 50 ₽ | нет | Avea/Türk Telekom, Vodafone |
 | [Турция: 500 МБ на 1 день](https://moresim.online/destinations/turkey#plan-25351) | 502 МБ | 1 | пакет | 50 ₽ | да | Avea/Türk Telekom, Vodafone |
 | [Турция: 500 МБ на 7 дней](https://moresim.online/destinations/turkey#plan-25563) | 502 МБ | 7 | пакет | 50 ₽ | да | Avea/Türk Telekom, Vodafone |
-| [Турция: 1 ГБ в день на 1 день](https://moresim.online/destinations/turkey#plan-25243) | 1 ГБ | 1 | суточный | 70 ₽ | нет | Avea/Türk Telekom, Vodafone |
-| [Турция: 1 ГБ в день на 1 день](https://moresim.online/destinations/turkey#plan-26124) | 1 ГБ | 1 | суточный | 83 ₽ | нет | Avea/Türk Telekom, Vodafone |
-| [Турция: 1 ГБ на 7 дней](https://moresim.online/destinations/turkey#plan-24376) | 1 ГБ | 7 | пакет | 77 ₽ | да | Avea/Türk Telekom, Vodafone |
-| [Турция: 2 ГБ в день на 1 день](https://moresim.online/destinations/turkey#plan-25258) | 2 ГБ | 1 | суточный | 133 ₽ | нет | Avea/Türk Telekom, Vodafone |
-| [Турция: 2 ГБ в день на 1 день](https://moresim.online/destinations/turkey#plan-26125) | 2 ГБ | 1 | суточный | 150 ₽ | нет | Avea/Türk Telekom, Vodafone |
-| [Турция: 2 ГБ на 15 дней](https://moresim.online/destinations/turkey#plan-27325) | 2 ГБ | 15 | пакет | 142 ₽ | да | Avea/Türk Telekom, Vodafone |
-| [Турция: 3 ГБ в день на 1 день](https://moresim.online/destinations/turkey#plan-26567) | 3 ГБ | 1 | суточный | 215 ₽ | нет | Avea/Türk Telekom, Vodafone |
-| [Турция: 3 ГБ на 15 дней](https://moresim.online/destinations/turkey#plan-24377) | 3 ГБ | 15 | пакет | 220 ₽ | да | Avea/Türk Telekom, Vodafone |
-| [Турция: 3 ГБ на 30 дней](https://moresim.online/destinations/turkey#plan-24150) | 3 ГБ | 30 | пакет | 236 ₽ | да | Avea/Türk Telekom, Vodafone |
-| [Турция: 5 ГБ в день на 1 день](https://moresim.online/destinations/turkey#plan-25259) | 5 ГБ | 1 | суточный | 299 ₽ | нет | Avea/Türk Telekom, Vodafone |
-| [Турция: 5 ГБ на 30 дней](https://moresim.online/destinations/turkey#plan-24378) | 5 ГБ | 30 | пакет | 279 ₽ | да | Avea/Türk Telekom, Vodafone |
-| [Турция: 10 ГБ в день на 1 день](https://moresim.online/destinations/turkey#plan-25319) | 10 ГБ | 1 | суточный | 432 ₽ | нет | Avea/Türk Telekom, Vodafone |
-| [Турция: 10 ГБ на 30 дней](https://moresim.online/destinations/turkey#plan-24379) | 10 ГБ | 30 | пакет | 485 ₽ | да | Avea/Türk Telekom, Vodafone |
-| [Турция: 20 ГБ на 30 дней](https://moresim.online/destinations/turkey#plan-24767) | 20 ГБ | 30 | пакет | 864 ₽ | да | Avea/Türk Telekom, Vodafone |
-| [Турция: 50 ГБ на 30 дней](https://moresim.online/destinations/turkey#plan-24768) | 50 ГБ | 30 | пакет | 2125 ₽ | да | Avea/Türk Telekom, Vodafone |
-| [Турция: 50 ГБ на 180 дней](https://moresim.online/destinations/turkey#plan-24967) | 50 ГБ | 180 | пакет | 2736 ₽ | да | Avea/Türk Telekom, Vodafone |
+| [Турция: 1 ГБ в день на 1 день](https://moresim.online/destinations/turkey#plan-25243) | 1 ГБ | 1 | суточный | 69 ₽ | нет | Avea/Türk Telekom, Vodafone |
+| [Турция: 1 ГБ в день на 1 день](https://moresim.online/destinations/turkey#plan-26124) | 1 ГБ | 1 | суточный | 82 ₽ | нет | Avea/Türk Telekom, Vodafone |
+| [Турция: 1 ГБ на 7 дней](https://moresim.online/destinations/turkey#plan-24376) | 1 ГБ | 7 | пакет | 75 ₽ | да | Avea/Türk Telekom, Vodafone |
+| [Турция: 2 ГБ в день на 1 день](https://moresim.online/destinations/turkey#plan-25258) | 2 ГБ | 1 | суточный | 131 ₽ | нет | Avea/Türk Telekom, Vodafone |
+| [Турция: 2 ГБ в день на 1 день](https://moresim.online/destinations/turkey#plan-26125) | 2 ГБ | 1 | суточный | 148 ₽ | нет | Avea/Türk Telekom, Vodafone |
+| [Турция: 2 ГБ на 15 дней](https://moresim.online/destinations/turkey#plan-27325) | 2 ГБ | 15 | пакет | 140 ₽ | да | Avea/Türk Telekom, Vodafone |
+| [Турция: 3 ГБ в день на 1 день](https://moresim.online/destinations/turkey#plan-26567) | 3 ГБ | 1 | суточный | 211 ₽ | нет | Avea/Türk Telekom, Vodafone |
+| [Турция: 3 ГБ на 15 дней](https://moresim.online/destinations/turkey#plan-24377) | 3 ГБ | 15 | пакет | 216 ₽ | да | Avea/Türk Telekom, Vodafone |
+| [Турция: 3 ГБ на 30 дней](https://moresim.online/destinations/turkey#plan-24150) | 3 ГБ | 30 | пакет | 233 ₽ | да | Avea/Türk Telekom, Vodafone |
+| [Турция: 5 ГБ в день на 1 день](https://moresim.online/destinations/turkey#plan-25259) | 5 ГБ | 1 | суточный | 295 ₽ | нет | Avea/Türk Telekom, Vodafone |
+| [Турция: 5 ГБ на 30 дней](https://moresim.online/destinations/turkey#plan-24378) | 5 ГБ | 30 | пакет | 275 ₽ | да | Avea/Türk Telekom, Vodafone |
+| [Турция: 10 ГБ в день на 1 день](https://moresim.online/destinations/turkey#plan-25319) | 10 ГБ | 1 | суточный | 425 ₽ | нет | Avea/Türk Telekom, Vodafone |
+| [Турция: 10 ГБ на 30 дней](https://moresim.online/destinations/turkey#plan-24379) | 10 ГБ | 30 | пакет | 478 ₽ | да | Avea/Türk Telekom, Vodafone |
+| [Турция: 20 ГБ на 30 дней](https://moresim.online/destinations/turkey#plan-24767) | 20 ГБ | 30 | пакет | 850 ₽ | да | Avea/Türk Telekom, Vodafone |
+| [Турция: 50 ГБ на 30 дней](https://moresim.online/destinations/turkey#plan-24768) | 50 ГБ | 30 | пакет | 2092 ₽ | да | Avea/Türk Telekom, Vodafone |
+| [Турция: 50 ГБ на 180 дней](https://moresim.online/destinations/turkey#plan-24967) | 50 ГБ | 180 | пакет | 2693 ₽ | да | Avea/Türk Telekom, Vodafone |
 
-Цены проверены: 2026-12-22.
+Цены проверены: 2026-12-27.
 
 ## Сколько гигабайт нужно на поездку
 

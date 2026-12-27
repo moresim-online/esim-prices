@@ -2,28 +2,28 @@
 
 Страница направления: https://moresim.online/destinations/armenia
 
-Цена «от»: 183 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 180 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
 | [Армения: 100 МБ на 7 дней](https://moresim.online/destinations/armenia#plan-25391) | 102 МБ | 7 | пакет | 50 ₽ | да | Ucom, Vivacell |
-| [Армения: 500 МБ в день на 1 день](https://moresim.online/destinations/armenia#plan-25759) | 502 МБ | 1 | суточный | 105 ₽ | нет | Ucom, Vivacell |
-| [Армения: 500 МБ на 7 дней](https://moresim.online/destinations/armenia#plan-25843) | 502 МБ | 7 | пакет | 100 ₽ | да | Ucom, Vivacell |
-| [Армения: 1 ГБ в день на 1 день](https://moresim.online/destinations/armenia#plan-25760) | 1 ГБ | 1 | суточный | 163 ₽ | нет | Ucom, Vivacell |
-| [Армения: 1 ГБ на 7 дней](https://moresim.online/destinations/armenia#plan-24656) | 1 ГБ | 7 | пакет | 183 ₽ | да | Ucom, Vivacell |
-| [Армения: 2 ГБ в день на 1 день](https://moresim.online/destinations/armenia#plan-25761) | 2 ГБ | 1 | суточный | 284 ₽ | нет | Ucom, Vivacell |
-| [Армения: 2 ГБ на 15 дней](https://moresim.online/destinations/armenia#plan-27348) | 2 ГБ | 15 | пакет | 336 ₽ | да | Ucom, Vivacell |
-| [Армения: 3 ГБ в день на 1 день](https://moresim.online/destinations/armenia#plan-26652) | 3 ГБ | 1 | суточный | 508 ₽ | нет | Ucom, Vivacell |
-| [Армения: 3 ГБ на 15 дней](https://moresim.online/destinations/armenia#plan-24691) | 3 ГБ | 15 | пакет | 487 ₽ | да | Ucom, Vivacell |
-| [Армения: 3 ГБ на 30 дней](https://moresim.online/destinations/armenia#plan-24155) | 3 ГБ | 30 | пакет | 517 ₽ | да | Ucom, Vivacell |
-| [Армения: 5 ГБ на 30 дней](https://moresim.online/destinations/armenia#plan-24692) | 5 ГБ | 30 | пакет | 810 ₽ | да | Ucom, Vivacell |
-| [Армения: 10 ГБ в день на 1 день](https://moresim.online/destinations/armenia#plan-26356) | 10 ГБ | 1 | суточный | 1114 ₽ | нет | Ucom, Vivacell |
-| [Армения: 10 ГБ на 30 дней](https://moresim.online/destinations/armenia#plan-24798) | 10 ГБ | 30 | пакет | 1480 ₽ | да | Ucom, Vivacell |
-| [Армения: 20 ГБ на 30 дней](https://moresim.online/destinations/armenia#plan-24799) | 20 ГБ | 30 | пакет | 2959 ₽ | да | Ucom, Vivacell |
+| [Армения: 500 МБ в день на 1 день](https://moresim.online/destinations/armenia#plan-25759) | 502 МБ | 1 | суточный | 104 ₽ | нет | Ucom, Vivacell |
+| [Армения: 500 МБ на 7 дней](https://moresim.online/destinations/armenia#plan-25843) | 502 МБ | 7 | пакет | 99 ₽ | да | Ucom, Vivacell |
+| [Армения: 1 ГБ в день на 1 день](https://moresim.online/destinations/armenia#plan-25760) | 1 ГБ | 1 | суточный | 160 ₽ | нет | Ucom, Vivacell |
+| [Армения: 1 ГБ на 7 дней](https://moresim.online/destinations/armenia#plan-24656) | 1 ГБ | 7 | пакет | 180 ₽ | да | Ucom, Vivacell |
+| [Армения: 2 ГБ в день на 1 день](https://moresim.online/destinations/armenia#plan-25761) | 2 ГБ | 1 | суточный | 280 ₽ | нет | Ucom, Vivacell |
+| [Армения: 2 ГБ на 15 дней](https://moresim.online/destinations/armenia#plan-27348) | 2 ГБ | 15 | пакет | 331 ₽ | да | Ucom, Vivacell |
+| [Армения: 3 ГБ в день на 1 день](https://moresim.online/destinations/armenia#plan-26652) | 3 ГБ | 1 | суточный | 500 ₽ | нет | Ucom, Vivacell |
+| [Армения: 3 ГБ на 15 дней](https://moresim.online/destinations/armenia#plan-24691) | 3 ГБ | 15 | пакет | 480 ₽ | да | Ucom, Vivacell |
+| [Армения: 3 ГБ на 30 дней](https://moresim.online/destinations/armenia#plan-24155) | 3 ГБ | 30 | пакет | 509 ₽ | да | Ucom, Vivacell |
+| [Армения: 5 ГБ на 30 дней](https://moresim.online/destinations/armenia#plan-24692) | 5 ГБ | 30 | пакет | 798 ₽ | да | Ucom, Vivacell |
+| [Армения: 10 ГБ в день на 1 день](https://moresim.online/destinations/armenia#plan-26356) | 10 ГБ | 1 | суточный | 1097 ₽ | нет | Ucom, Vivacell |
+| [Армения: 10 ГБ на 30 дней](https://moresim.online/destinations/armenia#plan-24798) | 10 ГБ | 30 | пакет | 1456 ₽ | да | Ucom, Vivacell |
+| [Армения: 20 ГБ на 30 дней](https://moresim.online/destinations/armenia#plan-24799) | 20 ГБ | 30 | пакет | 2912 ₽ | да | Ucom, Vivacell |
 
-Цены проверены: 2026-12-22.
+Цены проверены: 2026-12-27.
 
 ## Сколько гигабайт нужно на поездку
 

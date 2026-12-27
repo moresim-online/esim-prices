@@ -2,26 +2,26 @@
 
 Страница направления: https://moresim.online/destinations/tanzania
 
-Цена «от»: 465 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 458 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Танзания: 100 МБ на 7 дней](https://moresim.online/destinations/tanzania#plan-25372) | 102 МБ | 7 | пакет | 113 ₽ | да | tiGO |
-| [Танзания: 500 МБ в день на 1 день](https://moresim.online/destinations/tanzania#plan-25643) | 502 МБ | 1 | суточный | 318 ₽ | нет | tiGO |
-| [Танзания: 500 МБ на 7 дней](https://moresim.online/destinations/tanzania#plan-25839) | 502 МБ | 7 | пакет | 303 ₽ | да | tiGO |
-| [Танзания: 1 ГБ в день на 1 день](https://moresim.online/destinations/tanzania#plan-25644) | 1 ГБ | 1 | суточный | 526 ₽ | нет | tiGO |
-| [Танзания: 1 ГБ на 7 дней](https://moresim.online/destinations/tanzania#plan-24517) | 1 ГБ | 7 | пакет | 465 ₽ | да | tiGO |
-| [Танзания: 2 ГБ в день на 1 день](https://moresim.online/destinations/tanzania#plan-25645) | 2 ГБ | 1 | суточный | 991 ₽ | нет | tiGO |
-| [Танзания: 2 ГБ на 15 дней](https://moresim.online/destinations/tanzania#plan-27384) | 2 ГБ | 15 | пакет | 914 ₽ | да | tiGO |
-| [Танзания: 3 ГБ в день на 1 день](https://moresim.online/destinations/tanzania#plan-26669) | 3 ГБ | 1 | суточный | 1428 ₽ | нет | tiGO |
-| [Танзания: 3 ГБ на 15 дней](https://moresim.online/destinations/tanzania#plan-24545) | 3 ГБ | 15 | пакет | 1345 ₽ | да | tiGO |
-| [Танзания: 5 ГБ на 30 дней](https://moresim.online/destinations/tanzania#plan-24571) | 5 ГБ | 30 | пакет | 2155 ₽ | да | tiGO |
-| [Танзания: 10 ГБ на 30 дней](https://moresim.online/destinations/tanzania#plan-24594) | 10 ГБ | 30 | пакет | 3902 ₽ | да | tiGO |
-| [Танзания: 20 ГБ на 30 дней](https://moresim.online/destinations/tanzania#plan-24887) | 20 ГБ | 30 | пакет | 7471 ₽ | да | tiGO |
+| [Танзания: 100 МБ на 7 дней](https://moresim.online/destinations/tanzania#plan-25372) | 102 МБ | 7 | пакет | 111 ₽ | да | tiGO |
+| [Танзания: 500 МБ в день на 1 день](https://moresim.online/destinations/tanzania#plan-25643) | 502 МБ | 1 | суточный | 313 ₽ | нет | tiGO |
+| [Танзания: 500 МБ на 7 дней](https://moresim.online/destinations/tanzania#plan-25839) | 502 МБ | 7 | пакет | 298 ₽ | да | tiGO |
+| [Танзания: 1 ГБ в день на 1 день](https://moresim.online/destinations/tanzania#plan-25644) | 1 ГБ | 1 | суточный | 518 ₽ | нет | tiGO |
+| [Танзания: 1 ГБ на 7 дней](https://moresim.online/destinations/tanzania#plan-24517) | 1 ГБ | 7 | пакет | 458 ₽ | да | tiGO |
+| [Танзания: 2 ГБ в день на 1 день](https://moresim.online/destinations/tanzania#plan-25645) | 2 ГБ | 1 | суточный | 976 ₽ | нет | tiGO |
+| [Танзания: 2 ГБ на 15 дней](https://moresim.online/destinations/tanzania#plan-27384) | 2 ГБ | 15 | пакет | 899 ₽ | да | tiGO |
+| [Танзания: 3 ГБ в день на 1 день](https://moresim.online/destinations/tanzania#plan-26669) | 3 ГБ | 1 | суточный | 1406 ₽ | нет | tiGO |
+| [Танзания: 3 ГБ на 15 дней](https://moresim.online/destinations/tanzania#plan-24545) | 3 ГБ | 15 | пакет | 1324 ₽ | да | tiGO |
+| [Танзания: 5 ГБ на 30 дней](https://moresim.online/destinations/tanzania#plan-24571) | 5 ГБ | 30 | пакет | 2121 ₽ | да | tiGO |
+| [Танзания: 10 ГБ на 30 дней](https://moresim.online/destinations/tanzania#plan-24594) | 10 ГБ | 30 | пакет | 3840 ₽ | да | tiGO |
+| [Танзания: 20 ГБ на 30 дней](https://moresim.online/destinations/tanzania#plan-24887) | 20 ГБ | 30 | пакет | 7353 ₽ | да | tiGO |
 
-Цены проверены: 2026-12-22.
+Цены проверены: 2026-12-27.
 
 ## Сколько гигабайт нужно на поездку
 

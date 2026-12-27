@@ -2,30 +2,30 @@
 
 Страница направления: https://moresim.online/destinations/qatar
 
-Цена «от»: 250 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 246 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Катар: 100 МБ на 7 дней](https://moresim.online/destinations/qatar#plan-25357) | 102 МБ | 7 | пакет | 76 ₽ | да | ooredoo |
-| [Катар: 500 МБ в день на 1 день](https://moresim.online/destinations/qatar#plan-25653) | 502 МБ | 1 | суточный | 198 ₽ | нет | ooredoo |
-| [Катар: 500 МБ на 7 дней](https://moresim.online/destinations/qatar#plan-25851) | 502 МБ | 7 | пакет | 188 ₽ | да | ooredoo |
-| [Катар: 1 ГБ в день на 1 день](https://moresim.online/destinations/qatar#plan-25237) | 1 ГБ | 1 | суточный | 271 ₽ | нет | ooredoo |
-| [Катар: 1 ГБ в день на 1 день](https://moresim.online/destinations/qatar#plan-26193) | 1 ГБ | 1 | суточный | 299 ₽ | нет | ooredoo |
-| [Катар: 1 ГБ на 7 дней](https://moresim.online/destinations/qatar#plan-24655) | 1 ГБ | 7 | пакет | 250 ₽ | да | ooredoo |
-| [Катар: 2 ГБ в день на 1 день](https://moresim.online/destinations/qatar#plan-25654) | 2 ГБ | 1 | суточный | 539 ₽ | нет | ooredoo |
-| [Катар: 2 ГБ в день на 1 день](https://moresim.online/destinations/qatar#plan-25892) | 2 ГБ | 1 | суточный | 565 ₽ | нет | ooredoo |
-| [Катар: 2 ГБ на 15 дней](https://moresim.online/destinations/qatar#plan-27381) | 2 ГБ | 15 | пакет | 432 ₽ | да | ooredoo |
-| [Катар: 3 ГБ в день на 1 день](https://moresim.online/destinations/qatar#plan-26647) | 3 ГБ | 1 | суточный | 847 ₽ | нет | ooredoo |
-| [Катар: 3 ГБ на 15 дней](https://moresim.online/destinations/qatar#plan-24733) | 3 ГБ | 15 | пакет | 598 ₽ | да | ooredoo |
-| [Катар: 3 ГБ на 30 дней](https://moresim.online/destinations/qatar#plan-24154) | 3 ГБ | 30 | пакет | 616 ₽ | да | ooredoo |
-| [Катар: 5 ГБ на 30 дней](https://moresim.online/destinations/qatar#plan-24734) | 5 ГБ | 30 | пакет | 967 ₽ | да | ooredoo |
-| [Катар: 10 ГБ в день на 1 день](https://moresim.online/destinations/qatar#plan-26192) | 10 ГБ | 1 | суточный | 1744 ₽ | нет | ooredoo |
-| [Катар: 10 ГБ на 30 дней](https://moresim.online/destinations/qatar#plan-24793) | 10 ГБ | 30 | пакет | 1762 ₽ | да | ooredoo |
-| [Катар: 20 ГБ на 30 дней](https://moresim.online/destinations/qatar#plan-24794) | 20 ГБ | 30 | пакет | 3453 ₽ | да | ooredoo |
+| [Катар: 100 МБ на 7 дней](https://moresim.online/destinations/qatar#plan-25357) | 102 МБ | 7 | пакет | 74 ₽ | да | ooredoo |
+| [Катар: 500 МБ в день на 1 день](https://moresim.online/destinations/qatar#plan-25653) | 502 МБ | 1 | суточный | 195 ₽ | нет | ooredoo |
+| [Катар: 500 МБ на 7 дней](https://moresim.online/destinations/qatar#plan-25851) | 502 МБ | 7 | пакет | 185 ₽ | да | ooredoo |
+| [Катар: 1 ГБ в день на 1 день](https://moresim.online/destinations/qatar#plan-25237) | 1 ГБ | 1 | суточный | 267 ₽ | нет | ooredoo |
+| [Катар: 1 ГБ в день на 1 день](https://moresim.online/destinations/qatar#plan-26193) | 1 ГБ | 1 | суточный | 295 ₽ | нет | ooredoo |
+| [Катар: 1 ГБ на 7 дней](https://moresim.online/destinations/qatar#plan-24655) | 1 ГБ | 7 | пакет | 246 ₽ | да | ooredoo |
+| [Катар: 2 ГБ в день на 1 день](https://moresim.online/destinations/qatar#plan-25654) | 2 ГБ | 1 | суточный | 530 ₽ | нет | ooredoo |
+| [Катар: 2 ГБ в день на 1 день](https://moresim.online/destinations/qatar#plan-25892) | 2 ГБ | 1 | суточный | 556 ₽ | нет | ooredoo |
+| [Катар: 2 ГБ на 15 дней](https://moresim.online/destinations/qatar#plan-27381) | 2 ГБ | 15 | пакет | 425 ₽ | да | ooredoo |
+| [Катар: 3 ГБ в день на 1 день](https://moresim.online/destinations/qatar#plan-26647) | 3 ГБ | 1 | суточный | 834 ₽ | нет | ooredoo |
+| [Катар: 3 ГБ на 15 дней](https://moresim.online/destinations/qatar#plan-24733) | 3 ГБ | 15 | пакет | 589 ₽ | да | ooredoo |
+| [Катар: 3 ГБ на 30 дней](https://moresim.online/destinations/qatar#plan-24154) | 3 ГБ | 30 | пакет | 607 ₽ | да | ooredoo |
+| [Катар: 5 ГБ на 30 дней](https://moresim.online/destinations/qatar#plan-24734) | 5 ГБ | 30 | пакет | 952 ₽ | да | ooredoo |
+| [Катар: 10 ГБ в день на 1 день](https://moresim.online/destinations/qatar#plan-26192) | 10 ГБ | 1 | суточный | 1716 ₽ | нет | ooredoo |
+| [Катар: 10 ГБ на 30 дней](https://moresim.online/destinations/qatar#plan-24793) | 10 ГБ | 30 | пакет | 1734 ₽ | да | ooredoo |
+| [Катар: 20 ГБ на 30 дней](https://moresim.online/destinations/qatar#plan-24794) | 20 ГБ | 30 | пакет | 3399 ₽ | да | ooredoo |
 
-Цены проверены: 2026-12-22.
+Цены проверены: 2026-12-27.
 
 ## Сколько гигабайт нужно на поездку
 

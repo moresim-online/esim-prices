@@ -2,26 +2,26 @@
 
 Страница направления: https://moresim.online/destinations/belarus
 
-Цена «от»: 163 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 160 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Беларусь: 500 МБ в день на 1 день](https://moresim.online/destinations/belarus#plan-25656) | 502 МБ | 1 | суточный | 93 ₽ | нет | A1 |
-| [Беларусь: 1 ГБ в день на 1 день](https://moresim.online/destinations/belarus#plan-25657) | 1 ГБ | 1 | суточный | 153 ₽ | нет | A1 |
-| [Беларусь: 1 ГБ на 7 дней](https://moresim.online/destinations/belarus#plan-24902) | 1 ГБ | 7 | пакет | 163 ₽ | да | A1 |
-| [Беларусь: 2 ГБ в день на 1 день](https://moresim.online/destinations/belarus#plan-25658) | 2 ГБ | 1 | суточный | 288 ₽ | нет | A1 |
-| [Беларусь: 2 ГБ на 15 дней](https://moresim.online/destinations/belarus#plan-27347) | 2 ГБ | 15 | пакет | 298 ₽ | да | A1 |
-| [Беларусь: 3 ГБ в день на 1 день](https://moresim.online/destinations/belarus#plan-26688) | 3 ГБ | 1 | суточный | 570 ₽ | нет | A1 |
-| [Беларусь: 3 ГБ на 15 дней](https://moresim.online/destinations/belarus#plan-24903) | 3 ГБ | 15 | пакет | 432 ₽ | да | A1 |
-| [Беларусь: 3 ГБ на 30 дней](https://moresim.online/destinations/belarus#plan-25655) | 3 ГБ | 30 | пакет | 458 ₽ | да | A1 |
-| [Беларусь: 5 ГБ на 30 дней](https://moresim.online/destinations/belarus#plan-24904) | 5 ГБ | 30 | пакет | 720 ₽ | да | A1 |
-| [Беларусь: 10 ГБ в день на 1 день](https://moresim.online/destinations/belarus#plan-26404) | 10 ГБ | 1 | суточный | 1170 ₽ | нет | A1 |
-| [Беларусь: 10 ГБ на 30 дней](https://moresim.online/destinations/belarus#plan-24905) | 10 ГБ | 30 | пакет | 1314 ₽ | да | A1 |
-| [Беларусь: 20 ГБ на 30 дней](https://moresim.online/destinations/belarus#plan-24906) | 20 ГБ | 30 | пакет | 2699 ₽ | да | A1 |
+| [Беларусь: 500 МБ в день на 1 день](https://moresim.online/destinations/belarus#plan-25656) | 502 МБ | 1 | суточный | 92 ₽ | нет | A1 |
+| [Беларусь: 1 ГБ в день на 1 день](https://moresim.online/destinations/belarus#plan-25657) | 1 ГБ | 1 | суточный | 151 ₽ | нет | A1 |
+| [Беларусь: 1 ГБ на 7 дней](https://moresim.online/destinations/belarus#plan-24902) | 1 ГБ | 7 | пакет | 160 ₽ | да | A1 |
+| [Беларусь: 2 ГБ в день на 1 день](https://moresim.online/destinations/belarus#plan-25658) | 2 ГБ | 1 | суточный | 283 ₽ | нет | A1 |
+| [Беларусь: 2 ГБ на 15 дней](https://moresim.online/destinations/belarus#plan-27347) | 2 ГБ | 15 | пакет | 293 ₽ | да | A1 |
+| [Беларусь: 3 ГБ в день на 1 день](https://moresim.online/destinations/belarus#plan-26688) | 3 ГБ | 1 | суточный | 561 ₽ | нет | A1 |
+| [Беларусь: 3 ГБ на 15 дней](https://moresim.online/destinations/belarus#plan-24903) | 3 ГБ | 15 | пакет | 425 ₽ | да | A1 |
+| [Беларусь: 3 ГБ на 30 дней](https://moresim.online/destinations/belarus#plan-25655) | 3 ГБ | 30 | пакет | 451 ₽ | да | A1 |
+| [Беларусь: 5 ГБ на 30 дней](https://moresim.online/destinations/belarus#plan-24904) | 5 ГБ | 30 | пакет | 708 ₽ | да | A1 |
+| [Беларусь: 10 ГБ в день на 1 день](https://moresim.online/destinations/belarus#plan-26404) | 10 ГБ | 1 | суточный | 1151 ₽ | нет | A1 |
+| [Беларусь: 10 ГБ на 30 дней](https://moresim.online/destinations/belarus#plan-24905) | 10 ГБ | 30 | пакет | 1293 ₽ | да | A1 |
+| [Беларусь: 20 ГБ на 30 дней](https://moresim.online/destinations/belarus#plan-24906) | 20 ГБ | 30 | пакет | 2656 ₽ | да | A1 |
 
-Цены проверены: 2026-12-22.
+Цены проверены: 2026-12-27.
 
 ## Сколько гигабайт нужно на поездку
 
