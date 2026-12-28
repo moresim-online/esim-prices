@@ -29,7 +29,7 @@
 | [ОАЭ: 20 ГБ на 30 дней](https://moresim.online/destinations/united-arab-emirates#plan-25093) | 20 ГБ | 30 | пакет | 3277 ₽ | да | Du |
 | [ОАЭ: 50 ГБ на 180 дней](https://moresim.online/destinations/united-arab-emirates#plan-25350) | 50 ГБ | 180 | пакет | 8187 ₽ | да | Du |
 
-Цены проверены: 2026-12-27.
+Цены проверены: 2026-12-28.
 
 ## Сколько гигабайт нужно на поездку
 

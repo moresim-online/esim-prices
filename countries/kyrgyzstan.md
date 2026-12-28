@@ -21,7 +21,7 @@
 | [Киргизия: 10 ГБ на 30 дней](https://moresim.online/destinations/kyrgyzstan#plan-24791) | 10 ГБ | 30 | пакет | 989 ₽ | да | Beeline |
 | [Киргизия: 20 ГБ на 30 дней](https://moresim.online/destinations/kyrgyzstan#plan-24792) | 20 ГБ | 30 | пакет | 1798 ₽ | да | Beeline |
 
-Цены проверены: 2026-12-27.
+Цены проверены: 2026-12-28.
 
 ## Сколько гигабайт нужно на поездку
 

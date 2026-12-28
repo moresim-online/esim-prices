@@ -29,7 +29,7 @@
 | [Гонконг (САР): 50 ГБ на 30 дней](https://moresim.online/destinations/hong-kong-sar-china#plan-24650) | 50 ГБ | 30 | пакет | 3759 ₽ | да | csl, SmarTone |
 | [Гонконг (САР): 50 ГБ на 180 дней](https://moresim.online/destinations/hong-kong-sar-china#plan-24980) | 50 ГБ | 180 | пакет | 4576 ₽ | да | csl, SmarTone |
 
-Цены проверены: 2026-12-27.
+Цены проверены: 2026-12-28.
 
 ## Сколько гигабайт нужно на поездку
 

@@ -48,7 +48,7 @@
 | [Вьетнам: 20 ГБ на 30 дней](https://moresim.online/destinations/vietnam#plan-27432) | 20 ГБ | 30 | пакет | 1025 ₽ | нет | Vinaphone |
 | [Вьетнам: 50 ГБ на 180 дней](https://moresim.online/destinations/vietnam#plan-24975) | 50 ГБ | 180 | пакет | 7138 ₽ | да | Viettel Mobile, Vinaphone |
 
-Цены проверены: 2026-12-27.
+Цены проверены: 2026-12-28.
 
 ## Сколько гигабайт нужно на поездку
 

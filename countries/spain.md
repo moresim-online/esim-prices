@@ -26,7 +26,7 @@
 | [Испания: 50 ГБ на 30 дней](https://moresim.online/destinations/spain#plan-24646) | 50 ГБ | 30 | пакет | 2778 ₽ | да | Movistar, Orange |
 | [Испания: 50 ГБ на 180 дней](https://moresim.online/destinations/spain#plan-24941) | 50 ГБ | 180 | пакет | 3595 ₽ | да | Movistar, Orange |
 
-Цены проверены: 2026-12-27.
+Цены проверены: 2026-12-28.
 
 ## Сколько гигабайт нужно на поездку
 

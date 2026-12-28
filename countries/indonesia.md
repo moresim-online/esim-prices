@@ -28,7 +28,7 @@
 | [Индонезия: 20 ГБ на 30 дней](https://moresim.online/destinations/indonesia#plan-24775) | 20 ГБ | 30 | пакет | 1340 ₽ | да | Indosat, Telkomsel, XL |
 | [Индонезия: 50 ГБ на 30 дней](https://moresim.online/destinations/indonesia#plan-24776) | 50 ГБ | 30 | пакет | 3759 ₽ | да | Indosat, Telkomsel, XL |
 
-Цены проверены: 2026-12-27.
+Цены проверены: 2026-12-28.
 
 ## Сколько гигабайт нужно на поездку
 

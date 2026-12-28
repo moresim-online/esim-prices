@@ -44,7 +44,7 @@
 | [Китай: 50 ГБ на 30 дней](https://moresim.online/destinations/china#plan-25625) | 50 ГБ | 30 | пакет | 4674 ₽ | да | China Telecom, China Unicom |
 | [Китай: 50 ГБ на 180 дней](https://moresim.online/destinations/china#plan-24976) | 50 ГБ | 180 | пакет | 5229 ₽ | да | China Mobile |
 
-Цены проверены: 2026-12-27.
+Цены проверены: 2026-12-28.
 
 ## Сколько гигабайт нужно на поездку
 
