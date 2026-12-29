@@ -2,7 +2,7 @@
 
 Страница направления: https://moresim.online/destinations/sri-lanka
 
-Цена «от»: 172 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 173 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
@@ -12,22 +12,22 @@
 | [Шри-Ланка: 500 МБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-25214) | 502 МБ | 1 | суточный | 128 ₽ | нет | Hutch |
 | [Шри-Ланка: 500 МБ на 7 дней](https://moresim.online/destinations/sri-lanka#plan-25853) | 502 МБ | 7 | пакет | 115 ₽ | да | Hutch |
 | [Шри-Ланка: 1 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-25215) | 1 ГБ | 1 | суточный | 255 ₽ | нет | Hutch |
-| [Шри-Ланка: 1 ГБ на 7 дней](https://moresim.online/destinations/sri-lanka#plan-24370) | 1 ГБ | 7 | пакет | 172 ₽ | да | Hutch |
+| [Шри-Ланка: 1 ГБ на 7 дней](https://moresim.online/destinations/sri-lanka#plan-24370) | 1 ГБ | 7 | пакет | 173 ₽ | да | Hutch |
 | [Шри-Ланка: 2 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-25216) | 2 ГБ | 1 | суточный | 393 ₽ | нет | Hutch |
-| [Шри-Ланка: 2 ГБ на 15 дней](https://moresim.online/destinations/sri-lanka#plan-27355) | 2 ГБ | 15 | пакет | 420 ₽ | да | Hutch |
+| [Шри-Ланка: 2 ГБ на 15 дней](https://moresim.online/destinations/sri-lanka#plan-27355) | 2 ГБ | 15 | пакет | 421 ₽ | да | Hutch |
 | [Шри-Ланка: 3 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-25217) | 3 ГБ | 1 | суточный | 589 ₽ | нет | Hutch |
-| [Шри-Ланка: 3 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-26640) | 3 ГБ | 1 | суточный | 677 ₽ | нет | Hutch |
-| [Шри-Ланка: 3 ГБ на 15 дней](https://moresim.online/destinations/sri-lanka#plan-24371) | 3 ГБ | 15 | пакет | 474 ₽ | да | Hutch |
+| [Шри-Ланка: 3 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-26640) | 3 ГБ | 1 | суточный | 678 ₽ | нет | Hutch |
+| [Шри-Ланка: 3 ГБ на 15 дней](https://moresim.online/destinations/sri-lanka#plan-24371) | 3 ГБ | 15 | пакет | 475 ₽ | да | Hutch |
 | [Шри-Ланка: 3 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-25213) | 3 ГБ | 30 | пакет | 489 ₽ | да | Hutch |
 | [Шри-Ланка: 5 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-25218) | 5 ГБ | 1 | суточный | 736 ₽ | нет | Hutch |
-| [Шри-Ланка: 5 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24372) | 5 ГБ | 30 | пакет | 752 ₽ | да | Hutch |
-| [Шри-Ланка: 10 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-26399) | 10 ГБ | 1 | суточный | 955 ₽ | нет | Hutch |
-| [Шри-Ланка: 10 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24618) | 10 ГБ | 30 | пакет | 1291 ₽ | да | Hutch |
-| [Шри-Ланка: 20 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24619) | 20 ГБ | 30 | пакет | 2544 ₽ | да | Hutch |
-| [Шри-Ланка: 50 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24620) | 50 ГБ | 30 | пакет | 6046 ₽ | да | Hutch |
-| [Шри-Ланка: 50 ГБ на 180 дней](https://moresim.online/destinations/sri-lanka#plan-24974) | 50 ГБ | 180 | пакет | 8007 ₽ | да | Hutch |
+| [Шри-Ланка: 5 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24372) | 5 ГБ | 30 | пакет | 753 ₽ | да | Hutch |
+| [Шри-Ланка: 10 ГБ в день на 1 день](https://moresim.online/destinations/sri-lanka#plan-26399) | 10 ГБ | 1 | суточный | 956 ₽ | нет | Hutch |
+| [Шри-Ланка: 10 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24618) | 10 ГБ | 30 | пакет | 1292 ₽ | да | Hutch |
+| [Шри-Ланка: 20 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24619) | 20 ГБ | 30 | пакет | 2546 ₽ | да | Hutch |
+| [Шри-Ланка: 50 ГБ на 30 дней](https://moresim.online/destinations/sri-lanka#plan-24620) | 50 ГБ | 30 | пакет | 6051 ₽ | да | Hutch |
+| [Шри-Ланка: 50 ГБ на 180 дней](https://moresim.online/destinations/sri-lanka#plan-24974) | 50 ГБ | 180 | пакет | 8014 ₽ | да | Hutch |
 
-Цены проверены: 2026-12-28.
+Цены проверены: 2026-12-29.
 
 ## Сколько гигабайт нужно на поездку
 

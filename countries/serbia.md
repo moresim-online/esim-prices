@@ -9,21 +9,21 @@
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
 | [Сербия: 100 МБ на 7 дней](https://moresim.online/destinations/serbia#plan-25364) | 102 МБ | 7 | пакет | 53 ₽ | да | VIP |
-| [Сербия: 500 МБ в день на 1 день](https://moresim.online/destinations/serbia#plan-25721) | 502 МБ | 1 | суточный | 80 ₽ | нет | VIP |
+| [Сербия: 500 МБ в день на 1 день](https://moresim.online/destinations/serbia#plan-25721) | 502 МБ | 1 | суточный | 81 ₽ | нет | VIP |
 | [Сербия: 500 МБ на 7 дней](https://moresim.online/destinations/serbia#plan-25852) | 502 МБ | 7 | пакет | 77 ₽ | да | VIP |
 | [Сербия: 1 ГБ в день на 1 день](https://moresim.online/destinations/serbia#plan-25722) | 1 ГБ | 1 | суточный | 124 ₽ | нет | VIP |
 | [Сербия: 1 ГБ на 7 дней](https://moresim.online/destinations/serbia#plan-24666) | 1 ГБ | 7 | пакет | 141 ₽ | да | VIP |
 | [Сербия: 2 ГБ в день на 1 день](https://moresim.online/destinations/serbia#plan-25723) | 2 ГБ | 1 | суточный | 220 ₽ | нет | VIP |
-| [Сербия: 2 ГБ на 15 дней](https://moresim.online/destinations/serbia#plan-27352) | 2 ГБ | 15 | пакет | 258 ₽ | да | VIP |
+| [Сербия: 2 ГБ на 15 дней](https://moresim.online/destinations/serbia#plan-27352) | 2 ГБ | 15 | пакет | 259 ₽ | да | VIP |
 | [Сербия: 3 ГБ в день на 1 день](https://moresim.online/destinations/serbia#plan-26623) | 3 ГБ | 1 | суточный | 324 ₽ | нет | VIP |
 | [Сербия: 3 ГБ на 15 дней](https://moresim.online/destinations/serbia#plan-24737) | 3 ГБ | 15 | пакет | 375 ₽ | да | VIP |
 | [Сербия: 3 ГБ на 30 дней](https://moresim.online/destinations/serbia#plan-24198) | 3 ГБ | 30 | пакет | 400 ₽ | да | VIP |
 | [Сербия: 5 ГБ на 30 дней](https://moresim.online/destinations/serbia#plan-24236) | 5 ГБ | 30 | пакет | 625 ₽ | да | VIP |
 | [Сербия: 10 ГБ в день на 1 день](https://moresim.online/destinations/serbia#plan-26408) | 10 ГБ | 1 | суточный | 860 ₽ | нет | VIP |
-| [Сербия: 10 ГБ на 30 дней](https://moresim.online/destinations/serbia#plan-24817) | 10 ГБ | 30 | пакет | 1141 ₽ | да | VIP |
-| [Сербия: 20 ГБ на 30 дней](https://moresim.online/destinations/serbia#plan-24818) | 20 ГБ | 30 | пакет | 1898 ₽ | да | VIP |
+| [Сербия: 10 ГБ на 30 дней](https://moresim.online/destinations/serbia#plan-24817) | 10 ГБ | 30 | пакет | 1142 ₽ | да | VIP |
+| [Сербия: 20 ГБ на 30 дней](https://moresim.online/destinations/serbia#plan-24818) | 20 ГБ | 30 | пакет | 1899 ₽ | да | VIP |
 
-Цены проверены: 2026-12-28.
+Цены проверены: 2026-12-29.
 
 ## Сколько гигабайт нужно на поездку
 

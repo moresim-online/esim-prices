@@ -15,17 +15,17 @@
 | [Кипр: 2 ГБ в день на 1 день](https://moresim.online/destinations/cyprus#plan-25593) | 2 ГБ | 1 | суточный | 166 ₽ | нет | Epic, Vodafone |
 | [Кипр: 2 ГБ в день на 1 день](https://moresim.online/destinations/cyprus#plan-26289) | 2 ГБ | 1 | суточный | 197 ₽ | нет | Epic, Vodafone |
 | [Кипр: 2 ГБ на 15 дней](https://moresim.online/destinations/cyprus#plan-27332) | 2 ГБ | 15 | пакет | 171 ₽ | да | Epic, Vodafone |
-| [Кипр: 3 ГБ в день на 1 день](https://moresim.online/destinations/cyprus#plan-26591) | 3 ГБ | 1 | суточный | 278 ₽ | нет | Epic, Vodafone |
+| [Кипр: 3 ГБ в день на 1 день](https://moresim.online/destinations/cyprus#plan-26591) | 3 ГБ | 1 | суточный | 279 ₽ | нет | Epic, Vodafone |
 | [Кипр: 3 ГБ на 15 дней](https://moresim.online/destinations/cyprus#plan-24299) | 3 ГБ | 15 | пакет | 246 ₽ | да | Epic, Vodafone |
 | [Кипр: 3 ГБ на 30 дней](https://moresim.online/destinations/cyprus#plan-24166) | 3 ГБ | 30 | пакет | 262 ₽ | да | Epic, Vodafone |
 | [Кипр: 5 ГБ в день на 1 день](https://moresim.online/destinations/cyprus#plan-26814) | 5 ГБ | 1 | суточный | 336 ₽ | нет | Epic, Vodafone |
-| [Кипр: 5 ГБ на 30 дней](https://moresim.online/destinations/cyprus#plan-24204) | 5 ГБ | 30 | пакет | 389 ₽ | да | Epic, Vodafone |
-| [Кипр: 10 ГБ в день на 1 день](https://moresim.online/destinations/cyprus#plan-26287) | 10 ГБ | 1 | суточный | 670 ₽ | нет | Epic, Vodafone |
+| [Кипр: 5 ГБ на 30 дней](https://moresim.online/destinations/cyprus#plan-24204) | 5 ГБ | 30 | пакет | 390 ₽ | да | Epic, Vodafone |
+| [Кипр: 10 ГБ в день на 1 день](https://moresim.online/destinations/cyprus#plan-26287) | 10 ГБ | 1 | суточный | 671 ₽ | нет | Epic, Vodafone |
 | [Кипр: 10 ГБ на 30 дней](https://moresim.online/destinations/cyprus#plan-24300) | 10 ГБ | 30 | пакет | 700 ₽ | да | Epic, Vodafone |
-| [Кипр: 20 ГБ на 30 дней](https://moresim.online/destinations/cyprus#plan-24748) | 20 ГБ | 30 | пакет | 1546 ₽ | да | Epic, Vodafone |
-| [Кипр: 50 ГБ на 180 дней](https://moresim.online/destinations/cyprus#plan-24953) | 50 ГБ | 180 | пакет | 4652 ₽ | да | Epic, Vodafone |
+| [Кипр: 20 ГБ на 30 дней](https://moresim.online/destinations/cyprus#plan-24748) | 20 ГБ | 30 | пакет | 1547 ₽ | да | Epic, Vodafone |
+| [Кипр: 50 ГБ на 180 дней](https://moresim.online/destinations/cyprus#plan-24953) | 50 ГБ | 180 | пакет | 4656 ₽ | да | Epic, Vodafone |
 
-Цены проверены: 2026-12-28.
+Цены проверены: 2026-12-29.
 
 ## Сколько гигабайт нужно на поездку
 

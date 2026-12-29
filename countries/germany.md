@@ -16,18 +16,18 @@
 | [Германия: 2 ГБ в день на 1 день](https://moresim.online/destinations/germany#plan-26131) | 2 ГБ | 1 | суточный | 197 ₽ | нет | O2, Vodafone |
 | [Германия: 2 ГБ на 15 дней](https://moresim.online/destinations/germany#plan-27334) | 2 ГБ | 15 | пакет | 171 ₽ | да | O2, Vodafone |
 | [Германия: 3 ГБ в день на 1 день](https://moresim.online/destinations/germany#plan-26339) | 3 ГБ | 1 | суточный | 233 ₽ | нет | O2, Vodafone |
-| [Германия: 3 ГБ в день на 1 день](https://moresim.online/destinations/germany#plan-26575) | 3 ГБ | 1 | суточный | 278 ₽ | нет | O2, Vodafone |
+| [Германия: 3 ГБ в день на 1 день](https://moresim.online/destinations/germany#plan-26575) | 3 ГБ | 1 | суточный | 279 ₽ | нет | O2, Vodafone |
 | [Германия: 3 ГБ на 15 дней](https://moresim.online/destinations/germany#plan-24263) | 3 ГБ | 15 | пакет | 246 ₽ | да | O2, Vodafone |
 | [Германия: 3 ГБ на 30 дней](https://moresim.online/destinations/germany#plan-24172) | 3 ГБ | 30 | пакет | 262 ₽ | да | O2, Vodafone |
 | [Германия: 5 ГБ в день на 1 день](https://moresim.online/destinations/germany#plan-25262) | 5 ГБ | 1 | суточный | 336 ₽ | нет | O2, Vodafone |
-| [Германия: 5 ГБ на 30 дней](https://moresim.online/destinations/germany#plan-24210) | 5 ГБ | 30 | пакет | 389 ₽ | да | O2, Vodafone |
-| [Германия: 10 ГБ в день на 1 день](https://moresim.online/destinations/germany#plan-25720) | 10 ГБ | 1 | суточный | 670 ₽ | нет | O2, Vodafone |
+| [Германия: 5 ГБ на 30 дней](https://moresim.online/destinations/germany#plan-24210) | 5 ГБ | 30 | пакет | 390 ₽ | да | O2, Vodafone |
+| [Германия: 10 ГБ в день на 1 день](https://moresim.online/destinations/germany#plan-25720) | 10 ГБ | 1 | суточный | 671 ₽ | нет | O2, Vodafone |
 | [Германия: 10 ГБ на 30 дней](https://moresim.online/destinations/germany#plan-24264) | 10 ГБ | 30 | пакет | 700 ₽ | да | O2, Vodafone |
-| [Германия: 20 ГБ на 30 дней](https://moresim.online/destinations/germany#plan-24639) | 20 ГБ | 30 | пакет | 1242 ₽ | да | O2, Vodafone |
-| [Германия: 50 ГБ на 30 дней](https://moresim.online/destinations/germany#plan-24640) | 50 ГБ | 30 | пакет | 2778 ₽ | да | O2, Vodafone |
-| [Германия: 50 ГБ на 180 дней](https://moresim.online/destinations/germany#plan-24932) | 50 ГБ | 180 | пакет | 3595 ₽ | да | O2, Vodafone |
+| [Германия: 20 ГБ на 30 дней](https://moresim.online/destinations/germany#plan-24639) | 20 ГБ | 30 | пакет | 1243 ₽ | да | O2, Vodafone |
+| [Германия: 50 ГБ на 30 дней](https://moresim.online/destinations/germany#plan-24640) | 50 ГБ | 30 | пакет | 2781 ₽ | да | O2, Vodafone |
+| [Германия: 50 ГБ на 180 дней](https://moresim.online/destinations/germany#plan-24932) | 50 ГБ | 180 | пакет | 3598 ₽ | да | O2, Vodafone |
 
-Цены проверены: 2026-12-28.
+Цены проверены: 2026-12-29.
 
 ## Сколько гигабайт нужно на поездку
 

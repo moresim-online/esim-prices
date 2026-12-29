@@ -19,29 +19,29 @@
 | [Сингапур: 1 ГБ на 7 дней](https://moresim.online/destinations/singapore#plan-24366) | 1 ГБ | 7 | пакет | 91 ₽ | да | M1 |
 | [Сингапур: 1 ГБ на 7 дней](https://moresim.online/destinations/singapore#plan-25448) | 1 ГБ | 7 | пакет | 144 ₽ | да | Starhub |
 | [Сингапур: 2 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-24998) | 2 ГБ | 1 | суточный | 295 ₽ | нет | M1 |
-| [Сингапур: 2 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-25455) | 2 ГБ | 1 | суточный | 258 ₽ | нет | Starhub |
+| [Сингапур: 2 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-25455) | 2 ГБ | 1 | суточный | 259 ₽ | нет | Starhub |
 | [Сингапур: 2 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-26223) | 2 ГБ | 1 | суточный | 164 ₽ | нет | M1 |
 | [Сингапур: 2 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-26796) | 2 ГБ | 1 | суточный | 303 ₽ | нет | Starhub |
 | [Сингапур: 2 ГБ на 15 дней](https://moresim.online/destinations/singapore#plan-27445) | 2 ГБ | 15 | пакет | 159 ₽ | да | M1 |
-| [Сингапур: 3 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-26638) | 3 ГБ | 1 | суточный | 258 ₽ | нет | M1 |
-| [Сингапур: 3 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-26639) | 3 ГБ | 1 | суточный | 510 ₽ | нет | Starhub |
+| [Сингапур: 3 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-26638) | 3 ГБ | 1 | суточный | 259 ₽ | нет | M1 |
+| [Сингапур: 3 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-26639) | 3 ГБ | 1 | суточный | 511 ₽ | нет | Starhub |
 | [Сингапур: 3 ГБ на 15 дней](https://moresim.online/destinations/singapore#plan-24367) | 3 ГБ | 15 | пакет | 238 ₽ | да | M1 |
 | [Сингапур: 3 ГБ на 15 дней](https://moresim.online/destinations/singapore#plan-25449) | 3 ГБ | 15 | пакет | 402 ₽ | да | Starhub |
-| [Сингапур: 3 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-24971) | 3 ГБ | 30 | пакет | 252 ₽ | да | M1 |
-| [Сингапур: 3 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-25896) | 3 ГБ | 30 | пакет | 418 ₽ | да | Starhub |
+| [Сингапур: 3 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-24971) | 3 ГБ | 30 | пакет | 253 ₽ | да | M1 |
+| [Сингапур: 3 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-25896) | 3 ГБ | 30 | пакет | 419 ₽ | да | Starhub |
 | [Сингапур: 5 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-26797) | 5 ГБ | 1 | суточный | 545 ₽ | нет | Starhub |
-| [Сингапур: 5 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-26802) | 5 ГБ | 1 | суточный | 518 ₽ | нет | M1 |
-| [Сингапур: 5 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-24368) | 5 ГБ | 30 | пакет | 394 ₽ | да | M1 |
+| [Сингапур: 5 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-26802) | 5 ГБ | 1 | суточный | 519 ₽ | нет | M1 |
+| [Сингапур: 5 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-24368) | 5 ГБ | 30 | пакет | 395 ₽ | да | M1 |
 | [Сингапур: 5 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-25450) | 5 ГБ | 30 | пакет | 576 ₽ | да | Starhub |
-| [Сингапур: 10 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-25195) | 10 ГБ | 1 | суточный | 1471 ₽ | нет | M1 |
-| [Сингапур: 10 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-26798) | 10 ГБ | 1 | суточный | 1010 ₽ | нет | Starhub |
-| [Сингапур: 10 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-24369) | 10 ГБ | 30 | пакет | 768 ₽ | да | M1 |
-| [Сингапур: 10 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-25451) | 10 ГБ | 30 | пакет | 1007 ₽ | да | Starhub |
+| [Сингапур: 10 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-25195) | 10 ГБ | 1 | суточный | 1472 ₽ | нет | M1 |
+| [Сингапур: 10 ГБ в день на 1 день](https://moresim.online/destinations/singapore#plan-26798) | 10 ГБ | 1 | суточный | 1011 ₽ | нет | Starhub |
+| [Сингапур: 10 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-24369) | 10 ГБ | 30 | пакет | 769 ₽ | да | M1 |
+| [Сингапур: 10 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-25451) | 10 ГБ | 30 | пакет | 1008 ₽ | да | Starhub |
 | [Сингапур: 20 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-24624) | 20 ГБ | 30 | пакет | 1014 ₽ | да | M1 |
-| [Сингапур: 20 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-25452) | 20 ГБ | 30 | пакет | 1471 ₽ | да | Starhub |
-| [Сингапур: 50 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-24625) | 50 ГБ | 30 | пакет | 2334 ₽ | да | M1 |
+| [Сингапур: 20 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-25452) | 20 ГБ | 30 | пакет | 1472 ₽ | да | Starhub |
+| [Сингапур: 50 ГБ на 30 дней](https://moresim.online/destinations/singapore#plan-24625) | 50 ГБ | 30 | пакет | 2336 ₽ | да | M1 |
 
-Цены проверены: 2026-12-28.
+Цены проверены: 2026-12-29.
 
 ## Сколько гигабайт нужно на поездку
 

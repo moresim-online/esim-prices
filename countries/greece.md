@@ -18,18 +18,18 @@
 | [Греция: 2 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-26143) | 2 ГБ | 1 | суточный | 197 ₽ | нет | Vodafone, Wind |
 | [Греция: 2 ГБ на 15 дней](https://moresim.online/destinations/greece#plan-27339) | 2 ГБ | 15 | пакет | 171 ₽ | да | Vodafone, Wind |
 | [Греция: 3 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-26340) | 3 ГБ | 1 | суточный | 233 ₽ | нет | Vodafone, Wind |
-| [Греция: 3 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-26596) | 3 ГБ | 1 | суточный | 278 ₽ | нет | Vodafone, Wind |
+| [Греция: 3 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-26596) | 3 ГБ | 1 | суточный | 279 ₽ | нет | Vodafone, Wind |
 | [Греция: 3 ГБ на 15 дней](https://moresim.online/destinations/greece#plan-24266) | 3 ГБ | 15 | пакет | 246 ₽ | да | Vodafone, Wind |
 | [Греция: 3 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24173) | 3 ГБ | 30 | пакет | 262 ₽ | да | Vodafone, Wind |
 | [Греция: 5 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-26804) | 5 ГБ | 1 | суточный | 336 ₽ | нет | Vodafone, Wind |
-| [Греция: 5 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24211) | 5 ГБ | 30 | пакет | 389 ₽ | да | Vodafone, Wind |
-| [Греция: 10 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-25793) | 10 ГБ | 1 | суточный | 670 ₽ | нет | Vodafone, Wind |
+| [Греция: 5 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24211) | 5 ГБ | 30 | пакет | 390 ₽ | да | Vodafone, Wind |
+| [Греция: 10 ГБ в день на 1 день](https://moresim.online/destinations/greece#plan-25793) | 10 ГБ | 1 | суточный | 671 ₽ | нет | Vodafone, Wind |
 | [Греция: 10 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24267) | 10 ГБ | 30 | пакет | 700 ₽ | да | Vodafone, Wind |
-| [Греция: 20 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24634) | 20 ГБ | 30 | пакет | 1546 ₽ | да | Vodafone, Wind |
-| [Греция: 50 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24635) | 50 ГБ | 30 | пакет | 3432 ₽ | да | Vodafone, Wind |
-| [Греция: 50 ГБ на 180 дней](https://moresim.online/destinations/greece#plan-24930) | 50 ГБ | 180 | пакет | 3595 ₽ | да | Vodafone, Wind |
+| [Греция: 20 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24634) | 20 ГБ | 30 | пакет | 1547 ₽ | да | Vodafone, Wind |
+| [Греция: 50 ГБ на 30 дней](https://moresim.online/destinations/greece#plan-24635) | 50 ГБ | 30 | пакет | 3435 ₽ | да | Vodafone, Wind |
+| [Греция: 50 ГБ на 180 дней](https://moresim.online/destinations/greece#plan-24930) | 50 ГБ | 180 | пакет | 3598 ₽ | да | Vodafone, Wind |
 
-Цены проверены: 2026-12-28.
+Цены проверены: 2026-12-29.
 
 ## Сколько гигабайт нужно на поездку
 

@@ -8,7 +8,7 @@
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Израиль: 500 МБ в день на 1 день](https://moresim.online/destinations/israel#plan-25149) | 502 МБ | 1 | суточный | 80 ₽ | нет | Cellcom, Hot Mobile, Pelephone |
+| [Израиль: 500 МБ в день на 1 день](https://moresim.online/destinations/israel#plan-25149) | 502 МБ | 1 | суточный | 81 ₽ | нет | Cellcom, Hot Mobile, Pelephone |
 | [Израиль: 1 ГБ в день на 1 день](https://moresim.online/destinations/israel#plan-25150) | 1 ГБ | 1 | суточный | 117 ₽ | нет | Cellcom, Hot Mobile, Pelephone |
 | [Израиль: 1 ГБ в день на 1 день](https://moresim.online/destinations/israel#plan-26238) | 1 ГБ | 1 | суточный | 120 ₽ | нет | Cellcom, Hot Mobile, Pelephone |
 | [Израиль: 1 ГБ на 7 дней](https://moresim.online/destinations/israel#plan-24313) | 1 ГБ | 7 | пакет | 148 ₽ | да | Cellcom, Hot Mobile, Pelephone |
@@ -16,16 +16,16 @@
 | [Израиль: 2 ГБ в день на 1 день](https://moresim.online/destinations/israel#plan-26239) | 2 ГБ | 1 | суточный | 239 ₽ | нет | Cellcom, Hot Mobile, Pelephone |
 | [Израиль: 2 ГБ на 15 дней](https://moresim.online/destinations/israel#plan-27374) | 2 ГБ | 15 | пакет | 255 ₽ | да | Cellcom, Hot Mobile, Pelephone |
 | [Израиль: 3 ГБ в день на 1 день](https://moresim.online/destinations/israel#plan-25152) | 3 ГБ | 1 | суточный | 295 ₽ | нет | Cellcom, Hot Mobile, Pelephone |
-| [Израиль: 3 ГБ в день на 1 день](https://moresim.online/destinations/israel#plan-26650) | 3 ГБ | 1 | суточный | 358 ₽ | нет | Cellcom, Hot Mobile, Pelephone |
+| [Израиль: 3 ГБ в день на 1 день](https://moresim.online/destinations/israel#plan-26650) | 3 ГБ | 1 | суточный | 359 ₽ | нет | Cellcom, Hot Mobile, Pelephone |
 | [Израиль: 3 ГБ на 15 дней](https://moresim.online/destinations/israel#plan-24314) | 3 ГБ | 15 | пакет | 362 ₽ | да | Cellcom, Hot Mobile, Pelephone |
-| [Израиль: 3 ГБ на 30 дней](https://moresim.online/destinations/israel#plan-24149) | 3 ГБ | 30 | пакет | 376 ₽ | да | Cellcom, Hot Mobile, Pelephone |
+| [Израиль: 3 ГБ на 30 дней](https://moresim.online/destinations/israel#plan-24149) | 3 ГБ | 30 | пакет | 377 ₽ | да | Cellcom, Hot Mobile, Pelephone |
 | [Израиль: 5 ГБ на 30 дней](https://moresim.online/destinations/israel#plan-24315) | 5 ГБ | 30 | пакет | 602 ₽ | да | Cellcom, Hot Mobile, Pelephone |
-| [Израиль: 10 ГБ в день на 1 день](https://moresim.online/destinations/israel#plan-26237) | 10 ГБ | 1 | суточный | 910 ₽ | нет | Cellcom, Hot Mobile, Pelephone |
-| [Израиль: 10 ГБ на 30 дней](https://moresim.online/destinations/israel#plan-24316) | 10 ГБ | 30 | пакет | 1023 ₽ | да | Cellcom, Hot Mobile, Pelephone |
-| [Израиль: 20 ГБ на 30 дней](https://moresim.online/destinations/israel#plan-24757) | 20 ГБ | 30 | пакет | 2027 ₽ | да | Cellcom, Hot Mobile, Pelephone |
-| [Израиль: 50 ГБ на 180 дней](https://moresim.online/destinations/israel#plan-24960) | 50 ГБ | 180 | пакет | 5066 ₽ | да | Cellcom, Hot Mobile, Pelephone |
+| [Израиль: 10 ГБ в день на 1 день](https://moresim.online/destinations/israel#plan-26237) | 10 ГБ | 1 | суточный | 911 ₽ | нет | Cellcom, Hot Mobile, Pelephone |
+| [Израиль: 10 ГБ на 30 дней](https://moresim.online/destinations/israel#plan-24316) | 10 ГБ | 30 | пакет | 1024 ₽ | да | Cellcom, Hot Mobile, Pelephone |
+| [Израиль: 20 ГБ на 30 дней](https://moresim.online/destinations/israel#plan-24757) | 20 ГБ | 30 | пакет | 2028 ₽ | да | Cellcom, Hot Mobile, Pelephone |
+| [Израиль: 50 ГБ на 180 дней](https://moresim.online/destinations/israel#plan-24960) | 50 ГБ | 180 | пакет | 5070 ₽ | да | Cellcom, Hot Mobile, Pelephone |
 
-Цены проверены: 2026-12-28.
+Цены проверены: 2026-12-29.
 
 ## Сколько гигабайт нужно на поездку
 
