@@ -12,16 +12,16 @@
 | [Черногория: 1 ГБ в день на 1 день](https://moresim.online/destinations/montenegro#plan-25726) | 1 ГБ | 1 | суточный | 157 ₽ | нет | m:tel CG |
 | [Черногория: 1 ГБ на 7 дней](https://moresim.online/destinations/montenegro#plan-24724) | 1 ГБ | 7 | пакет | 156 ₽ | да | m:tel CG |
 | [Черногория: 2 ГБ в день на 1 день](https://moresim.online/destinations/montenegro#plan-25727) | 2 ГБ | 1 | суточный | 246 ₽ | нет | m:tel CG |
-| [Черногория: 2 ГБ на 15 дней](https://moresim.online/destinations/montenegro#plan-27359) | 2 ГБ | 15 | пакет | 267 ₽ | да | m:tel CG |
+| [Черногория: 2 ГБ на 15 дней](https://moresim.online/destinations/montenegro#plan-27359) | 2 ГБ | 15 | пакет | 268 ₽ | да | m:tel CG |
 | [Черногория: 3 ГБ в день на 1 день](https://moresim.online/destinations/montenegro#plan-26660) | 3 ГБ | 1 | суточный | 282 ₽ | нет | m:tel CG |
 | [Черногория: 3 ГБ на 15 дней](https://moresim.online/destinations/montenegro#plan-24725) | 3 ГБ | 15 | пакет | 377 ₽ | да | m:tel CG |
 | [Черногория: 3 ГБ на 30 дней](https://moresim.online/destinations/montenegro#plan-25724) | 3 ГБ | 30 | пакет | 393 ₽ | да | m:tel CG |
-| [Черногория: 5 ГБ на 30 дней](https://moresim.online/destinations/montenegro#plan-24726) | 5 ГБ | 30 | пакет | 589 ₽ | да | m:tel CG |
-| [Черногория: 10 ГБ в день на 1 день](https://moresim.online/destinations/montenegro#plan-26395) | 10 ГБ | 1 | суточный | 615 ₽ | нет | m:tel CG |
-| [Черногория: 10 ГБ на 30 дней](https://moresim.online/destinations/montenegro#plan-24897) | 10 ГБ | 30 | пакет | 1080 ₽ | да | m:tel CG |
-| [Черногория: 20 ГБ на 30 дней](https://moresim.online/destinations/montenegro#plan-24898) | 20 ГБ | 30 | пакет | 2061 ₽ | да | m:tel CG |
+| [Черногория: 5 ГБ на 30 дней](https://moresim.online/destinations/montenegro#plan-24726) | 5 ГБ | 30 | пакет | 590 ₽ | да | m:tel CG |
+| [Черногория: 10 ГБ в день на 1 день](https://moresim.online/destinations/montenegro#plan-26395) | 10 ГБ | 1 | суточный | 616 ₽ | нет | m:tel CG |
+| [Черногория: 10 ГБ на 30 дней](https://moresim.online/destinations/montenegro#plan-24897) | 10 ГБ | 30 | пакет | 1081 ₽ | да | m:tel CG |
+| [Черногория: 20 ГБ на 30 дней](https://moresim.online/destinations/montenegro#plan-24898) | 20 ГБ | 30 | пакет | 2064 ₽ | да | m:tel CG |
 
-Цены проверены: 2026-12-29.
+Цены проверены: 2026-12-30.
 
 ## Сколько гигабайт нужно на поездку
 

@@ -16,19 +16,19 @@
 | [Франция: 2 ГБ в день на 1 день](https://moresim.online/destinations/france#plan-25272) | 2 ГБ | 1 | суточный | 197 ₽ | нет | SFR |
 | [Франция: 2 ГБ в день на 1 день](https://moresim.online/destinations/france#plan-26133) | 2 ГБ | 1 | суточный | 210 ₽ | нет | SFR |
 | [Франция: 2 ГБ на 15 дней](https://moresim.online/destinations/france#plan-27328) | 2 ГБ | 15 | пакет | 235 ₽ | да | SFR |
-| [Франция: 3 ГБ в день на 1 день](https://moresim.online/destinations/france#plan-26338) | 3 ГБ | 1 | суточный | 293 ₽ | нет | SFR |
+| [Франция: 3 ГБ в день на 1 день](https://moresim.online/destinations/france#plan-26338) | 3 ГБ | 1 | суточный | 294 ₽ | нет | SFR |
 | [Франция: 3 ГБ в день на 1 день](https://moresim.online/destinations/france#plan-26622) | 3 ГБ | 1 | суточный | 222 ₽ | нет | SFR |
 | [Франция: 3 ГБ на 15 дней](https://moresim.online/destinations/france#plan-24260) | 3 ГБ | 15 | пакет | 279 ₽ | да | SFR |
 | [Франция: 3 ГБ на 30 дней](https://moresim.online/destinations/france#plan-24171) | 3 ГБ | 30 | пакет | 295 ₽ | да | SFR |
 | [Франция: 5 ГБ в день на 1 день](https://moresim.online/destinations/france#plan-25273) | 5 ГБ | 1 | суточный | 377 ₽ | нет | SFR |
-| [Франция: 5 ГБ на 30 дней](https://moresim.online/destinations/france#plan-24209) | 5 ГБ | 30 | пакет | 442 ₽ | да | SFR |
-| [Франция: 10 ГБ в день на 1 день](https://moresim.online/destinations/france#plan-25665) | 10 ГБ | 1 | суточный | 818 ₽ | нет | SFR |
-| [Франция: 10 ГБ на 30 дней](https://moresim.online/destinations/france#plan-24261) | 10 ГБ | 30 | пакет | 769 ₽ | да | SFR |
-| [Франция: 20 ГБ на 30 дней](https://moresim.online/destinations/france#plan-24632) | 20 ГБ | 30 | пакет | 1243 ₽ | да | SFR |
-| [Франция: 50 ГБ на 30 дней](https://moresim.online/destinations/france#plan-24633) | 50 ГБ | 30 | пакет | 2781 ₽ | да | SFR |
-| [Франция: 50 ГБ на 180 дней](https://moresim.online/destinations/france#plan-24929) | 50 ГБ | 180 | пакет | 3598 ₽ | да | SFR |
+| [Франция: 5 ГБ на 30 дней](https://moresim.online/destinations/france#plan-24209) | 5 ГБ | 30 | пакет | 443 ₽ | да | SFR |
+| [Франция: 10 ГБ в день на 1 день](https://moresim.online/destinations/france#plan-25665) | 10 ГБ | 1 | суточный | 819 ₽ | нет | SFR |
+| [Франция: 10 ГБ на 30 дней](https://moresim.online/destinations/france#plan-24261) | 10 ГБ | 30 | пакет | 770 ₽ | да | SFR |
+| [Франция: 20 ГБ на 30 дней](https://moresim.online/destinations/france#plan-24632) | 20 ГБ | 30 | пакет | 1245 ₽ | да | SFR |
+| [Франция: 50 ГБ на 30 дней](https://moresim.online/destinations/france#plan-24633) | 50 ГБ | 30 | пакет | 2784 ₽ | да | SFR |
+| [Франция: 50 ГБ на 180 дней](https://moresim.online/destinations/france#plan-24929) | 50 ГБ | 180 | пакет | 3603 ₽ | да | SFR |
 
-Цены проверены: 2026-12-29.
+Цены проверены: 2026-12-30.
 
 ## Сколько гигабайт нужно на поездку
 

@@ -17,34 +17,34 @@
 | [Таиланд: 1 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-26190) | 1 ГБ | 1 | суточный | 131 ₽ | нет | DTAC, TrueMove H |
 | [Таиланд: 1 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-26727) | 1 ГБ | 1 | суточный | 177 ₽ | нет | AIS, DTAC, TrueMove H |
 | [Таиланд: 1 ГБ на 7 дней](https://moresim.online/destinations/thailand#plan-24373) | 1 ГБ | 7 | пакет | 115 ₽ | да | DTAC, TrueMove H |
-| [Таиланд: 1 ГБ на 7 дней](https://moresim.online/destinations/thailand#plan-25432) | 1 ГБ | 7 | пакет | 187 ₽ | да | AIS, DTAC, TrueMove H |
+| [Таиланд: 1 ГБ на 7 дней](https://moresim.online/destinations/thailand#plan-25432) | 1 ГБ | 7 | пакет | 188 ₽ | да | AIS, DTAC, TrueMove H |
 | [Таиланд: 2 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-25165) | 2 ГБ | 1 | суточный | 262 ₽ | нет | DTAC, TrueMove H |
 | [Таиланд: 2 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-25439) | 2 ГБ | 1 | суточный | 288 ₽ | нет | AIS, DTAC, TrueMove H |
 | [Таиланд: 2 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-26191) | 2 ГБ | 1 | суточный | 262 ₽ | нет | DTAC, TrueMove H |
 | [Таиланд: 2 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-26728) | 2 ГБ | 1 | суточный | 337 ₽ | нет | AIS, DTAC, TrueMove H |
-| [Таиланд: 2 ГБ на 15 дней](https://moresim.online/destinations/thailand#plan-27377) | 2 ГБ | 15 | пакет | 249 ₽ | да | DTAC, TrueMove H |
+| [Таиланд: 2 ГБ на 15 дней](https://moresim.online/destinations/thailand#plan-27377) | 2 ГБ | 15 | пакет | 250 ₽ | да | DTAC, TrueMove H |
 | [Таиланд: 3 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-25166) | 3 ГБ | 1 | суточный | 393 ₽ | нет | DTAC, TrueMove H |
-| [Таиланд: 3 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-26618) | 3 ГБ | 1 | суточный | 316 ₽ | нет | DTAC, TrueMove H |
-| [Таиланд: 3 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-26729) | 3 ГБ | 1 | суточный | 480 ₽ | нет | AIS, DTAC, TrueMove H |
+| [Таиланд: 3 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-26618) | 3 ГБ | 1 | суточный | 317 ₽ | нет | DTAC, TrueMove H |
+| [Таиланд: 3 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-26729) | 3 ГБ | 1 | суточный | 481 ₽ | нет | AIS, DTAC, TrueMove H |
 | [Таиланд: 3 ГБ на 15 дней](https://moresim.online/destinations/thailand#plan-24374) | 3 ГБ | 15 | пакет | 279 ₽ | да | DTAC, TrueMove H |
-| [Таиланд: 3 ГБ на 15 дней](https://moresim.online/destinations/thailand#plan-25433) | 3 ГБ | 15 | пакет | 373 ₽ | да | AIS, DTAC, TrueMove H |
+| [Таиланд: 3 ГБ на 15 дней](https://moresim.online/destinations/thailand#plan-25433) | 3 ГБ | 15 | пакет | 374 ₽ | да | AIS, DTAC, TrueMove H |
 | [Таиланд: 3 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-24145) | 3 ГБ | 30 | пакет | 295 ₽ | да | DTAC, TrueMove H |
-| [Таиланд: 3 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-25894) | 3 ГБ | 30 | пакет | 404 ₽ | да | AIS, DTAC, TrueMove H |
-| [Таиланд: 5 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-26730) | 5 ГБ | 1 | суточный | 620 ₽ | нет | AIS, DTAC, TrueMove H |
-| [Таиланд: 5 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-24146) | 5 ГБ | 30 | пакет | 442 ₽ | да | DTAC, TrueMove H |
-| [Таиланд: 5 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-25434) | 5 ГБ | 30 | пакет | 576 ₽ | да | AIS, DTAC, TrueMove H |
-| [Таиланд: 10 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-25095) | 10 ГБ | 1 | суточный | 818 ₽ | нет | DTAC, TrueMove H |
-| [Таиланд: 10 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-26731) | 10 ГБ | 1 | суточный | 1152 ₽ | нет | AIS, DTAC, TrueMove H |
-| [Таиланд: 10 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-24375) | 10 ГБ | 30 | пакет | 769 ₽ | да | DTAC, TrueMove H |
-| [Таиланд: 10 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-25435) | 10 ГБ | 30 | пакет | 1145 ₽ | да | AIS, DTAC, TrueMove H |
-| [Таиланд: 20 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-24614) | 20 ГБ | 30 | пакет | 1669 ₽ | да | DTAC, TrueMove H |
-| [Таиланд: 20 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-25436) | 20 ГБ | 30 | пакет | 1440 ₽ | да | AIS, DTAC, TrueMove H |
-| [Таиланд: 50 ГБ на 10 дней](https://moresim.online/destinations/thailand#plan-25036) | 50 ГБ | 10 | пакет | 1307 ₽ | нет | True Move |
-| [Таиланд: 50 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-24615) | 50 ГБ | 30 | пакет | 5005 ₽ | да | DTAC, TrueMove H |
-| [Таиланд: 50 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-26984) | 50 ГБ | 30 | пакет | 5708 ₽ | да | AIS, DTAC, TrueMove H |
-| [Таиланд: 50 ГБ на 180 дней](https://moresim.online/destinations/thailand#plan-24972) | 50 ГБ | 180 | пакет | 5234 ₽ | да | DTAC, TrueMove H |
+| [Таиланд: 3 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-25894) | 3 ГБ | 30 | пакет | 405 ₽ | да | AIS, DTAC, TrueMove H |
+| [Таиланд: 5 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-26730) | 5 ГБ | 1 | суточный | 621 ₽ | нет | AIS, DTAC, TrueMove H |
+| [Таиланд: 5 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-24146) | 5 ГБ | 30 | пакет | 443 ₽ | да | DTAC, TrueMove H |
+| [Таиланд: 5 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-25434) | 5 ГБ | 30 | пакет | 577 ₽ | да | AIS, DTAC, TrueMove H |
+| [Таиланд: 10 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-25095) | 10 ГБ | 1 | суточный | 819 ₽ | нет | DTAC, TrueMove H |
+| [Таиланд: 10 ГБ в день на 1 день](https://moresim.online/destinations/thailand#plan-26731) | 10 ГБ | 1 | суточный | 1154 ₽ | нет | AIS, DTAC, TrueMove H |
+| [Таиланд: 10 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-24375) | 10 ГБ | 30 | пакет | 770 ₽ | да | DTAC, TrueMove H |
+| [Таиланд: 10 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-25435) | 10 ГБ | 30 | пакет | 1147 ₽ | да | AIS, DTAC, TrueMove H |
+| [Таиланд: 20 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-24614) | 20 ГБ | 30 | пакет | 1671 ₽ | да | DTAC, TrueMove H |
+| [Таиланд: 20 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-25436) | 20 ГБ | 30 | пакет | 1442 ₽ | да | AIS, DTAC, TrueMove H |
+| [Таиланд: 50 ГБ на 10 дней](https://moresim.online/destinations/thailand#plan-25036) | 50 ГБ | 10 | пакет | 1309 ₽ | нет | True Move |
+| [Таиланд: 50 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-24615) | 50 ГБ | 30 | пакет | 5011 ₽ | да | DTAC, TrueMove H |
+| [Таиланд: 50 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-26984) | 50 ГБ | 30 | пакет | 5715 ₽ | да | AIS, DTAC, TrueMove H |
+| [Таиланд: 50 ГБ на 180 дней](https://moresim.online/destinations/thailand#plan-24972) | 50 ГБ | 180 | пакет | 5241 ₽ | да | DTAC, TrueMove H |
 
-Цены проверены: 2026-12-29.
+Цены проверены: 2026-12-30.
 
 ## Сколько гигабайт нужно на поездку
 

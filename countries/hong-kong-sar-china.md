@@ -18,18 +18,18 @@
 | [Гонконг (САР): 2 ГБ в день на 1 день](https://moresim.online/destinations/hong-kong-sar-china#plan-26220) | 2 ГБ | 1 | суточный | 246 ₽ | нет | csl, SmarTone |
 | [Гонконг (САР): 2 ГБ на 15 дней](https://moresim.online/destinations/hong-kong-sar-china#plan-27446) | 2 ГБ | 15 | пакет | 210 ₽ | да | csl, SmarTone |
 | [Гонконг (САР): 3 ГБ в день на 1 день](https://moresim.online/destinations/hong-kong-sar-china#plan-25490) | 3 ГБ | 1 | суточный | 369 ₽ | нет | csl, SmarTone |
-| [Гонконг (САР): 3 ГБ в день на 1 день](https://moresim.online/destinations/hong-kong-sar-china#plan-26651) | 3 ГБ | 1 | суточный | 255 ₽ | нет | csl, SmarTone |
+| [Гонконг (САР): 3 ГБ в день на 1 день](https://moresim.online/destinations/hong-kong-sar-china#plan-26651) | 3 ГБ | 1 | суточный | 256 ₽ | нет | csl, SmarTone |
 | [Гонконг (САР): 3 ГБ на 15 дней](https://moresim.online/destinations/hong-kong-sar-china#plan-24242) | 3 ГБ | 15 | пакет | 279 ₽ | да | csl, SmarTone |
 | [Гонконг (САР): 3 ГБ на 30 дней](https://moresim.online/destinations/hong-kong-sar-china#plan-24141) | 3 ГБ | 30 | пакет | 295 ₽ | да | csl, SmarTone |
-| [Гонконг (САР): 5 ГБ в день на 1 день](https://moresim.online/destinations/hong-kong-sar-china#plan-25519) | 5 ГБ | 1 | суточный | 573 ₽ | нет | csl, SmarTone |
-| [Гонконг (САР): 5 ГБ на 30 дней](https://moresim.online/destinations/hong-kong-sar-china#plan-24142) | 5 ГБ | 30 | пакет | 442 ₽ | да | csl, SmarTone |
-| [Гонконг (САР): 10 ГБ в день на 1 день](https://moresim.online/destinations/hong-kong-sar-china#plan-25198) | 10 ГБ | 1 | суточный | 753 ₽ | нет | csl, SmarTone |
-| [Гонконг (САР): 10 ГБ на 30 дней](https://moresim.online/destinations/hong-kong-sar-china#plan-24243) | 10 ГБ | 30 | пакет | 769 ₽ | да | csl, SmarTone |
-| [Гонконг (САР): 20 ГБ на 30 дней](https://moresim.online/destinations/hong-kong-sar-china#plan-24649) | 20 ГБ | 30 | пакет | 1341 ₽ | да | csl, SmarTone |
-| [Гонконг (САР): 50 ГБ на 30 дней](https://moresim.online/destinations/hong-kong-sar-china#plan-24650) | 50 ГБ | 30 | пакет | 3762 ₽ | да | csl, SmarTone |
-| [Гонконг (САР): 50 ГБ на 180 дней](https://moresim.online/destinations/hong-kong-sar-china#plan-24980) | 50 ГБ | 180 | пакет | 4579 ₽ | да | csl, SmarTone |
+| [Гонконг (САР): 5 ГБ в день на 1 день](https://moresim.online/destinations/hong-kong-sar-china#plan-25519) | 5 ГБ | 1 | суточный | 574 ₽ | нет | csl, SmarTone |
+| [Гонконг (САР): 5 ГБ на 30 дней](https://moresim.online/destinations/hong-kong-sar-china#plan-24142) | 5 ГБ | 30 | пакет | 443 ₽ | да | csl, SmarTone |
+| [Гонконг (САР): 10 ГБ в день на 1 день](https://moresim.online/destinations/hong-kong-sar-china#plan-25198) | 10 ГБ | 1 | суточный | 754 ₽ | нет | csl, SmarTone |
+| [Гонконг (САР): 10 ГБ на 30 дней](https://moresim.online/destinations/hong-kong-sar-china#plan-24243) | 10 ГБ | 30 | пакет | 770 ₽ | да | csl, SmarTone |
+| [Гонконг (САР): 20 ГБ на 30 дней](https://moresim.online/destinations/hong-kong-sar-china#plan-24649) | 20 ГБ | 30 | пакет | 1343 ₽ | да | csl, SmarTone |
+| [Гонконг (САР): 50 ГБ на 30 дней](https://moresim.online/destinations/hong-kong-sar-china#plan-24650) | 50 ГБ | 30 | пакет | 3767 ₽ | да | csl, SmarTone |
+| [Гонконг (САР): 50 ГБ на 180 дней](https://moresim.online/destinations/hong-kong-sar-china#plan-24980) | 50 ГБ | 180 | пакет | 4586 ₽ | да | csl, SmarTone |
 
-Цены проверены: 2026-12-29.
+Цены проверены: 2026-12-30.
 
 ## Сколько гигабайт нужно на поездку
 

@@ -21,27 +21,27 @@
 | [Малайзия: 2 ГБ в день на 1 день](https://moresim.online/destinations/malaysia#plan-27436) | 2 ГБ | 1 | суточный | 135 ₽ | нет | U Mobile |
 | [Малайзия: 2 ГБ на 15 дней](https://moresim.online/destinations/malaysia#plan-27380) | 2 ГБ | 15 | пакет | 197 ₽ | да | CelcomDigi, Maxis |
 | [Малайзия: 3 ГБ в день на 1 день](https://moresim.online/destinations/malaysia#plan-26331) | 3 ГБ | 1 | суточный | 339 ₽ | нет | CelcomDigi, Maxis |
-| [Малайзия: 3 ГБ в день на 1 день](https://moresim.online/destinations/malaysia#plan-26628) | 3 ГБ | 1 | суточный | 373 ₽ | нет | CelcomDigi, Maxis |
+| [Малайзия: 3 ГБ в день на 1 день](https://moresim.online/destinations/malaysia#plan-26628) | 3 ГБ | 1 | суточный | 374 ₽ | нет | CelcomDigi, Maxis |
 | [Малайзия: 3 ГБ в день на 1 день](https://moresim.online/destinations/malaysia#plan-27437) | 3 ГБ | 1 | суточный | 192 ₽ | нет | U Mobile |
 | [Малайзия: 3 ГБ на 15 дней](https://moresim.online/destinations/malaysia#plan-24356) | 3 ГБ | 15 | пакет | 279 ₽ | да | CelcomDigi, Maxis |
 | [Малайзия: 3 ГБ на 15 дней](https://moresim.online/destinations/malaysia#plan-27423) | 3 ГБ | 15 | пакет | 171 ₽ | нет | U Mobile |
 | [Малайзия: 3 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-25221) | 3 ГБ | 30 | пакет | 295 ₽ | да | CelcomDigi, Maxis |
 | [Малайзия: 3 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-27424) | 3 ГБ | 30 | пакет | 182 ₽ | нет | U Mobile |
-| [Малайзия: 5 ГБ в день на 1 день](https://moresim.online/destinations/malaysia#plan-26725) | 5 ГБ | 1 | суточный | 478 ₽ | нет | CelcomDigi, Maxis |
-| [Малайзия: 5 ГБ в день на 1 день](https://moresim.online/destinations/malaysia#plan-27438) | 5 ГБ | 1 | суточный | 249 ₽ | нет | U Mobile |
-| [Малайзия: 5 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-24357) | 5 ГБ | 30 | пакет | 442 ₽ | да | CelcomDigi, Maxis |
+| [Малайзия: 5 ГБ в день на 1 день](https://moresim.online/destinations/malaysia#plan-26725) | 5 ГБ | 1 | суточный | 479 ₽ | нет | CelcomDigi, Maxis |
+| [Малайзия: 5 ГБ в день на 1 день](https://moresim.online/destinations/malaysia#plan-27438) | 5 ГБ | 1 | суточный | 250 ₽ | нет | U Mobile |
+| [Малайзия: 5 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-24357) | 5 ГБ | 30 | пакет | 443 ₽ | да | CelcomDigi, Maxis |
 | [Малайзия: 5 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-27425) | 5 ГБ | 30 | пакет | 284 ₽ | нет | U Mobile |
-| [Малайзия: 10 ГБ в день на 1 день](https://moresim.online/destinations/malaysia#plan-25092) | 10 ГБ | 1 | суточный | 769 ₽ | нет | CelcomDigi, Maxis |
+| [Малайзия: 10 ГБ в день на 1 день](https://moresim.online/destinations/malaysia#plan-25092) | 10 ГБ | 1 | суточный | 770 ₽ | нет | CelcomDigi, Maxis |
 | [Малайзия: 10 ГБ в день на 1 день](https://moresim.online/destinations/malaysia#plan-27439) | 10 ГБ | 1 | суточный | 462 ₽ | нет | U Mobile |
-| [Малайзия: 10 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-24358) | 10 ГБ | 30 | пакет | 769 ₽ | да | CelcomDigi, Maxis |
-| [Малайзия: 10 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-27426) | 10 ГБ | 30 | пакет | 517 ₽ | нет | U Mobile |
-| [Малайзия: 20 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-24627) | 20 ГБ | 30 | пакет | 1341 ₽ | да | CelcomDigi, Maxis |
-| [Малайзия: 20 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-27427) | 20 ГБ | 30 | пакет | 982 ₽ | нет | U Mobile |
-| [Малайзия: 40 ГБ на 15 дней](https://moresim.online/destinations/malaysia#plan-27246) | 40 ГБ | 15 | пакет | 1875 ₽ | нет | Tune Talk |
-| [Малайзия: 50 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-24628) | 50 ГБ | 30 | пакет | 3255 ₽ | да | CelcomDigi, Maxis |
-| [Малайзия: 50 ГБ на 180 дней](https://moresim.online/destinations/malaysia#plan-24977) | 50 ГБ | 180 | пакет | 4089 ₽ | да | CelcomDigi, Maxis |
+| [Малайзия: 10 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-24358) | 10 ГБ | 30 | пакет | 770 ₽ | да | CelcomDigi, Maxis |
+| [Малайзия: 10 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-27426) | 10 ГБ | 30 | пакет | 518 ₽ | нет | U Mobile |
+| [Малайзия: 20 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-24627) | 20 ГБ | 30 | пакет | 1343 ₽ | да | CelcomDigi, Maxis |
+| [Малайзия: 20 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-27427) | 20 ГБ | 30 | пакет | 983 ₽ | нет | U Mobile |
+| [Малайзия: 40 ГБ на 15 дней](https://moresim.online/destinations/malaysia#plan-27246) | 40 ГБ | 15 | пакет | 1878 ₽ | нет | Tune Talk |
+| [Малайзия: 50 ГБ на 30 дней](https://moresim.online/destinations/malaysia#plan-24628) | 50 ГБ | 30 | пакет | 3259 ₽ | да | CelcomDigi, Maxis |
+| [Малайзия: 50 ГБ на 180 дней](https://moresim.online/destinations/malaysia#plan-24977) | 50 ГБ | 180 | пакет | 4094 ₽ | да | CelcomDigi, Maxis |
 
-Цены проверены: 2026-12-29.
+Цены проверены: 2026-12-30.
 
 ## Сколько гигабайт нужно на поездку
 

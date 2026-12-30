@@ -25,43 +25,43 @@
 | [Япония: 2 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-25875) | 2 ГБ | 1 | суточный | 328 ₽ | нет | NTT docomo |
 | [Япония: 2 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-26181) | 2 ГБ | 1 | суточный | 262 ₽ | нет | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
 | [Япония: 2 ГБ на 15 дней](https://moresim.online/destinations/japan#plan-27367) | 2 ГБ | 15 | пакет | 197 ₽ | да | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
-| [Япония: 3 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-25153) | 3 ГБ | 1 | суточный | 360 ₽ | нет | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
+| [Япония: 3 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-25153) | 3 ГБ | 1 | суточный | 361 ₽ | нет | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
 | [Япония: 3 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-25514) | 3 ГБ | 1 | суточный | 390 ₽ | нет | KDDI/au, SoftBank |
-| [Япония: 3 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-25901) | 3 ГБ | 1 | суточный | 360 ₽ | нет | NTT docomo |
-| [Япония: 3 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-26572) | 3 ГБ | 1 | суточный | 612 ₽ | нет | KDDI/au, SoftBank |
-| [Япония: 3 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-26620) | 3 ГБ | 1 | суточный | 414 ₽ | нет | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
+| [Япония: 3 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-25901) | 3 ГБ | 1 | суточный | 361 ₽ | нет | NTT docomo |
+| [Япония: 3 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-26572) | 3 ГБ | 1 | суточный | 613 ₽ | нет | KDDI/au, SoftBank |
+| [Япония: 3 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-26620) | 3 ГБ | 1 | суточный | 415 ₽ | нет | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
 | [Япония: 3 ГБ на 15 дней](https://moresim.online/destinations/japan#plan-24396) | 3 ГБ | 15 | пакет | 279 ₽ | да | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
 | [Япония: 3 ГБ на 15 дней](https://moresim.online/destinations/japan#plan-25425) | 3 ГБ | 15 | пакет | 468 ₽ | да | KDDI/au, SoftBank |
 | [Япония: 3 ГБ на 15 дней](https://moresim.online/destinations/japan#plan-25867) | 3 ГБ | 15 | пакет | 279 ₽ | да | NTT docomo |
 | [Япония: 3 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25037) | 3 ГБ | 30 | пакет | 295 ₽ | да | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
 | [Япония: 3 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25868) | 3 ГБ | 30 | пакет | 295 ₽ | да | NTT docomo |
-| [Япония: 3 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25899) | 3 ГБ | 30 | пакет | 483 ₽ | да | KDDI/au, SoftBank |
-| [Япония: 5 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-25170) | 5 ГБ | 1 | суточный | 720 ₽ | нет | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
-| [Япония: 5 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-25515) | 5 ГБ | 1 | суточный | 576 ₽ | нет | KDDI/au, SoftBank |
-| [Япония: 5 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-24397) | 5 ГБ | 30 | пакет | 442 ₽ | да | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
-| [Япония: 5 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25426) | 5 ГБ | 30 | пакет | 816 ₽ | да | KDDI/au, SoftBank |
-| [Япония: 5 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25869) | 5 ГБ | 30 | пакет | 442 ₽ | да | NTT docomo |
-| [Япония: 10 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-25197) | 10 ГБ | 1 | суточный | 818 ₽ | нет | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
-| [Япония: 10 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-25516) | 10 ГБ | 1 | суточный | 1063 ₽ | нет | KDDI/au, SoftBank |
-| [Япония: 10 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-24398) | 10 ГБ | 30 | пакет | 982 ₽ | да | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
-| [Япония: 10 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25427) | 10 ГБ | 30 | пакет | 1341 ₽ | да | KDDI/au, SoftBank |
-| [Япония: 10 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25870) | 10 ГБ | 30 | пакет | 769 ₽ | да | NTT docomo |
-| [Япония: 12 ГБ на 4 дня](https://moresim.online/destinations/japan#plan-27398) | 12 ГБ | 4 | пакет | 740 ₽ | нет | KDDI/au |
-| [Япония: 20 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-24778) | 20 ГБ | 30 | пакет | 1881 ₽ | да | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
-| [Япония: 20 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25428) | 20 ГБ | 30 | пакет | 2617 ₽ | да | KDDI/au, SoftBank |
-| [Япония: 20 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25871) | 20 ГБ | 30 | пакет | 1341 ₽ | да | NTT docomo |
-| [Япония: 21 ГБ на 7 дней](https://moresim.online/destinations/japan#plan-27405) | 21 ГБ | 7 | пакет | 1261 ₽ | нет | KDDI/au |
-| [Япония: 30 ГБ на 10 дней](https://moresim.online/destinations/japan#plan-27406) | 30 ГБ | 10 | пакет | 1883 ₽ | нет | KDDI/au |
-| [Япония: 50 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25042) | 50 ГБ | 30 | пакет | 4416 ₽ | да | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
-| [Япония: 50 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25872) | 50 ГБ | 30 | пакет | 2781 ₽ | да | NTT docomo |
-| [Япония: 50 ГБ на 180 дней](https://moresim.online/destinations/japan#plan-24982) | 50 ГБ | 180 | пакет | 5217 ₽ | да | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
-| [Япония: 999 ГБ на 3 дня](https://moresim.online/destinations/japan#plan-27397) | 999 ГБ | 3 | пакет | 738 ₽ | нет | KDDI/au |
-| [Япония: 999 ГБ на 5 дней](https://moresim.online/destinations/japan#plan-27403) | 999 ГБ | 5 | пакет | 1271 ₽ | нет | KDDI/au |
-| [Япония: 999 ГБ на 7 дней](https://moresim.online/destinations/japan#plan-27400) | 999 ГБ | 7 | пакет | 1979 ₽ | нет | KDDI/au |
-| [Япония: 999 ГБ на 10 дней](https://moresim.online/destinations/japan#plan-27404) | 999 ГБ | 10 | пакет | 1883 ₽ | нет | KDDI/au |
-| [Япония: 999 ГБ на 15 дней](https://moresim.online/destinations/japan#plan-27402) | 999 ГБ | 15 | пакет | 3689 ₽ | нет | KDDI/au |
+| [Япония: 3 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25899) | 3 ГБ | 30 | пакет | 484 ₽ | да | KDDI/au, SoftBank |
+| [Япония: 5 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-25170) | 5 ГБ | 1 | суточный | 721 ₽ | нет | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
+| [Япония: 5 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-25515) | 5 ГБ | 1 | суточный | 577 ₽ | нет | KDDI/au, SoftBank |
+| [Япония: 5 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-24397) | 5 ГБ | 30 | пакет | 443 ₽ | да | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
+| [Япония: 5 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25426) | 5 ГБ | 30 | пакет | 818 ₽ | да | KDDI/au, SoftBank |
+| [Япония: 5 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25869) | 5 ГБ | 30 | пакет | 443 ₽ | да | NTT docomo |
+| [Япония: 10 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-25197) | 10 ГБ | 1 | суточный | 819 ₽ | нет | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
+| [Япония: 10 ГБ в день на 1 день](https://moresim.online/destinations/japan#plan-25516) | 10 ГБ | 1 | суточный | 1065 ₽ | нет | KDDI/au, SoftBank |
+| [Япония: 10 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-24398) | 10 ГБ | 30 | пакет | 983 ₽ | да | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
+| [Япония: 10 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25427) | 10 ГБ | 30 | пакет | 1343 ₽ | да | KDDI/au, SoftBank |
+| [Япония: 10 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25870) | 10 ГБ | 30 | пакет | 770 ₽ | да | NTT docomo |
+| [Япония: 12 ГБ на 4 дня](https://moresim.online/destinations/japan#plan-27398) | 12 ГБ | 4 | пакет | 741 ₽ | нет | KDDI/au |
+| [Япония: 20 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-24778) | 20 ГБ | 30 | пакет | 1884 ₽ | да | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
+| [Япония: 20 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25428) | 20 ГБ | 30 | пакет | 2621 ₽ | да | KDDI/au, SoftBank |
+| [Япония: 20 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25871) | 20 ГБ | 30 | пакет | 1343 ₽ | да | NTT docomo |
+| [Япония: 21 ГБ на 7 дней](https://moresim.online/destinations/japan#plan-27405) | 21 ГБ | 7 | пакет | 1263 ₽ | нет | KDDI/au |
+| [Япония: 30 ГБ на 10 дней](https://moresim.online/destinations/japan#plan-27406) | 30 ГБ | 10 | пакет | 1885 ₽ | нет | KDDI/au |
+| [Япония: 50 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25042) | 50 ГБ | 30 | пакет | 4422 ₽ | да | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
+| [Япония: 50 ГБ на 30 дней](https://moresim.online/destinations/japan#plan-25872) | 50 ГБ | 30 | пакет | 2784 ₽ | да | NTT docomo |
+| [Япония: 50 ГБ на 180 дней](https://moresim.online/destinations/japan#plan-24982) | 50 ГБ | 180 | пакет | 5224 ₽ | да | KDDI/au, NTT docomo, Rakuten Mobile, SoftBank |
+| [Япония: 999 ГБ на 3 дня](https://moresim.online/destinations/japan#plan-27397) | 999 ГБ | 3 | пакет | 739 ₽ | нет | KDDI/au |
+| [Япония: 999 ГБ на 5 дней](https://moresim.online/destinations/japan#plan-27403) | 999 ГБ | 5 | пакет | 1273 ₽ | нет | KDDI/au |
+| [Япония: 999 ГБ на 7 дней](https://moresim.online/destinations/japan#plan-27400) | 999 ГБ | 7 | пакет | 1982 ₽ | нет | KDDI/au |
+| [Япония: 999 ГБ на 10 дней](https://moresim.online/destinations/japan#plan-27404) | 999 ГБ | 10 | пакет | 1885 ₽ | нет | KDDI/au |
+| [Япония: 999 ГБ на 15 дней](https://moresim.online/destinations/japan#plan-27402) | 999 ГБ | 15 | пакет | 3694 ₽ | нет | KDDI/au |
 
-Цены проверены: 2026-12-29.
+Цены проверены: 2026-12-30.
 
 ## Сколько гигабайт нужно на поездку
 
