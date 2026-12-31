@@ -2,34 +2,34 @@
 
 Страница направления: https://moresim.online/destinations/philippines
 
-Цена «от»: 140 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 142 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
 | [Филиппины: 100 МБ на 7 дней](https://moresim.online/destinations/philippines#plan-25405) | 102 МБ | 7 | пакет | 50 ₽ | да | Globe, SMART |
-| [Филиппины: 500 МБ в день на 1 день](https://moresim.online/destinations/philippines#plan-25018) | 502 МБ | 1 | суточный | 102 ₽ | нет | Globe, SMART |
-| [Филиппины: 500 МБ на 7 дней](https://moresim.online/destinations/philippines#plan-25830) | 502 МБ | 7 | пакет | 164 ₽ | да | Globe, SMART |
-| [Филиппины: 1 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-25019) | 1 ГБ | 1 | суточный | 124 ₽ | нет | Globe, SMART |
-| [Филиппины: 1 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-26325) | 1 ГБ | 1 | суточный | 151 ₽ | нет | Globe, SMART |
-| [Филиппины: 1 ГБ на 7 дней](https://moresim.online/destinations/philippines#plan-24362) | 1 ГБ | 7 | пакет | 140 ₽ | да | Globe, SMART |
-| [Филиппины: 2 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-25020) | 2 ГБ | 1 | суточный | 226 ₽ | нет | Globe, SMART |
-| [Филиппины: 2 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-26326) | 2 ГБ | 1 | суточный | 271 ₽ | нет | Globe, SMART |
-| [Филиппины: 2 ГБ на 15 дней](https://moresim.online/destinations/philippines#plan-27449) | 2 ГБ | 15 | пакет | 241 ₽ | да | Globe, SMART |
-| [Филиппины: 3 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-25158) | 3 ГБ | 1 | суточный | 436 ₽ | нет | Globe, SMART |
-| [Филиппины: 3 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-26738) | 3 ГБ | 1 | суточный | 361 ₽ | нет | Globe, SMART |
-| [Филиппины: 3 ГБ на 15 дней](https://moresim.online/destinations/philippines#plan-24363) | 3 ГБ | 15 | пакет | 361 ₽ | да | Globe, SMART |
-| [Филиппины: 3 ГБ на 30 дней](https://moresim.online/destinations/philippines#plan-25017) | 3 ГБ | 30 | пакет | 384 ₽ | да | Globe, SMART |
-| [Филиппины: 5 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-26803) | 5 ГБ | 1 | суточный | 603 ₽ | нет | Globe, SMART |
-| [Филиппины: 5 ГБ на 30 дней](https://moresim.online/destinations/philippines#plan-24364) | 5 ГБ | 30 | пакет | 601 ₽ | да | Globe, SMART |
-| [Филиппины: 10 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-25196) | 10 ГБ | 1 | суточный | 1067 ₽ | нет | Globe, SMART |
-| [Филиппины: 10 ГБ на 30 дней](https://moresim.online/destinations/philippines#plan-24365) | 10 ГБ | 30 | пакет | 1096 ₽ | да | Globe, SMART |
-| [Филиппины: 20 ГБ на 30 дней](https://moresim.online/destinations/philippines#plan-24629) | 20 ГБ | 30 | пакет | 2162 ₽ | да | Globe, SMART |
-| [Филиппины: 50 ГБ на 30 дней](https://moresim.online/destinations/philippines#plan-27321) | 50 ГБ | 30 | пакет | 4851 ₽ | да | Globe, SMART |
-| [Филиппины: 50 ГБ на 180 дней](https://moresim.online/destinations/philippines#plan-24978) | 50 ГБ | 180 | пакет | 6027 ₽ | да | Globe, SMART |
+| [Филиппины: 500 МБ в день на 1 день](https://moresim.online/destinations/philippines#plan-25018) | 502 МБ | 1 | суточный | 103 ₽ | нет | Globe, SMART |
+| [Филиппины: 500 МБ на 7 дней](https://moresim.online/destinations/philippines#plan-25830) | 502 МБ | 7 | пакет | 166 ₽ | да | Globe, SMART |
+| [Филиппины: 1 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-25019) | 1 ГБ | 1 | суточный | 125 ₽ | нет | Globe, SMART |
+| [Филиппины: 1 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-26325) | 1 ГБ | 1 | суточный | 153 ₽ | нет | Globe, SMART |
+| [Филиппины: 1 ГБ на 7 дней](https://moresim.online/destinations/philippines#plan-24362) | 1 ГБ | 7 | пакет | 142 ₽ | да | Globe, SMART |
+| [Филиппины: 2 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-25020) | 2 ГБ | 1 | суточный | 229 ₽ | нет | Globe, SMART |
+| [Филиппины: 2 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-26326) | 2 ГБ | 1 | суточный | 274 ₽ | нет | Globe, SMART |
+| [Филиппины: 2 ГБ на 15 дней](https://moresim.online/destinations/philippines#plan-27449) | 2 ГБ | 15 | пакет | 244 ₽ | да | Globe, SMART |
+| [Филиппины: 3 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-25158) | 3 ГБ | 1 | суточный | 441 ₽ | нет | Globe, SMART |
+| [Филиппины: 3 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-26738) | 3 ГБ | 1 | суточный | 365 ₽ | нет | Globe, SMART |
+| [Филиппины: 3 ГБ на 15 дней](https://moresim.online/destinations/philippines#plan-24363) | 3 ГБ | 15 | пакет | 365 ₽ | да | Globe, SMART |
+| [Филиппины: 3 ГБ на 30 дней](https://moresim.online/destinations/philippines#plan-25017) | 3 ГБ | 30 | пакет | 388 ₽ | да | Globe, SMART |
+| [Филиппины: 5 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-26803) | 5 ГБ | 1 | суточный | 610 ₽ | нет | Globe, SMART |
+| [Филиппины: 5 ГБ на 30 дней](https://moresim.online/destinations/philippines#plan-24364) | 5 ГБ | 30 | пакет | 608 ₽ | да | Globe, SMART |
+| [Филиппины: 10 ГБ в день на 1 день](https://moresim.online/destinations/philippines#plan-25196) | 10 ГБ | 1 | суточный | 1079 ₽ | нет | Globe, SMART |
+| [Филиппины: 10 ГБ на 30 дней](https://moresim.online/destinations/philippines#plan-24365) | 10 ГБ | 30 | пакет | 1108 ₽ | да | Globe, SMART |
+| [Филиппины: 20 ГБ на 30 дней](https://moresim.online/destinations/philippines#plan-24629) | 20 ГБ | 30 | пакет | 2186 ₽ | да | Globe, SMART |
+| [Филиппины: 50 ГБ на 30 дней](https://moresim.online/destinations/philippines#plan-27321) | 50 ГБ | 30 | пакет | 4905 ₽ | да | Globe, SMART |
+| [Филиппины: 50 ГБ на 180 дней](https://moresim.online/destinations/philippines#plan-24978) | 50 ГБ | 180 | пакет | 6094 ₽ | да | Globe, SMART |
 
-Цены проверены: 2026-12-30.
+Цены проверены: 2026-12-31.
 
 ## Сколько гигабайт нужно на поездку
 

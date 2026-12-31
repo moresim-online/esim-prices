@@ -2,31 +2,31 @@
 
 Страница направления: https://moresim.online/destinations/dominican-republic
 
-Цена «от»: 288 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 292 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Доминикана: 100 МБ на 7 дней](https://moresim.online/destinations/dominican-republic#plan-25406) | 102 МБ | 7 | пакет | 95 ₽ | да | Altice |
-| [Доминикана: 500 МБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-25535) | 502 МБ | 1 | суточный | 164 ₽ | нет | Altice |
-| [Доминикана: 500 МБ на 7 дней](https://moresim.online/destinations/dominican-republic#plan-25829) | 502 МБ | 7 | пакет | 156 ₽ | да | Altice |
-| [Доминикана: 1 ГБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-25536) | 1 ГБ | 1 | суточный | 272 ₽ | нет | Altice |
-| [Доминикана: 1 ГБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-27068) | 1 ГБ | 1 | суточный | 320 ₽ | нет | Altice |
-| [Доминикана: 1 ГБ на 7 дней](https://moresim.online/destinations/dominican-republic#plan-24804) | 1 ГБ | 7 | пакет | 288 ₽ | да | Altice |
-| [Доминикана: 2 ГБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-25537) | 2 ГБ | 1 | суточный | 513 ₽ | нет | Altice |
-| [Доминикана: 2 ГБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-27069) | 2 ГБ | 1 | суточный | 608 ₽ | нет | Altice |
-| [Доминикана: 2 ГБ на 15 дней](https://moresim.online/destinations/dominican-republic#plan-27448) | 2 ГБ | 15 | пакет | 484 ₽ | да | Altice |
-| [Доминикана: 3 ГБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-26574) | 3 ГБ | 1 | суточный | 787 ₽ | нет | Altice |
-| [Доминикана: 3 ГБ на 15 дней](https://moresim.online/destinations/dominican-republic#plan-24805) | 3 ГБ | 15 | пакет | 714 ₽ | да | Altice |
-| [Доминикана: 3 ГБ на 30 дней](https://moresim.online/destinations/dominican-republic#plan-25534) | 3 ГБ | 30 | пакет | 737 ₽ | да | Altice |
-| [Доминикана: 5 ГБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-27070) | 5 ГБ | 1 | суточный | 1121 ₽ | нет | Altice |
-| [Доминикана: 5 ГБ на 30 дней](https://moresim.online/destinations/dominican-republic#plan-24806) | 5 ГБ | 30 | пакет | 1081 ₽ | да | Altice |
-| [Доминикана: 10 ГБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-26516) | 10 ГБ | 1 | суточный | 2080 ₽ | нет | Altice |
-| [Доминикана: 10 ГБ на 30 дней](https://moresim.online/destinations/dominican-republic#plan-24807) | 10 ГБ | 30 | пакет | 2047 ₽ | да | Altice |
-| [Доминикана: 20 ГБ на 30 дней](https://moresim.online/destinations/dominican-republic#plan-24808) | 20 ГБ | 30 | пакет | 3931 ₽ | да | Altice |
+| [Доминикана: 100 МБ на 7 дней](https://moresim.online/destinations/dominican-republic#plan-25406) | 102 МБ | 7 | пакет | 96 ₽ | да | Altice |
+| [Доминикана: 500 МБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-25535) | 502 МБ | 1 | суточный | 166 ₽ | нет | Altice |
+| [Доминикана: 500 МБ на 7 дней](https://moresim.online/destinations/dominican-republic#plan-25829) | 502 МБ | 7 | пакет | 158 ₽ | да | Altice |
+| [Доминикана: 1 ГБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-25536) | 1 ГБ | 1 | суточный | 275 ₽ | нет | Altice |
+| [Доминикана: 1 ГБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-27068) | 1 ГБ | 1 | суточный | 324 ₽ | нет | Altice |
+| [Доминикана: 1 ГБ на 7 дней](https://moresim.online/destinations/dominican-republic#plan-24804) | 1 ГБ | 7 | пакет | 292 ₽ | да | Altice |
+| [Доминикана: 2 ГБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-25537) | 2 ГБ | 1 | суточный | 519 ₽ | нет | Altice |
+| [Доминикана: 2 ГБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-27069) | 2 ГБ | 1 | суточный | 615 ₽ | нет | Altice |
+| [Доминикана: 2 ГБ на 15 дней](https://moresim.online/destinations/dominican-republic#plan-27448) | 2 ГБ | 15 | пакет | 489 ₽ | да | Altice |
+| [Доминикана: 3 ГБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-26574) | 3 ГБ | 1 | суточный | 795 ₽ | нет | Altice |
+| [Доминикана: 3 ГБ на 15 дней](https://moresim.online/destinations/dominican-republic#plan-24805) | 3 ГБ | 15 | пакет | 722 ₽ | да | Altice |
+| [Доминикана: 3 ГБ на 30 дней](https://moresim.online/destinations/dominican-republic#plan-25534) | 3 ГБ | 30 | пакет | 746 ₽ | да | Altice |
+| [Доминикана: 5 ГБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-27070) | 5 ГБ | 1 | суточный | 1133 ₽ | нет | Altice |
+| [Доминикана: 5 ГБ на 30 дней](https://moresim.online/destinations/dominican-republic#plan-24806) | 5 ГБ | 30 | пакет | 1093 ₽ | да | Altice |
+| [Доминикана: 10 ГБ в день на 1 день](https://moresim.online/destinations/dominican-republic#plan-26516) | 10 ГБ | 1 | суточный | 2103 ₽ | нет | Altice |
+| [Доминикана: 10 ГБ на 30 дней](https://moresim.online/destinations/dominican-republic#plan-24807) | 10 ГБ | 30 | пакет | 2070 ₽ | да | Altice |
+| [Доминикана: 20 ГБ на 30 дней](https://moresim.online/destinations/dominican-republic#plan-24808) | 20 ГБ | 30 | пакет | 3975 ₽ | да | Altice |
 
-Цены проверены: 2026-12-30.
+Цены проверены: 2026-12-31.
 
 ## Сколько гигабайт нужно на поездку
 

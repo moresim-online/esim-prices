@@ -2,49 +2,49 @@
 
 Страница направления: https://moresim.online/destinations/china
 
-Цена «от»: 115 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 116 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
 | [Китай: 100 МБ на 7 дней](https://moresim.online/destinations/china#plan-25399) | 102 МБ | 7 | пакет | 50 ₽ | да | China Mobile |
-| [Китай: 500 МБ в день на 1 день](https://moresim.online/destinations/china#plan-25205) | 502 МБ | 1 | суточный | 82 ₽ | нет | China Mobile |
-| [Китай: 500 МБ в день на 1 день](https://moresim.online/destinations/china#plan-25445) | 502 МБ | 1 | суточный | 86 ₽ | нет | China Telecom, China Unicom |
-| [Китай: 500 МБ на 7 дней](https://moresim.online/destinations/china#plan-25827) | 502 МБ | 7 | пакет | 66 ₽ | да | China Mobile |
-| [Китай: 1 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25206) | 1 ГБ | 1 | суточный | 107 ₽ | нет | China Mobile |
-| [Китай: 1 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25446) | 1 ГБ | 1 | суточный | 157 ₽ | нет | China Telecom, China Unicom |
-| [Китай: 1 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-26178) | 1 ГБ | 1 | суточный | 131 ₽ | нет | China Mobile |
-| [Китай: 1 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-26719) | 1 ГБ | 1 | суточный | 151 ₽ | нет | China Telecom, China Unicom |
-| [Китай: 1 ГБ на 7 дней](https://moresim.online/destinations/china#plan-24384) | 1 ГБ | 7 | пакет | 115 ₽ | да | China Mobile |
-| [Китай: 1 ГБ на 7 дней](https://moresim.online/destinations/china#plan-25440) | 1 ГБ | 7 | пакет | 166 ₽ | да | China Telecom, China Unicom |
-| [Китай: 2 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25255) | 2 ГБ | 1 | суточный | 197 ₽ | нет | China Mobile |
-| [Китай: 2 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25447) | 2 ГБ | 1 | суточный | 288 ₽ | нет | China Telecom, China Unicom |
-| [Китай: 2 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-26179) | 2 ГБ | 1 | суточный | 262 ₽ | нет | China Mobile |
-| [Китай: 2 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-26720) | 2 ГБ | 1 | суточный | 286 ₽ | нет | China Telecom, China Unicom |
-| [Китай: 2 ГБ на 15 дней](https://moresim.online/destinations/china#plan-27369) | 2 ГБ | 15 | пакет | 213 ₽ | да | China Mobile |
-| [Китай: 3 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25511) | 3 ГБ | 1 | суточный | 390 ₽ | нет | China Telecom, China Unicom |
-| [Китай: 3 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-26627) | 3 ГБ | 1 | суточный | 395 ₽ | нет | China Mobile |
-| [Китай: 3 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-26642) | 3 ГБ | 1 | суточный | 487 ₽ | нет | China Telecom, China Unicom |
-| [Китай: 3 ГБ на 15 дней](https://moresim.online/destinations/china#plan-24385) | 3 ГБ | 15 | пакет | 312 ₽ | да | China Mobile |
-| [Китай: 3 ГБ на 15 дней](https://moresim.online/destinations/china#plan-25441) | 3 ГБ | 15 | пакет | 397 ₽ | да | China Telecom, China Unicom |
-| [Китай: 3 ГБ на 30 дней](https://moresim.online/destinations/china#plan-25089) | 3 ГБ | 30 | пакет | 320 ₽ | да | China Mobile |
-| [Китай: 3 ГБ на 30 дней](https://moresim.online/destinations/china#plan-25900) | 3 ГБ | 30 | пакет | 433 ₽ | да | China Telecom, China Unicom |
-| [Китай: 5 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25256) | 5 ГБ | 1 | суточный | 393 ₽ | нет | China Mobile |
-| [Китай: 5 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25512) | 5 ГБ | 1 | суточный | 577 ₽ | нет | China Telecom, China Unicom |
-| [Китай: 5 ГБ на 30 дней](https://moresim.online/destinations/china#plan-24386) | 5 ГБ | 30 | пакет | 485 ₽ | да | China Mobile |
-| [Китай: 5 ГБ на 30 дней](https://moresim.online/destinations/china#plan-25442) | 5 ГБ | 30 | пакет | 577 ₽ | да | China Telecom, China Unicom |
-| [Китай: 10 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25172) | 10 ГБ | 1 | суточный | 819 ₽ | нет | China Mobile |
-| [Китай: 10 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25513) | 10 ГБ | 1 | суточный | 793 ₽ | нет | China Telecom, China Unicom |
-| [Китай: 10 ГБ на 30 дней](https://moresim.online/destinations/china#plan-24387) | 10 ГБ | 30 | пакет | 959 ₽ | да | China Mobile |
-| [Китай: 10 ГБ на 30 дней](https://moresim.online/destinations/china#plan-25443) | 10 ГБ | 30 | пакет | 1111 ₽ | да | China Telecom, China Unicom |
-| [Китай: 20 ГБ на 30 дней](https://moresim.online/destinations/china#plan-24622) | 20 ГБ | 30 | пакет | 1679 ₽ | да | China Mobile |
-| [Китай: 20 ГБ на 30 дней](https://moresim.online/destinations/china#plan-25444) | 20 ГБ | 30 | пакет | 2262 ₽ | да | China Telecom, China Unicom |
-| [Китай: 50 ГБ на 30 дней](https://moresim.online/destinations/china#plan-24623) | 50 ГБ | 30 | пакет | 4094 ₽ | да | China Mobile |
-| [Китай: 50 ГБ на 30 дней](https://moresim.online/destinations/china#plan-25625) | 50 ГБ | 30 | пакет | 4684 ₽ | да | China Telecom, China Unicom |
-| [Китай: 50 ГБ на 180 дней](https://moresim.online/destinations/china#plan-24976) | 50 ГБ | 180 | пакет | 5241 ₽ | да | China Mobile |
+| [Китай: 500 МБ в день на 1 день](https://moresim.online/destinations/china#plan-25205) | 502 МБ | 1 | суточный | 83 ₽ | нет | China Mobile |
+| [Китай: 500 МБ в день на 1 день](https://moresim.online/destinations/china#plan-25445) | 502 МБ | 1 | суточный | 87 ₽ | нет | China Telecom, China Unicom |
+| [Китай: 500 МБ на 7 дней](https://moresim.online/destinations/china#plan-25827) | 502 МБ | 7 | пакет | 67 ₽ | да | China Mobile |
+| [Китай: 1 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25206) | 1 ГБ | 1 | суточный | 109 ₽ | нет | China Mobile |
+| [Китай: 1 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25446) | 1 ГБ | 1 | суточный | 159 ₽ | нет | China Telecom, China Unicom |
+| [Китай: 1 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-26178) | 1 ГБ | 1 | суточный | 133 ₽ | нет | China Mobile |
+| [Китай: 1 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-26719) | 1 ГБ | 1 | суточный | 153 ₽ | нет | China Telecom, China Unicom |
+| [Китай: 1 ГБ на 7 дней](https://moresim.online/destinations/china#plan-24384) | 1 ГБ | 7 | пакет | 116 ₽ | да | China Mobile |
+| [Китай: 1 ГБ на 7 дней](https://moresim.online/destinations/china#plan-25440) | 1 ГБ | 7 | пакет | 168 ₽ | да | China Telecom, China Unicom |
+| [Китай: 2 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25255) | 2 ГБ | 1 | суточный | 199 ₽ | нет | China Mobile |
+| [Китай: 2 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25447) | 2 ГБ | 1 | суточный | 292 ₽ | нет | China Telecom, China Unicom |
+| [Китай: 2 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-26179) | 2 ГБ | 1 | суточный | 265 ₽ | нет | China Mobile |
+| [Китай: 2 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-26720) | 2 ГБ | 1 | суточный | 289 ₽ | нет | China Telecom, China Unicom |
+| [Китай: 2 ГБ на 15 дней](https://moresim.online/destinations/china#plan-27369) | 2 ГБ | 15 | пакет | 216 ₽ | да | China Mobile |
+| [Китай: 3 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25511) | 3 ГБ | 1 | суточный | 394 ₽ | нет | China Telecom, China Unicom |
+| [Китай: 3 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-26627) | 3 ГБ | 1 | суточный | 400 ₽ | нет | China Mobile |
+| [Китай: 3 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-26642) | 3 ГБ | 1 | суточный | 492 ₽ | нет | China Telecom, China Unicom |
+| [Китай: 3 ГБ на 15 дней](https://moresim.online/destinations/china#plan-24385) | 3 ГБ | 15 | пакет | 315 ₽ | да | China Mobile |
+| [Китай: 3 ГБ на 15 дней](https://moresim.online/destinations/china#plan-25441) | 3 ГБ | 15 | пакет | 401 ₽ | да | China Telecom, China Unicom |
+| [Китай: 3 ГБ на 30 дней](https://moresim.online/destinations/china#plan-25089) | 3 ГБ | 30 | пакет | 324 ₽ | да | China Mobile |
+| [Китай: 3 ГБ на 30 дней](https://moresim.online/destinations/china#plan-25900) | 3 ГБ | 30 | пакет | 438 ₽ | да | China Telecom, China Unicom |
+| [Китай: 5 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25256) | 5 ГБ | 1 | суточный | 398 ₽ | нет | China Mobile |
+| [Китай: 5 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25512) | 5 ГБ | 1 | суточный | 584 ₽ | нет | China Telecom, China Unicom |
+| [Китай: 5 ГБ на 30 дней](https://moresim.online/destinations/china#plan-24386) | 5 ГБ | 30 | пакет | 490 ₽ | да | China Mobile |
+| [Китай: 5 ГБ на 30 дней](https://moresim.online/destinations/china#plan-25442) | 5 ГБ | 30 | пакет | 584 ₽ | да | China Telecom, China Unicom |
+| [Китай: 10 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25172) | 10 ГБ | 1 | суточный | 828 ₽ | нет | China Mobile |
+| [Китай: 10 ГБ в день на 1 день](https://moresim.online/destinations/china#plan-25513) | 10 ГБ | 1 | суточный | 802 ₽ | нет | China Telecom, China Unicom |
+| [Китай: 10 ГБ на 30 дней](https://moresim.online/destinations/china#plan-24387) | 10 ГБ | 30 | пакет | 970 ₽ | да | China Mobile |
+| [Китай: 10 ГБ на 30 дней](https://moresim.online/destinations/china#plan-25443) | 10 ГБ | 30 | пакет | 1123 ₽ | да | China Telecom, China Unicom |
+| [Китай: 20 ГБ на 30 дней](https://moresim.online/destinations/china#plan-24622) | 20 ГБ | 30 | пакет | 1698 ₽ | да | China Mobile |
+| [Китай: 20 ГБ на 30 дней](https://moresim.online/destinations/china#plan-25444) | 20 ГБ | 30 | пакет | 2287 ₽ | да | China Telecom, China Unicom |
+| [Китай: 50 ГБ на 30 дней](https://moresim.online/destinations/china#plan-24623) | 50 ГБ | 30 | пакет | 4140 ₽ | да | China Mobile |
+| [Китай: 50 ГБ на 30 дней](https://moresim.online/destinations/china#plan-25625) | 50 ГБ | 30 | пакет | 4736 ₽ | да | China Telecom, China Unicom |
+| [Китай: 50 ГБ на 180 дней](https://moresim.online/destinations/china#plan-24976) | 50 ГБ | 180 | пакет | 5299 ₽ | да | China Mobile |
 
-Цены проверены: 2026-12-30.
+Цены проверены: 2026-12-31.
 
 ## Сколько гигабайт нужно на поездку
 

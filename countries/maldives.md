@@ -2,24 +2,24 @@
 
 Страница направления: https://moresim.online/destinations/maldives
 
-Цена «от»: 1081 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 1093 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Мальдивы: 1 ГБ в день на 1 день](https://moresim.online/destinations/maldives#plan-26377) | 1 ГБ | 1 | суточный | 961 ₽ | нет | Dhiraagu |
-| [Мальдивы: 1 ГБ на 7 дней](https://moresim.online/destinations/maldives#plan-25557) | 1 ГБ | 7 | пакет | 1081 ₽ | да | Dhiraagu |
-| [Мальдивы: 2 ГБ на 15 дней](https://moresim.online/destinations/maldives#plan-27373) | 2 ГБ | 15 | пакет | 2031 ₽ | да | Dhiraagu |
-| [Мальдивы: 3 ГБ в день на 1 день](https://moresim.online/destinations/maldives#plan-26378) | 3 ГБ | 1 | суточный | 2522 ₽ | нет | Dhiraagu |
-| [Мальдивы: 3 ГБ в день на 1 день](https://moresim.online/destinations/maldives#plan-26662) | 3 ГБ | 1 | суточный | 3743 ₽ | нет | Dhiraagu |
-| [Мальдивы: 3 ГБ на 15 дней](https://moresim.online/destinations/maldives#plan-25558) | 3 ГБ | 15 | пакет | 3095 ₽ | да | Dhiraagu |
-| [Мальдивы: 3 ГБ на 30 дней](https://moresim.online/destinations/maldives#plan-25559) | 3 ГБ | 30 | пакет | 3276 ₽ | да | Dhiraagu |
-| [Мальдивы: 5 ГБ на 30 дней](https://moresim.online/destinations/maldives#plan-25560) | 5 ГБ | 30 | пакет | 5200 ₽ | да | Dhiraagu |
-| [Мальдивы: 10 ГБ на 30 дней](https://moresim.online/destinations/maldives#plan-25561) | 10 ГБ | 30 | пакет | 8894 ₽ | да | Dhiraagu |
-| [Мальдивы: 20 ГБ на 30 дней](https://moresim.online/destinations/maldives#plan-25562) | 20 ГБ | 30 | пакет | 17057 ₽ | да | Dhiraagu |
+| [Мальдивы: 1 ГБ в день на 1 день](https://moresim.online/destinations/maldives#plan-26377) | 1 ГБ | 1 | суточный | 972 ₽ | нет | Dhiraagu |
+| [Мальдивы: 1 ГБ на 7 дней](https://moresim.online/destinations/maldives#plan-25557) | 1 ГБ | 7 | пакет | 1093 ₽ | да | Dhiraagu |
+| [Мальдивы: 2 ГБ на 15 дней](https://moresim.online/destinations/maldives#plan-27373) | 2 ГБ | 15 | пакет | 2054 ₽ | да | Dhiraagu |
+| [Мальдивы: 3 ГБ в день на 1 день](https://moresim.online/destinations/maldives#plan-26378) | 3 ГБ | 1 | суточный | 2551 ₽ | нет | Dhiraagu |
+| [Мальдивы: 3 ГБ в день на 1 день](https://moresim.online/destinations/maldives#plan-26662) | 3 ГБ | 1 | суточный | 3785 ₽ | нет | Dhiraagu |
+| [Мальдивы: 3 ГБ на 15 дней](https://moresim.online/destinations/maldives#plan-25558) | 3 ГБ | 15 | пакет | 3130 ₽ | да | Dhiraagu |
+| [Мальдивы: 3 ГБ на 30 дней](https://moresim.online/destinations/maldives#plan-25559) | 3 ГБ | 30 | пакет | 3312 ₽ | да | Dhiraagu |
+| [Мальдивы: 5 ГБ на 30 дней](https://moresim.online/destinations/maldives#plan-25560) | 5 ГБ | 30 | пакет | 5258 ₽ | да | Dhiraagu |
+| [Мальдивы: 10 ГБ на 30 дней](https://moresim.online/destinations/maldives#plan-25561) | 10 ГБ | 30 | пакет | 8994 ₽ | да | Dhiraagu |
+| [Мальдивы: 20 ГБ на 30 дней](https://moresim.online/destinations/maldives#plan-25562) | 20 ГБ | 30 | пакет | 17248 ₽ | да | Dhiraagu |
 
-Цены проверены: 2026-12-30.
+Цены проверены: 2026-12-31.
 
 ## Сколько гигабайт нужно на поездку
 

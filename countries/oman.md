@@ -2,27 +2,27 @@
 
 Страница направления: https://moresim.online/destinations/oman
 
-Цена «от»: 262 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
+Цена «от»: 265 ₽ (самый дешёвый пакет от 1 ГБ, не суточный). Только мобильный интернет, без номера.
 
 ## Тарифы MoreSim
 
 | Тариф | Объём | Срок | Тип | Цена | Пополнение | Сети |
 |---|---:|---:|---|---:|---|---|
-| [Оман: 500 МБ в день на 1 день](https://moresim.online/destinations/oman#plan-25728) | 502 МБ | 1 | суточный | 148 ₽ | нет | Omantel |
-| [Оман: 1 ГБ в день на 1 день](https://moresim.online/destinations/oman#plan-25300) | 1 ГБ | 1 | суточный | 230 ₽ | нет | Omantel |
-| [Оман: 1 ГБ на 7 дней](https://moresim.online/destinations/oman#plan-24409) | 1 ГБ | 7 | пакет | 262 ₽ | да | Omantel |
-| [Оман: 2 ГБ в день на 1 день](https://moresim.online/destinations/oman#plan-25729) | 2 ГБ | 1 | суточный | 410 ₽ | нет | Omantel |
-| [Оман: 2 ГБ на 15 дней](https://moresim.online/destinations/oman#plan-27361) | 2 ГБ | 15 | пакет | 426 ₽ | да | Omantel |
-| [Оман: 3 ГБ в день на 1 день](https://moresim.online/destinations/oman#plan-26582) | 3 ГБ | 1 | суточный | 708 ₽ | нет | Omantel |
-| [Оман: 3 ГБ на 15 дней](https://moresim.online/destinations/oman#plan-24410) | 3 ГБ | 15 | пакет | 623 ₽ | да | Omantel |
-| [Оман: 3 ГБ на 30 дней](https://moresim.online/destinations/oman#plan-24153) | 3 ГБ | 30 | пакет | 668 ₽ | да | Omantel |
-| [Оман: 5 ГБ на 30 дней](https://moresim.online/destinations/oman#plan-24411) | 5 ГБ | 30 | пакет | 1008 ₽ | да | Omantel |
-| [Оман: 10 ГБ в день на 1 день](https://moresim.online/destinations/oman#plan-26397) | 10 ГБ | 1 | суточный | 1810 ₽ | нет | Omantel |
-| [Оман: 10 ГБ на 30 дней](https://moresim.online/destinations/oman#plan-24412) | 10 ГБ | 30 | пакет | 1913 ₽ | да | Omantel |
-| [Оман: 20 ГБ на 30 дней](https://moresim.online/destinations/oman#plan-24820) | 20 ГБ | 30 | пакет | 3767 ₽ | да | Omantel |
-| [Оман: 50 ГБ на 30 дней](https://moresim.online/destinations/oman#plan-24821) | 50 ГБ | 30 | пакет | 9098 ₽ | да | Omantel |
+| [Оман: 500 МБ в день на 1 день](https://moresim.online/destinations/oman#plan-25728) | 502 МБ | 1 | суточный | 150 ₽ | нет | Omantel |
+| [Оман: 1 ГБ в день на 1 день](https://moresim.online/destinations/oman#plan-25300) | 1 ГБ | 1 | суточный | 232 ₽ | нет | Omantel |
+| [Оман: 1 ГБ на 7 дней](https://moresim.online/destinations/oman#plan-24409) | 1 ГБ | 7 | пакет | 265 ₽ | да | Omantel |
+| [Оман: 2 ГБ в день на 1 день](https://moresim.online/destinations/oman#plan-25729) | 2 ГБ | 1 | суточный | 414 ₽ | нет | Omantel |
+| [Оман: 2 ГБ на 15 дней](https://moresim.online/destinations/oman#plan-27361) | 2 ГБ | 15 | пакет | 431 ₽ | да | Omantel |
+| [Оман: 3 ГБ в день на 1 день](https://moresim.online/destinations/oman#plan-26582) | 3 ГБ | 1 | суточный | 716 ₽ | нет | Omantel |
+| [Оман: 3 ГБ на 15 дней](https://moresim.online/destinations/oman#plan-24410) | 3 ГБ | 15 | пакет | 630 ₽ | да | Omantel |
+| [Оман: 3 ГБ на 30 дней](https://moresim.online/destinations/oman#plan-24153) | 3 ГБ | 30 | пакет | 676 ₽ | да | Omantel |
+| [Оман: 5 ГБ на 30 дней](https://moresim.online/destinations/oman#plan-24411) | 5 ГБ | 30 | пакет | 1019 ₽ | да | Omantel |
+| [Оман: 10 ГБ в день на 1 день](https://moresim.online/destinations/oman#plan-26397) | 10 ГБ | 1 | суточный | 1831 ₽ | нет | Omantel |
+| [Оман: 10 ГБ на 30 дней](https://moresim.online/destinations/oman#plan-24412) | 10 ГБ | 30 | пакет | 1934 ₽ | да | Omantel |
+| [Оман: 20 ГБ на 30 дней](https://moresim.online/destinations/oman#plan-24820) | 20 ГБ | 30 | пакет | 3809 ₽ | да | Omantel |
+| [Оман: 50 ГБ на 30 дней](https://moresim.online/destinations/oman#plan-24821) | 50 ГБ | 30 | пакет | 9200 ₽ | да | Omantel |
 
-Цены проверены: 2026-12-30.
+Цены проверены: 2026-12-31.
 
 ## Сколько гигабайт нужно на поездку
 
