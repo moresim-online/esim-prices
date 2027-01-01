@@ -23,7 +23,7 @@
 | [Армения: 10 ГБ на 30 дней](https://moresim.online/destinations/armenia#plan-24798) | 10 ГБ | 30 | пакет | 1476 ₽ | да | Ucom, Vivacell |
 | [Армения: 20 ГБ на 30 дней](https://moresim.online/destinations/armenia#plan-24799) | 20 ГБ | 30 | пакет | 2951 ₽ | да | Ucom, Vivacell |
 
-Цены проверены: 2026-12-31.
+Цены проверены: 2027-01-01.
 
 ## Сколько гигабайт нужно на поездку
 

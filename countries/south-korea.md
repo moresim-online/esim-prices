@@ -28,7 +28,7 @@
 | [Южная Корея: 20 ГБ на 30 дней](https://moresim.online/destinations/south-korea#plan-24781) | 20 ГБ | 30 | пакет | 1358 ₽ | да | LG Uplus, SKTelecom |
 | [Южная Корея: 50 ГБ на 30 дней](https://moresim.online/destinations/south-korea#plan-25044) | 50 ГБ | 30 | пакет | 3975 ₽ | да | LG Uplus, SKTelecom |
 
-Цены проверены: 2026-12-31.
+Цены проверены: 2027-01-01.
 
 ## Сколько гигабайт нужно на поездку
 

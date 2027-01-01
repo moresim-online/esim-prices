@@ -26,7 +26,7 @@
 | [Италия: 50 ГБ на 30 дней](https://moresim.online/destinations/italy#plan-24643) | 50 ГБ | 30 | пакет | 2816 ₽ | да | Iliad, TIM, Wind |
 | [Италия: 50 ГБ на 180 дней](https://moresim.online/destinations/italy#plan-24940) | 50 ГБ | 180 | пакет | 3643 ₽ | да | Iliad, TIM, Wind |
 
-Цены проверены: 2026-12-31.
+Цены проверены: 2027-01-01.
 
 ## Сколько гигабайт нужно на поездку
 

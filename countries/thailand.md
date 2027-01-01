@@ -44,7 +44,7 @@
 | [Таиланд: 50 ГБ на 30 дней](https://moresim.online/destinations/thailand#plan-26984) | 50 ГБ | 30 | пакет | 5780 ₽ | да | AIS, DTAC, TrueMove H |
 | [Таиланд: 50 ГБ на 180 дней](https://moresim.online/destinations/thailand#plan-24972) | 50 ГБ | 180 | пакет | 5299 ₽ | да | DTAC, TrueMove H |
 
-Цены проверены: 2026-12-31.
+Цены проверены: 2027-01-01.
 
 ## Сколько гигабайт нужно на поездку
 

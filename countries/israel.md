@@ -25,7 +25,7 @@
 | [Израиль: 20 ГБ на 30 дней](https://moresim.online/destinations/israel#plan-24757) | 20 ГБ | 30 | пакет | 2054 ₽ | да | Cellcom, Hot Mobile, Pelephone |
 | [Израиль: 50 ГБ на 180 дней](https://moresim.online/destinations/israel#plan-24960) | 50 ГБ | 180 | пакет | 5134 ₽ | да | Cellcom, Hot Mobile, Pelephone |
 
-Цены проверены: 2026-12-31.
+Цены проверены: 2027-01-01.
 
 ## Сколько гигабайт нужно на поездку
 

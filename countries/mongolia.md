@@ -23,7 +23,7 @@
 | [Монголия: 10 ГБ на 30 дней](https://moresim.online/destinations/mongolia#plan-24850) | 10 ГБ | 30 | пакет | 3454 ₽ | да | Mobicom |
 | [Монголия: 20 ГБ на 30 дней](https://moresim.online/destinations/mongolia#plan-24848) | 20 ГБ | 30 | пакет | 6624 ₽ | да | Mobicom |
 
-Цены проверены: 2026-12-31.
+Цены проверены: 2027-01-01.
 
 ## Сколько гигабайт нужно на поездку
 

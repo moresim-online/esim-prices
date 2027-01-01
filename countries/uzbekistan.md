@@ -23,7 +23,7 @@
 | [Узбекистан: 10 ГБ на 30 дней](https://moresim.online/destinations/uzbekistan#plan-24796) | 10 ГБ | 30 | пакет | 966 ₽ | да | Beeline |
 | [Узбекистан: 20 ГБ на 30 дней](https://moresim.online/destinations/uzbekistan#plan-24797) | 20 ГБ | 30 | пакет | 1881 ₽ | да | Beeline |
 
-Цены проверены: 2026-12-31.
+Цены проверены: 2027-01-01.
 
 ## Сколько гигабайт нужно на поездку
 

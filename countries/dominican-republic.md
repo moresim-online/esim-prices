@@ -26,7 +26,7 @@
 | [Доминикана: 10 ГБ на 30 дней](https://moresim.online/destinations/dominican-republic#plan-24807) | 10 ГБ | 30 | пакет | 2070 ₽ | да | Altice |
 | [Доминикана: 20 ГБ на 30 дней](https://moresim.online/destinations/dominican-republic#plan-24808) | 20 ГБ | 30 | пакет | 3975 ₽ | да | Altice |
 
-Цены проверены: 2026-12-31.
+Цены проверены: 2027-01-01.
 
 ## Сколько гигабайт нужно на поездку
 
