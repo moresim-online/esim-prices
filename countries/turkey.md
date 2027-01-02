@@ -29,7 +29,7 @@
 | [Турция: 50 ГБ на 30 дней](https://moresim.online/destinations/turkey#plan-24768) | 50 ГБ | 30 | пакет | 2120 ₽ | да | Avea/Türk Telekom, Vodafone |
 | [Турция: 50 ГБ на 180 дней](https://moresim.online/destinations/turkey#plan-24967) | 50 ГБ | 180 | пакет | 2729 ₽ | да | Avea/Türk Telekom, Vodafone |
 
-Цены проверены: 2027-01-01.
+Цены проверены: 2027-01-02.
 
 ## Сколько гигабайт нужно на поездку
 
